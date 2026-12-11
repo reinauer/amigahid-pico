@@ -1,85 +1,1475 @@
-(kicad_sch (version 20250114) (generator "eeschema") (generator_version "10.0") (uuid "ff2744a6-52b1-58c8-86a8-fcabde260809") (paper "A3")
-(title_block (title "AmigaHID r7 - Overview") (date "2026-12-10") (rev "7 prototype") (company "AmigaHID"))
-(lib_symbols)
-(text "AmigaHID r7 - block diagram" (exclude_from_sim no) (at 25.4 40.64 0) (effects (font (size 2.5 2.5) (bold yes)) (justify left bottom)) (uuid "8f111de9-a1ed-5811-8499-324379826f86"))
-(sheet (at 45.72 76.2) (size 50.8 58.42) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid "2aea3dab-5b50-5a48-8c3c-af45ea3ac90d") (property "Sheetname" "Amiga I/O" (at 45.72 75.5 0) (effects (font (size 2 2) (bold yes)) (justify left bottom))) (property "Sheetfile" "amiga_io.kicad_sch" (at 45.72 135.22 0) (effects (font (size 1.27 1.27)) (justify left top))) (pin "L_KCLK" bidirectional (at 96.52 81.28 0) (uuid "41c48206-4e52-592f-8f13-673bcaf54f3d") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_KDAT" bidirectional (at 96.52 83.82 0) (uuid "f4b8a4a8-eab7-5379-b2e0-5287c3b7ac8e") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P1_UP" bidirectional (at 96.52 86.36 0) (uuid "25cc2d57-08c2-5fcc-8ab8-79fea299465f") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P1_DOWN" bidirectional (at 96.52 88.9 0) (uuid "5f4bd934-1e10-5f75-a6f6-d272db63492d") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P1_LEFT" bidirectional (at 96.52 91.44 0) (uuid "9ae3b2fc-b080-586a-a5a9-0571935064d3") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P1_RIGHT" bidirectional (at 96.52 93.98 0) (uuid "d9bd0c97-9a87-5c56-8b99-7a0d9a6f5c2b") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P1_FIRE" bidirectional (at 96.52 96.52 0) (uuid "bfd82fdb-ab35-5bec-9860-0e98f49c314b") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P1_B2" bidirectional (at 96.52 99.06 0) (uuid "25575ce8-f112-53a6-8776-6a31cee899cf") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P1_B3" bidirectional (at 96.52 101.6 0) (uuid "90ca2e14-c348-5ba6-b201-a0da19c86f14") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P2_UP" bidirectional (at 96.52 104.14 0) (uuid "1816a696-2ba3-5b4b-848f-8ebc6aeda4f8") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P2_DOWN" bidirectional (at 96.52 106.68 0) (uuid "b2cb8310-9c19-5b8a-b7c9-e8f3d348dd05") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P2_LEFT" bidirectional (at 96.52 109.22 0) (uuid "8cc3f4b2-684b-50c1-bc71-4c43f62ea617") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P2_RIGHT" bidirectional (at 96.52 111.76 0) (uuid "0e569aae-2a41-5f89-8bc1-d0d3d086bbdf") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P2_FIRE" bidirectional (at 96.52 114.3 0) (uuid "1dcf50fd-1b47-5143-9f80-7ad494583a73") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P2_B2" bidirectional (at 96.52 116.84 0) (uuid "e183fe83-fdcf-5540-a25c-13050323d08a") (effects (font (size 1.27 1.27)) (justify right))) (pin "L_P2_B3" bidirectional (at 96.52 119.38 0) (uuid "50889d0b-83c6-5d18-afb8-f1fb94d31bb8") (effects (font (size 1.27 1.27)) (justify right))) (pin "RECOVERY_Q" input (at 96.52 129.54 0) (uuid "621556fe-e5eb-5983-9f81-703779584e67") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809" (page "2")))))
-(text "3.3 V bus switches, 5 V / 3.3 V pull-ups," (exclude_from_sim no) (at 45.72 140.97 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "704d0bce-bfa0-55bb-926c-4c12340ddb94"))
-(text "joystick DE9 x2, keyboard mini-DIN" (exclude_from_sim no) (at 45.72 144.27 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6d104f38-049f-5b76-9a4f-643efb5df5a3"))
-(sheet (at 170.18 76.2) (size 55.88 58.42) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid "edc230b2-1bff-577e-8434-477faad4fc4b") (property "Sheetname" "Controller" (at 170.18 75.5 0) (effects (font (size 2 2) (bold yes)) (justify left bottom))) (property "Sheetfile" "controller.kicad_sch" (at 170.18 135.22 0) (effects (font (size 1.27 1.27)) (justify left top))) (pin "L_KCLK" bidirectional (at 170.18 81.28 180) (uuid "0f9ff8ee-ba73-55d5-a41b-70ada6d32870") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_KDAT" bidirectional (at 170.18 83.82 180) (uuid "0615590c-f4aa-5f27-9ad8-2c5531289e44") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P1_UP" bidirectional (at 170.18 86.36 180) (uuid "a46360e8-702c-5f7a-b13b-2772742ca79f") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P1_DOWN" bidirectional (at 170.18 88.9 180) (uuid "29e5785c-5777-530b-9e9e-d37cc3208d0b") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P1_LEFT" bidirectional (at 170.18 91.44 180) (uuid "74763b6a-ec16-57e5-a882-bdd501e13d46") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P1_RIGHT" bidirectional (at 170.18 93.98 180) (uuid "86345188-6d52-58b6-a0e6-b258d42029cd") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P1_FIRE" bidirectional (at 170.18 96.52 180) (uuid "117a13e4-20d8-53a8-96e7-74ab1cef7e12") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P1_B2" bidirectional (at 170.18 99.06 180) (uuid "e0492076-dcfe-5d40-b18a-cc15953f801f") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P1_B3" bidirectional (at 170.18 101.6 180) (uuid "7a6c9fa6-350b-561b-9150-6a206d6d3c6a") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P2_UP" bidirectional (at 170.18 104.14 180) (uuid "40e1464b-0613-5c4c-883b-f250f8bd63f3") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P2_DOWN" bidirectional (at 170.18 106.68 180) (uuid "e966b2cb-ee9c-56ea-9d31-cc105ee0cba1") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P2_LEFT" bidirectional (at 170.18 109.22 180) (uuid "d4e6ff29-3bf4-5e07-a804-cc1b181d0adf") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P2_RIGHT" bidirectional (at 170.18 111.76 180) (uuid "ea4ad8be-5bd3-559a-859a-5279acd4ef15") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P2_FIRE" bidirectional (at 170.18 114.3 180) (uuid "d9fcfd0d-4c95-53b8-aaf0-1fe81942dcd4") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P2_B2" bidirectional (at 170.18 116.84 180) (uuid "aaec182a-3118-56b8-ac53-564bbdffef18") (effects (font (size 1.27 1.27)) (justify left))) (pin "L_P2_B3" bidirectional (at 170.18 119.38 180) (uuid "a50522f7-3c1f-5fc0-86a9-8a4baf2b9356") (effects (font (size 1.27 1.27)) (justify left))) (pin "USB_DP_MCU" bidirectional (at 226.06 88.9 0) (uuid "26555925-868b-5805-9e41-2659aafff211") (effects (font (size 1.27 1.27)) (justify right))) (pin "USB_DM_MCU" bidirectional (at 226.06 91.44 0) (uuid "3e370bf8-4267-5122-a374-936c6e25ba9e") (effects (font (size 1.27 1.27)) (justify right))) (pin "RUN" input (at 226.06 99.06 0) (uuid "917cf9f6-32f1-5b7a-8c2c-2e98422ed086") (effects (font (size 1.27 1.27)) (justify right))) (pin "USB_HOST_SELECT" bidirectional (at 226.06 104.14 0) (uuid "baa39440-06f2-5942-91f0-2919839a76c8") (effects (font (size 1.27 1.27)) (justify right))) (pin "QSPI_CS" output (at 226.06 111.76 0) (uuid "6d7b724b-cc8c-5e9b-be5f-e17e5714b676") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809" (page "3")))))
-(text "RP2350A, QSPI flash, 12 MHz crystal," (exclude_from_sim no) (at 170.18 140.97 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4b3348c9-c93e-5ed5-87d0-82c1dd0b7292"))
-(text "RM2 wireless, menu switch, OLED, debug pads" (exclude_from_sim no) (at 170.18 144.27 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a887640b-4f74-59ba-8e37-791ef924df4e"))
-(sheet (at 304.8 160.02) (size 55.88 30.48) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid "21f82cae-1bb7-532e-8931-8f5f8682699c") (property "Sheetname" "Power" (at 304.8 159.32 0) (effects (font (size 2 2) (bold yes)) (justify left bottom))) (property "Sheetfile" "power.kicad_sch" (at 304.8 191.1 0) (effects (font (size 1.27 1.27)) (justify left top)))  (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809" (page "4")))))
-(text "USB-C / Amiga 5 V source selection," (exclude_from_sim no) (at 304.8 196.85 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "573e34db-78cf-586e-beac-08961f5c7729"))
-(text "SYS_5V -> +3V3 buck (rails are global)" (exclude_from_sim no) (at 304.8 200.15 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a6f34a50-1382-59e5-80a3-95efae371e15"))
-(sheet (at 304.8 76.2) (size 55.88 38.1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid "74690397-5344-55cf-b0c1-1127ba962b8d") (property "Sheetname" "USB" (at 304.8 75.5 0) (effects (font (size 2 2) (bold yes)) (justify left bottom))) (property "Sheetfile" "usb.kicad_sch" (at 304.8 114.9 0) (effects (font (size 1.27 1.27)) (justify left top))) (pin "USB_DP_MCU" bidirectional (at 304.8 88.9 180) (uuid "49dbd9e8-615a-5718-8993-df0e348fc8d0") (effects (font (size 1.27 1.27)) (justify left))) (pin "USB_DM_MCU" bidirectional (at 304.8 91.44 180) (uuid "aed61e50-e556-55f8-bb30-603e24ea4f8b") (effects (font (size 1.27 1.27)) (justify left))) (pin "RUN" bidirectional (at 304.8 99.06 180) (uuid "21547bdb-d12a-5227-85df-2a8e31d8d8d6") (effects (font (size 1.27 1.27)) (justify left))) (pin "USB_HOST_SELECT" bidirectional (at 304.8 104.14 180) (uuid "86df4e18-aff7-59d8-83a8-bdefcfdf574f") (effects (font (size 1.27 1.27)) (justify left))) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809" (page "5")))))
-(text "USB-C device port, USB 2.0 hub," (exclude_from_sim no) (at 304.8 120.65 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "91bc4abe-3f85-5adb-ab99-afee20212fa4"))
-(text "USB-A host port, ESD, VBUS switch" (exclude_from_sim no) (at 304.8 123.95 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "06d8f452-0745-5c90-8f64-01a24dd3c80c"))
-(sheet (at 170.18 160.02) (size 55.88 30.48) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid "8dadfc4f-4a2f-52ca-9723-ffafb4658d83") (property "Sheetname" "Reset & Recovery" (at 170.18 159.32 0) (effects (font (size 2 2) (bold yes)) (justify left bottom))) (property "Sheetfile" "recovery.kicad_sch" (at 170.18 191.1 0) (effects (font (size 1.27 1.27)) (justify left top))) (pin "RECOVERY_Q" output (at 170.18 175.26 180) (uuid "9dd620cf-784a-5078-9b04-f03c8364ab87") (effects (font (size 1.27 1.27)) (justify left))) (pin "QSPI_CS" bidirectional (at 226.06 167.64 0) (uuid "303cffd0-d316-571f-a391-f04ce71692c7") (effects (font (size 1.27 1.27)) (justify right))) (pin "USB_HOST_SELECT" output (at 226.06 172.72 0) (uuid "cfa64e4b-2d8b-518d-872d-fcbaba5f2b1a") (effects (font (size 1.27 1.27)) (justify right))) (pin "RUN" output (at 226.06 177.8 0) (uuid "0968bfcf-d282-5d56-854a-582c9200d2d6") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809" (page "6")))))
-(text "Reset supervisor, recovery button / latch," (exclude_from_sim no) (at 170.18 196.85 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f4146c83-e77b-5643-bb6b-65a51f62a733"))
-(text "Amiga isolation, BOOTSEL" (exclude_from_sim no) (at 170.18 200.15 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "56890a1d-b95f-598e-940a-51f155e35a33"))
-(wire (pts (xy 96.52 81.28) (xy 170.18 81.28)) (stroke (width 0) (type default)) (uuid "97d1c4ab-970a-50b5-be8e-d3d0d14e422c"))
-(wire (pts (xy 96.52 83.82) (xy 170.18 83.82)) (stroke (width 0) (type default)) (uuid "5bf73924-7e21-5509-a053-dd348b7f4414"))
-(wire (pts (xy 96.52 86.36) (xy 170.18 86.36)) (stroke (width 0) (type default)) (uuid "27c36f58-ee61-5a4e-b4a2-6200c55fa319"))
-(wire (pts (xy 96.52 88.9) (xy 170.18 88.9)) (stroke (width 0) (type default)) (uuid "c87ad63c-4a0a-58da-b2ce-155128c4ded0"))
-(wire (pts (xy 96.52 91.44) (xy 170.18 91.44)) (stroke (width 0) (type default)) (uuid "83bbde6e-6cf7-5aad-bd70-96387b809657"))
-(wire (pts (xy 96.52 93.98) (xy 170.18 93.98)) (stroke (width 0) (type default)) (uuid "7680db66-1298-5969-999b-5982e9c1d23f"))
-(wire (pts (xy 96.52 96.52) (xy 170.18 96.52)) (stroke (width 0) (type default)) (uuid "abc4401f-cc52-5c2d-951e-1d88720d0c16"))
-(wire (pts (xy 96.52 99.06) (xy 170.18 99.06)) (stroke (width 0) (type default)) (uuid "f7648a06-f19b-5426-864d-ef1e2fc34e96"))
-(wire (pts (xy 96.52 101.6) (xy 170.18 101.6)) (stroke (width 0) (type default)) (uuid "018acb78-2c06-518d-87ac-ce0754db8190"))
-(wire (pts (xy 96.52 104.14) (xy 170.18 104.14)) (stroke (width 0) (type default)) (uuid "7c2760cd-5bee-5383-88bf-a07624d16413"))
-(wire (pts (xy 96.52 106.68) (xy 170.18 106.68)) (stroke (width 0) (type default)) (uuid "c06bbe6f-928f-5272-97e6-f164b0ad6f33"))
-(wire (pts (xy 96.52 109.22) (xy 170.18 109.22)) (stroke (width 0) (type default)) (uuid "d2d76ca7-45c3-5c58-ab24-8de580b59562"))
-(wire (pts (xy 96.52 111.76) (xy 170.18 111.76)) (stroke (width 0) (type default)) (uuid "05f7be54-c39c-5dc3-8eca-319fa28b4455"))
-(wire (pts (xy 96.52 114.3) (xy 170.18 114.3)) (stroke (width 0) (type default)) (uuid "db484ee4-00cf-5385-a437-2b5005a82cd5"))
-(wire (pts (xy 96.52 116.84) (xy 170.18 116.84)) (stroke (width 0) (type default)) (uuid "14f77470-a1fa-55d1-bf03-c4aeb644a3f1"))
-(wire (pts (xy 96.52 119.38) (xy 170.18 119.38)) (stroke (width 0) (type default)) (uuid "0d80e0c1-4337-532f-8ba5-434247acf8d2"))
-(wire (pts (xy 226.06 88.9) (xy 304.8 88.9)) (stroke (width 0) (type default)) (uuid "f9453d66-a592-5c50-a7ef-c11b0d6bbd7c"))
-(wire (pts (xy 226.06 91.44) (xy 304.8 91.44)) (stroke (width 0) (type default)) (uuid "697fdd9d-e358-5d23-afe7-6356b4785bda"))
-(wire (pts (xy 226.06 99.06) (xy 304.8 99.06)) (stroke (width 0) (type default)) (uuid "6284be4f-e534-507f-9085-a5732bd16321"))
-(wire (pts (xy 226.06 104.14) (xy 304.8 104.14)) (stroke (width 0) (type default)) (uuid "44b10990-c25b-50d1-8249-35fcd43688c1"))
-(wire (pts (xy 226.06 111.76) (xy 238.76 111.76)) (stroke (width 0) (type default)) (uuid "ab683461-3caf-54de-9471-506b00823e6c"))
-(wire (pts (xy 238.76 111.76) (xy 238.76 167.64)) (stroke (width 0) (type default)) (uuid "daf3d54f-b644-5f80-b7a5-798281cfef4d"))
-(wire (pts (xy 238.76 167.64) (xy 226.06 167.64)) (stroke (width 0) (type default)) (uuid "d6507fa0-ee68-56dd-9c67-b6d223d7ad3e"))
-(wire (pts (xy 226.06 172.72) (xy 256.54 172.72)) (stroke (width 0) (type default)) (uuid "138c787a-9727-5582-b52b-998ceba86e21"))
-(wire (pts (xy 256.54 172.72) (xy 256.54 104.14)) (stroke (width 0) (type default)) (uuid "42d5dd24-00d0-5d4f-8657-c8d220a01e0e"))
-(wire (pts (xy 226.06 177.8) (xy 266.7 177.8)) (stroke (width 0) (type default)) (uuid "9db25dd9-b904-5a2d-bf73-503dd96979f8"))
-(wire (pts (xy 266.7 177.8) (xy 266.7 99.06)) (stroke (width 0) (type default)) (uuid "0554688a-5c26-5631-9bfa-485efe5cba0d"))
-(wire (pts (xy 96.52 129.54) (xy 139.7 129.54)) (stroke (width 0) (type default)) (uuid "08f65c3f-306b-5038-b973-daeeb8cdcb52"))
-(wire (pts (xy 139.7 129.54) (xy 139.7 175.26)) (stroke (width 0) (type default)) (uuid "131f631c-6118-5a48-8dfb-91e466d2a688"))
-(wire (pts (xy 139.7 175.26) (xy 170.18 175.26)) (stroke (width 0) (type default)) (uuid "897ebc45-e067-57ed-8cb3-5c67a58335f4"))
-(junction (at 256.54 104.14) (diameter 0) (color 0 0 0 0) (uuid "33d977fc-e63b-556b-8e12-690fde89526d"))
-(junction (at 266.7 99.06) (diameter 0) (color 0 0 0 0) (uuid "de9e23ad-2ffd-59d0-8f36-4f01e1c1f07b"))
-(label "L_KCLK" (at 121.92 81.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "819498d2-675a-5600-b362-659ef37658c8"))
-(label "L_KDAT" (at 121.92 83.82 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6007f7d7-e534-5bed-adb2-32c2fe21af5e"))
-(label "L_P1_UP" (at 121.92 86.36 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "89efa263-11ab-5788-af20-5225da5dfab2"))
-(label "L_P1_DOWN" (at 121.92 88.9 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d663baf9-35b2-59fa-bcd2-c3c890486b45"))
-(label "L_P1_LEFT" (at 121.92 91.44 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6d03e599-918a-5392-bfb8-6d8d35afc763"))
-(label "L_P1_RIGHT" (at 121.92 93.98 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c556c519-8a26-56a6-83e7-59ec15ed1db6"))
-(label "L_P1_FIRE" (at 121.92 96.52 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "906fe244-cb44-58a7-b8f2-98dfdd3a43c6"))
-(label "L_P1_B2" (at 121.92 99.06 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4fcc7c5c-e5a4-5d10-9add-7ab63a61f20a"))
-(label "L_P1_B3" (at 121.92 101.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "911eec4b-ed89-5a43-b8a9-5c7ddd593af5"))
-(label "L_P2_UP" (at 121.92 104.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b3008937-ed3c-50ad-8150-8457b092a061"))
-(label "L_P2_DOWN" (at 121.92 106.68 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5f95e4ba-6dc6-5e15-90fe-5aa4d1b59e70"))
-(label "L_P2_LEFT" (at 121.92 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2de66152-8fe2-5c81-8e8d-aaaef36d4302"))
-(label "L_P2_RIGHT" (at 121.92 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "54024b9d-4606-52b2-8cf6-e5a4d427bfa3"))
-(label "L_P2_FIRE" (at 121.92 114.3 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fb0e36b0-b360-5fca-8da1-efacd9a608a6"))
-(label "L_P2_B2" (at 121.92 116.84 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "faa8ee9a-1790-5b00-a490-8a34ec51571a"))
-(label "L_P2_B3" (at 121.92 119.38 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9561c4d1-0f88-55ab-8ae7-6f7f1a10d4f9"))
-(label "USB_DP_MCU" (at 279.4 88.9 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c056c71b-c7b1-546e-b1eb-7b64a6fe6b15"))
-(label "USB_DM_MCU" (at 279.4 91.44 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8e6c56d9-a698-5a30-9acd-ca08323e1b1c"))
-(label "RUN" (at 279.4 99.06 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2695f00f-8004-55e1-9eea-9f564f93c0eb"))
-(label "USB_HOST_SELECT" (at 279.4 104.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "582ec965-de69-50c6-987c-0c12957752e7"))
-(label "QSPI_CS" (at 238.76 139.7 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "353b3fb5-7908-5ea0-896e-1db4e1960164"))
-(label "RECOVERY_Q" (at 109.22 129.54 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "27cf68b8-c5d3-5377-b262-8c2e2038debe"))
-(text "Design notes" (exclude_from_sim no) (at 25.4 215.9 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "53f6458e-bf04-53d7-bd35-0f7e23d02a1f"))
-(text "r7 PROTOTYPE - RP2350A + RM2; all assembled components on top." (exclude_from_sim no) (at 25.4 222.25 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "858940b4-3ed8-5b51-aa6e-0f4aa75d42b5"))
-(text "3V3 bus switches with 5V-tolerant I/O; GPIO must drive LOW or release." (exclude_from_sim no) (at 25.4 226.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d8dca0d8-0124-5c98-a30b-88979ddd4c12"))
-(text "Pull-ups: eight isolated 4 x 10k arrays; 16 channels retained." (exclude_from_sim no) (at 25.4 231.15 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c4844da1-6ba4-52c1-bf77-16808ae272ea"))
-(text "H1-H4: shared OLED / case mounts, 30.50 x 28.60 mm; M3 nylon spacers." (exclude_from_sim no) (at 25.4 235.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "328fc4bf-ac33-5128-9408-8f3f9d641872"))
-(text "Mini-DIN: A4000 keyboard protocol; DE9 pin 7 is NC on both ports." (exclude_from_sim no) (at 25.4 240.05 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "26514cbc-3ed7-5b42-8550-2d57533cb2e4"))
-(text "Power: mini-DIN pin 4 remains usable; USB-C automatically takes priority." (exclude_from_sim no) (at 25.4 244.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1d2506ae-1933-59ea-a611-08682f232bd9"))
-(text "Recovery: USB-C powers the controller, selects USB service and isolates Amiga signals." (exclude_from_sim no) (at 25.4 248.95 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a2ed0662-1a17-5cee-a912-83400f552676"))
-(text "J2 is a group of bare top-side test pads, not a fitted pin header." (exclude_from_sim no) (at 25.4 253.4 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fc772ab0-d71d-5b89-83cd-e3fd26708c21"))
-(text "Supply rails (GND, +3V3, +1V1, SYS_5V, AMIGA_5V, USB_5V, USB_C_VBUS) connect by global power symbols." (exclude_from_sim no) (at 25.4 257.85 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6d29462a-4d5a-54c4-9072-e95c1125afdd"))
-(sheet_instances (path "/" (page "1")))
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ff2744a6-52b1-58c8-86a8-fcabde260809")
+	(paper "A3")
+	(title_block
+		(title "AmigaHID r7 - Overview")
+		(date "2026-12-10")
+		(rev "AmigaHID r7")
+		(company "AmigaHID")
+	)
+	(lib_symbols)
+	(text "USB-A host port, ESD, VBUS switch"
+		(exclude_from_sim no)
+		(at 304.8 123.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "06d8f452-0745-5c90-8f64-01a24dd3c80c")
+	)
+	(text "Power: mini-DIN pin 4 remains usable; USB-C automatically takes priority."
+		(exclude_from_sim no)
+		(at 25.4 244.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d2506ae-1933-59ea-a611-08682f232bd9")
+	)
+	(text "Mini-DIN: A4000 keyboard protocol; DE9 pin 7 is NC on both ports."
+		(exclude_from_sim no)
+		(at 25.4 240.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "26514cbc-3ed7-5b42-8550-2d57533cb2e4")
+	)
+	(text "H1-H4: shared OLED / case mounts, 30.50 x 28.60 mm; M3 nylon spacers."
+		(exclude_from_sim no)
+		(at 25.4 235.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "328fc4bf-ac33-5128-9408-8f3f9d641872")
+	)
+	(text "RP2350A, QSPI flash, 12 MHz crystal,"
+		(exclude_from_sim no)
+		(at 170.18 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b3348c9-c93e-5ed5-87d0-82c1dd0b7292")
+	)
+	(text "Design notes"
+		(exclude_from_sim no)
+		(at 25.4 215.9 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "53f6458e-bf04-53d7-bd35-0f7e23d02a1f")
+	)
+	(text "Amiga isolation, BOOTSEL"
+		(exclude_from_sim no)
+		(at 170.18 200.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56890a1d-b95f-598e-940a-51f155e35a33")
+	)
+	(text "USB-C / Amiga 5 V source selection,"
+		(exclude_from_sim no)
+		(at 304.8 196.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "573e34db-78cf-586e-beac-08961f5c7729")
+	)
+	(text "joystick DE9 x2, keyboard mini-DIN"
+		(exclude_from_sim no)
+		(at 45.72 144.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d104f38-049f-5b76-9a4f-643efb5df5a3")
+	)
+	(text "Supply rails (GND, +3V3, +1V1, SYS_5V, AMIGA_5V, USB_5V, USB_C_VBUS) connect by global power symbols."
+		(exclude_from_sim no)
+		(at 25.4 257.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d29462a-4d5a-54c4-9072-e95c1125afdd")
+	)
+	(text "3.3 V bus switches, 5 V / 3.3 V pull-ups,"
+		(exclude_from_sim no)
+		(at 45.72 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "704d0bce-bfa0-55bb-926c-4c12340ddb94")
+	)
+	(text "AmigaHID r7 - RP2350A + RM2; all assembled components on top."
+		(exclude_from_sim no)
+		(at 25.4 222.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "858940b4-3ed8-5b51-aa6e-0f4aa75d42b5")
+	)
+	(text "AmigaHID r7 - block diagram"
+		(exclude_from_sim no)
+		(at 25.4 40.64 0)
+		(effects
+			(font
+				(size 2.5 2.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f111de9-a1ed-5811-8499-324379826f86")
+	)
+	(text "USB-C device port, USB 2.0 hub,"
+		(exclude_from_sim no)
+		(at 304.8 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "91bc4abe-3f85-5adb-ab99-afee20212fa4")
+	)
+	(text "Recovery: USB-C powers the controller, selects USB service and isolates Amiga signals."
+		(exclude_from_sim no)
+		(at 25.4 248.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2ed0662-1a17-5cee-a912-83400f552676")
+	)
+	(text "SYS_5V -> +3V3 buck (rails are global)"
+		(exclude_from_sim no)
+		(at 304.8 200.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6f34a50-1382-59e5-80a3-95efae371e15")
+	)
+	(text "RM2 wireless, menu switch, OLED, debug pads"
+		(exclude_from_sim no)
+		(at 170.18 144.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a887640b-4f74-59ba-8e37-791ef924df4e")
+	)
+	(text "Pull-ups: eight isolated 4 x 10k arrays; 16 channels retained."
+		(exclude_from_sim no)
+		(at 25.4 231.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4844da1-6ba4-52c1-bf77-16808ae272ea")
+	)
+	(text "3V3 bus switches with 5V-tolerant I/O; GPIO must drive LOW or release."
+		(exclude_from_sim no)
+		(at 25.4 226.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8dca0d8-0124-5c98-a30b-88979ddd4c12")
+	)
+	(text "Reset supervisor, recovery button / latch,"
+		(exclude_from_sim no)
+		(at 170.18 196.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4146c83-e77b-5643-bb6b-65a51f62a733")
+	)
+	(text "J2 is a group of bare top-side test pads, not a fitted pin header."
+		(exclude_from_sim no)
+		(at 25.4 253.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc772ab0-d71d-5b89-83cd-e3fd26708c21")
+	)
+	(junction
+		(at 256.54 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33d977fc-e63b-556b-8e12-690fde89526d")
+	)
+	(junction
+		(at 266.7 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de9e23ad-2ffd-59d0-8f36-4f01e1c1f07b")
+	)
+	(wire
+		(pts
+			(xy 96.52 101.6) (xy 170.18 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "018acb78-2c06-518d-87ac-ce0754db8190")
+	)
+	(wire
+		(pts
+			(xy 266.7 177.8) (xy 266.7 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0554688a-5c26-5631-9bfa-485efe5cba0d")
+	)
+	(wire
+		(pts
+			(xy 96.52 111.76) (xy 170.18 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05f7be54-c39c-5dc3-8eca-319fa28b4455")
+	)
+	(wire
+		(pts
+			(xy 96.52 129.54) (xy 139.7 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08f65c3f-306b-5038-b973-daeeb8cdcb52")
+	)
+	(wire
+		(pts
+			(xy 96.52 119.38) (xy 170.18 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d80e0c1-4337-532f-8ba5-434247acf8d2")
+	)
+	(wire
+		(pts
+			(xy 139.7 129.54) (xy 139.7 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "131f631c-6118-5a48-8dfb-91e466d2a688")
+	)
+	(wire
+		(pts
+			(xy 226.06 172.72) (xy 256.54 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "138c787a-9727-5582-b52b-998ceba86e21")
+	)
+	(wire
+		(pts
+			(xy 96.52 116.84) (xy 170.18 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14f77470-a1fa-55d1-bf03-c4aeb644a3f1")
+	)
+	(wire
+		(pts
+			(xy 96.52 86.36) (xy 170.18 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27c36f58-ee61-5a4e-b4a2-6200c55fa319")
+	)
+	(wire
+		(pts
+			(xy 256.54 172.72) (xy 256.54 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42d5dd24-00d0-5d4f-8657-c8d220a01e0e")
+	)
+	(wire
+		(pts
+			(xy 226.06 104.14) (xy 304.8 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44b10990-c25b-50d1-8249-35fcd43688c1")
+	)
+	(wire
+		(pts
+			(xy 96.52 83.82) (xy 170.18 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bf73924-7e21-5509-a053-dd348b7f4414")
+	)
+	(wire
+		(pts
+			(xy 226.06 99.06) (xy 304.8 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6284be4f-e534-507f-9085-a5732bd16321")
+	)
+	(wire
+		(pts
+			(xy 226.06 91.44) (xy 304.8 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "697fdd9d-e358-5d23-afe7-6356b4785bda")
+	)
+	(wire
+		(pts
+			(xy 96.52 93.98) (xy 170.18 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7680db66-1298-5969-999b-5982e9c1d23f")
+	)
+	(wire
+		(pts
+			(xy 96.52 104.14) (xy 170.18 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c2760cd-5bee-5383-88bf-a07624d16413")
+	)
+	(wire
+		(pts
+			(xy 96.52 91.44) (xy 170.18 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83bbde6e-6cf7-5aad-bd70-96387b809657")
+	)
+	(wire
+		(pts
+			(xy 139.7 175.26) (xy 170.18 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "897ebc45-e067-57ed-8cb3-5c67a58335f4")
+	)
+	(wire
+		(pts
+			(xy 96.52 81.28) (xy 170.18 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97d1c4ab-970a-50b5-be8e-d3d0d14e422c")
+	)
+	(wire
+		(pts
+			(xy 226.06 177.8) (xy 266.7 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9db25dd9-b904-5a2d-bf73-503dd96979f8")
+	)
+	(wire
+		(pts
+			(xy 226.06 111.76) (xy 238.76 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab683461-3caf-54de-9471-506b00823e6c")
+	)
+	(wire
+		(pts
+			(xy 96.52 96.52) (xy 170.18 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abc4401f-cc52-5c2d-951e-1d88720d0c16")
+	)
+	(wire
+		(pts
+			(xy 96.52 106.68) (xy 170.18 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c06bbe6f-928f-5272-97e6-f164b0ad6f33")
+	)
+	(wire
+		(pts
+			(xy 96.52 88.9) (xy 170.18 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c87ad63c-4a0a-58da-b2ce-155128c4ded0")
+	)
+	(wire
+		(pts
+			(xy 96.52 109.22) (xy 170.18 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2d76ca7-45c3-5c58-ab24-8de580b59562")
+	)
+	(wire
+		(pts
+			(xy 238.76 167.64) (xy 226.06 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6507fa0-ee68-56dd-9c67-b6d223d7ad3e")
+	)
+	(wire
+		(pts
+			(xy 238.76 111.76) (xy 238.76 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daf3d54f-b644-5f80-b7a5-798281cfef4d")
+	)
+	(wire
+		(pts
+			(xy 96.52 114.3) (xy 170.18 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db484ee4-00cf-5385-a437-2b5005a82cd5")
+	)
+	(wire
+		(pts
+			(xy 96.52 99.06) (xy 170.18 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7648a06-f19b-5426-864d-ef1e2fc34e96")
+	)
+	(wire
+		(pts
+			(xy 226.06 88.9) (xy 304.8 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9453d66-a592-5c50-a7ef-c11b0d6bbd7c")
+	)
+	(label "RUN"
+		(at 279.4 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2695f00f-8004-55e1-9eea-9f564f93c0eb")
+	)
+	(label "RECOVERY_Q"
+		(at 109.22 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "27cf68b8-c5d3-5377-b262-8c2e2038debe")
+	)
+	(label "L_P2_LEFT"
+		(at 121.92 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2de66152-8fe2-5c81-8e8d-aaaef36d4302")
+	)
+	(label "QSPI_CS"
+		(at 238.76 139.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "353b3fb5-7908-5ea0-896e-1db4e1960164")
+	)
+	(label "L_P1_B2"
+		(at 121.92 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4fcc7c5c-e5a4-5d10-9add-7ab63a61f20a")
+	)
+	(label "L_P2_RIGHT"
+		(at 121.92 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "54024b9d-4606-52b2-8cf6-e5a4d427bfa3")
+	)
+	(label "USB_HOST_SELECT"
+		(at 279.4 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "582ec965-de69-50c6-987c-0c12957752e7")
+	)
+	(label "L_P2_DOWN"
+		(at 121.92 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f95e4ba-6dc6-5e15-90fe-5aa4d1b59e70")
+	)
+	(label "L_KDAT"
+		(at 121.92 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6007f7d7-e534-5bed-adb2-32c2fe21af5e")
+	)
+	(label "L_P1_LEFT"
+		(at 121.92 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d03e599-918a-5392-bfb8-6d8d35afc763")
+	)
+	(label "L_KCLK"
+		(at 121.92 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "819498d2-675a-5600-b362-659ef37658c8")
+	)
+	(label "L_P1_UP"
+		(at 121.92 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89efa263-11ab-5788-af20-5225da5dfab2")
+	)
+	(label "USB_DM_MCU"
+		(at 279.4 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e6c56d9-a698-5a30-9acd-ca08323e1b1c")
+	)
+	(label "L_P1_FIRE"
+		(at 121.92 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "906fe244-cb44-58a7-b8f2-98dfdd3a43c6")
+	)
+	(label "L_P1_B3"
+		(at 121.92 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "911eec4b-ed89-5a43-b8a9-5c7ddd593af5")
+	)
+	(label "L_P2_B3"
+		(at 121.92 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9561c4d1-0f88-55ab-8ae7-6f7f1a10d4f9")
+	)
+	(label "L_P2_UP"
+		(at 121.92 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3008937-ed3c-50ad-8150-8457b092a061")
+	)
+	(label "USB_DP_MCU"
+		(at 279.4 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c056c71b-c7b1-546e-b1eb-7b64a6fe6b15")
+	)
+	(label "L_P1_RIGHT"
+		(at 121.92 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c556c519-8a26-56a6-83e7-59ec15ed1db6")
+	)
+	(label "L_P1_DOWN"
+		(at 121.92 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d663baf9-35b2-59fa-bcd2-c3c890486b45")
+	)
+	(label "L_P2_B2"
+		(at 121.92 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "faa8ee9a-1790-5b00-a490-8a34ec51571a")
+	)
+	(label "L_P2_FIRE"
+		(at 121.92 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb0e36b0-b360-5fca-8da1-efacd9a608a6")
+	)
+	(sheet
+		(at 304.8 160.02)
+		(size 55.88 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "21f82cae-1bb7-532e-8931-8f5f8682699c")
+		(property "Sheetname" "Power"
+			(at 304.8 159.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 304.8 191.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 45.72 76.2)
+		(size 50.8 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2aea3dab-5b50-5a48-8c3c-af45ea3ac90d")
+		(property "Sheetname" "Amiga I/O"
+			(at 45.72 75.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "amiga_io.kicad_sch"
+			(at 45.72 135.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "L_KCLK" bidirectional
+			(at 96.52 81.28 0)
+			(uuid "41c48206-4e52-592f-8f13-673bcaf54f3d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_KDAT" bidirectional
+			(at 96.52 83.82 0)
+			(uuid "f4b8a4a8-eab7-5379-b2e0-5287c3b7ac8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P1_UP" bidirectional
+			(at 96.52 86.36 0)
+			(uuid "25cc2d57-08c2-5fcc-8ab8-79fea299465f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P1_DOWN" bidirectional
+			(at 96.52 88.9 0)
+			(uuid "5f4bd934-1e10-5f75-a6f6-d272db63492d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P1_LEFT" bidirectional
+			(at 96.52 91.44 0)
+			(uuid "9ae3b2fc-b080-586a-a5a9-0571935064d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P1_RIGHT" bidirectional
+			(at 96.52 93.98 0)
+			(uuid "d9bd0c97-9a87-5c56-8b99-7a0d9a6f5c2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P1_FIRE" bidirectional
+			(at 96.52 96.52 0)
+			(uuid "bfd82fdb-ab35-5bec-9860-0e98f49c314b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P1_B2" bidirectional
+			(at 96.52 99.06 0)
+			(uuid "25575ce8-f112-53a6-8776-6a31cee899cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P1_B3" bidirectional
+			(at 96.52 101.6 0)
+			(uuid "90ca2e14-c348-5ba6-b201-a0da19c86f14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P2_UP" bidirectional
+			(at 96.52 104.14 0)
+			(uuid "1816a696-2ba3-5b4b-848f-8ebc6aeda4f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P2_DOWN" bidirectional
+			(at 96.52 106.68 0)
+			(uuid "b2cb8310-9c19-5b8a-b7c9-e8f3d348dd05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P2_LEFT" bidirectional
+			(at 96.52 109.22 0)
+			(uuid "8cc3f4b2-684b-50c1-bc71-4c43f62ea617")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P2_RIGHT" bidirectional
+			(at 96.52 111.76 0)
+			(uuid "0e569aae-2a41-5f89-8bc1-d0d3d086bbdf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P2_FIRE" bidirectional
+			(at 96.52 114.3 0)
+			(uuid "1dcf50fd-1b47-5143-9f80-7ad494583a73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P2_B2" bidirectional
+			(at 96.52 116.84 0)
+			(uuid "e183fe83-fdcf-5540-a25c-13050323d08a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "L_P2_B3" bidirectional
+			(at 96.52 119.38 0)
+			(uuid "50889d0b-83c6-5d18-afb8-f1fb94d31bb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RECOVERY_Q" input
+			(at 96.52 129.54 0)
+			(uuid "621556fe-e5eb-5983-9f81-703779584e67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 304.8 76.2)
+		(size 55.88 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "74690397-5344-55cf-b0c1-1127ba962b8d")
+		(property "Sheetname" "USB"
+			(at 304.8 75.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 304.8 114.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_DP_MCU" bidirectional
+			(at 304.8 88.9 180)
+			(uuid "49dbd9e8-615a-5718-8993-df0e348fc8d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DM_MCU" bidirectional
+			(at 304.8 91.44 180)
+			(uuid "aed61e50-e556-55f8-bb30-603e24ea4f8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RUN" bidirectional
+			(at 304.8 99.06 180)
+			(uuid "21547bdb-d12a-5227-85df-2a8e31d8d8d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_HOST_SELECT" bidirectional
+			(at 304.8 104.14 180)
+			(uuid "86df4e18-aff7-59d8-83a8-bdefcfdf574f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 170.18 160.02)
+		(size 55.88 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8dadfc4f-4a2f-52ca-9723-ffafb4658d83")
+		(property "Sheetname" "Reset & Recovery"
+			(at 170.18 159.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "recovery.kicad_sch"
+			(at 170.18 191.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RECOVERY_Q" output
+			(at 170.18 175.26 180)
+			(uuid "9dd620cf-784a-5078-9b04-f03c8364ab87")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "QSPI_CS" bidirectional
+			(at 226.06 167.64 0)
+			(uuid "303cffd0-d316-571f-a391-f04ce71692c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_HOST_SELECT" output
+			(at 226.06 172.72 0)
+			(uuid "cfa64e4b-2d8b-518d-872d-fcbaba5f2b1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RUN" output
+			(at 226.06 177.8 0)
+			(uuid "0968bfcf-d282-5d56-854a-582c9200d2d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 170.18 76.2)
+		(size 55.88 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "edc230b2-1bff-577e-8434-477faad4fc4b")
+		(property "Sheetname" "Controller"
+			(at 170.18 75.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "controller.kicad_sch"
+			(at 170.18 135.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "L_KCLK" bidirectional
+			(at 170.18 81.28 180)
+			(uuid "0f9ff8ee-ba73-55d5-a41b-70ada6d32870")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_KDAT" bidirectional
+			(at 170.18 83.82 180)
+			(uuid "0615590c-f4aa-5f27-9ad8-2c5531289e44")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P1_UP" bidirectional
+			(at 170.18 86.36 180)
+			(uuid "a46360e8-702c-5f7a-b13b-2772742ca79f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P1_DOWN" bidirectional
+			(at 170.18 88.9 180)
+			(uuid "29e5785c-5777-530b-9e9e-d37cc3208d0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P1_LEFT" bidirectional
+			(at 170.18 91.44 180)
+			(uuid "74763b6a-ec16-57e5-a882-bdd501e13d46")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P1_RIGHT" bidirectional
+			(at 170.18 93.98 180)
+			(uuid "86345188-6d52-58b6-a0e6-b258d42029cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P1_FIRE" bidirectional
+			(at 170.18 96.52 180)
+			(uuid "117a13e4-20d8-53a8-96e7-74ab1cef7e12")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P1_B2" bidirectional
+			(at 170.18 99.06 180)
+			(uuid "e0492076-dcfe-5d40-b18a-cc15953f801f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P1_B3" bidirectional
+			(at 170.18 101.6 180)
+			(uuid "7a6c9fa6-350b-561b-9150-6a206d6d3c6a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P2_UP" bidirectional
+			(at 170.18 104.14 180)
+			(uuid "40e1464b-0613-5c4c-883b-f250f8bd63f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P2_DOWN" bidirectional
+			(at 170.18 106.68 180)
+			(uuid "e966b2cb-ee9c-56ea-9d31-cc105ee0cba1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P2_LEFT" bidirectional
+			(at 170.18 109.22 180)
+			(uuid "d4e6ff29-3bf4-5e07-a804-cc1b181d0adf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P2_RIGHT" bidirectional
+			(at 170.18 111.76 180)
+			(uuid "ea4ad8be-5bd3-559a-859a-5279acd4ef15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P2_FIRE" bidirectional
+			(at 170.18 114.3 180)
+			(uuid "d9fcfd0d-4c95-53b8-aaf0-1fe81942dcd4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P2_B2" bidirectional
+			(at 170.18 116.84 180)
+			(uuid "aaec182a-3118-56b8-ac53-564bbdffef18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "L_P2_B3" bidirectional
+			(at 170.18 119.38 180)
+			(uuid "a50522f7-3c1f-5fc0-86a9-8a4baf2b9356")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DP_MCU" bidirectional
+			(at 226.06 88.9 0)
+			(uuid "26555925-868b-5805-9e41-2659aafff211")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DM_MCU" bidirectional
+			(at 226.06 91.44 0)
+			(uuid "3e370bf8-4267-5122-a374-936c6e25ba9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RUN" input
+			(at 226.06 99.06 0)
+			(uuid "917cf9f6-32f1-5b7a-8c2c-2e98422ed086")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_HOST_SELECT" bidirectional
+			(at 226.06 104.14 0)
+			(uuid "baa39440-06f2-5942-91f0-2919839a76c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "QSPI_CS" output
+			(at 226.06 111.76 0)
+			(uuid "6d7b724b-cc8c-5e9b-be5f-e17e5714b676")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )

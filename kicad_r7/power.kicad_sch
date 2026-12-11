@@ -1,123 +1,5707 @@
-(kicad_sch (version 20250114) (generator "eeschema") (generator_version "10.0") (uuid "a83f67a8-0545-5652-abb2-9a494970b81b") (paper "A3")
-(title_block (title "AmigaHID r7 - Power") (date "2026-12-10") (rev "7 prototype") (company "AmigaHID"))
-(lib_symbols (symbol "r7:AP63203WU-7" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 5.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "AP63203WU-7" (at 0 2.54 0) (effects (font (size 1.27 1.27)))) (symbol "AP63203WU-7_0_1" (rectangle (start -10.16 2.54) (end 10.16 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "AP63203WU-7_1_1" (pin power_in line (at -15.24 0.0 0) (length 5.08) (name "VIN" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1))))) (pin input line (at -15.24 -2.54 0) (length 5.08) (name "EN" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1))))) (pin power_in line (at -15.24 -5.08 0) (length 5.08) (name "GND" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1))))) (pin passive line (at 15.24 0.0 180) (length 5.08) (name "BST" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1))))) (pin power_out line (at 15.24 -2.54 180) (length 5.08) (name "SW" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1))))) (pin input line (at 15.24 -5.08 180) (length 5.08) (name "FB" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))))
-(symbol "r7:C" (pin_numbers (hide yes)) (pin_names (offset 0.254)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "C" (at 0.635 2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "C" (at 0.635 -2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 0.9652 -3.81 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Unpolarized capacitor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "cap capacitor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "C_*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "C_0_1" (polyline (pts (xy -2.032 0.762) (xy 2.032 0.762)) (stroke (width 0.508) (type default)) (fill (type none))) (polyline (pts (xy -2.032 -0.762) (xy 2.032 -0.762)) (stroke (width 0.508) (type default)) (fill (type none)))) (symbol "C_1_1" (pin passive line (at 0 3.81 270) (length 2.794) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 2.794) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
-(symbol "r7:GND" (power global) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "#PWR" (at 0 -6.35 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 0 -3.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol: ground net GND" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "GND_0_1" (polyline (pts (xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "GND_1_1" (pin power_in line (at 0 0 270) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
-(symbol "r7:PWR_FLAG" (power global) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "#FLG" (at 0 1.905 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "PWR_FLAG" (at 0 3.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Special symbol for telling ERC where power comes from" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "flag power" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "PWR_FLAG_0_0" (pin power_out line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (symbol "PWR_FLAG_0_1" (polyline (pts (xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)) (stroke (width 0) (type default)) (fill (type none)))) (embedded_fonts no))
-(symbol "r7:PWR_RAIL" (power global) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "#PWR" (at 0 -3.81 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "PWR_RAIL" (at 0 3.556 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol: global supply net named by its Value" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "PWR_RAIL_0_1" (polyline (pts (xy -0.762 1.27) (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "PWR_RAIL_1_1" (pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
-(symbol "r7:R" (pin_numbers (hide yes)) (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 2.032 0 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "R" (at 0 0 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at -1.778 0 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Resistor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "R res resistor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "R_*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "R_0_1" (rectangle (start -1.016 -2.54) (end 1.016 2.54) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "R_1_1" (pin passive line (at 0 3.81 270) (length 1.27) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 1.27) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
-(symbol "r7:SRN4018-4R7M" (pin_names (offset 0) (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "U" (id 0) (at 0 5.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "SRN4018-4R7M" (id 1) (at 0 -5.08 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "lcsc:IND-SMD_L4.0-W4.0_SRN4018TA" (id 2) (at 0 -7.62 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://www.lcsc.com/datasheet/C780206.pdf" (id 3) (at 0 -10.16 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "BOURNS" (id 4) (at 0 -12.70 0) (effects (font (size 1.27 1.27)) hide)) (property "MPN" "SRN4018-4R7M" (id 5) (at 0 -15.24 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC Part" "C780206" (id 6) (at 0 -17.78 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "Power Inductors" (id 8) (at 0 -20.32 0) (effects (font (size 1.27 1.27)) hide)) (symbol "SRN4018-4R7M_0_1" (arc (start -2.27 0.02) (mid -3.28 1.11) (end -4.29 0.02) (stroke (width 0) (type default)) (fill (type none))) (arc (start -0.11 0.02) (mid -1.12 1.11) (end -2.13 0.02) (stroke (width 0) (type default)) (fill (type none))) (arc (start 2.04 0.02) (mid 1.03 1.11) (end 0.02 0.02) (stroke (width 0) (type default)) (fill (type none))) (arc (start 4.23 0.02) (mid 3.22 1.09) (end 2.21 0.02) (stroke (width 0) (type default)) (fill (type none))) (pin passive line (at 5.08 -0.00 180) (length 1.27) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at -5.08 -0.00 0) (length 1.27) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))))
-(symbol "r7:TPS2116DRLR" (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 8.89 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPS2116DRLR" (at 0 -8.89 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "model:SOT-583-8_L2.1-W1.6-P0.50-LS1.6-BL" (at 0 -11.43 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://www.lcsc.com/datasheet/C3235557.pdf" (at 0 -13.97 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "TI(德州仪器)" (at 0 -16.51 0) (effects (font (size 1.27 1.27)) hide)) (property "MPN" "TPS2116DRLR" (at 0 -19.05 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC Part" "C3235557" (at 0 -21.59 0) (effects (font (size 1.27 1.27)) hide)) (symbol "TPS2116DRLR_0_1" (rectangle (start -8.89 6.35) (end 8.89 -6.35) (stroke (width 0) (type default)) (fill (type background))) (circle (center -7.62 5.08) (radius 0.38) (stroke (width 0) (type default)) (fill (type none))) (pin power_in line (at 1.27 -8.89 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin power_out line (at 11.43 3.81 180) (length 2.54) (name "VOUT" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin power_in line (at -11.43 3.81 0) (length 2.54) (name "VIN1" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin input line (at -11.43 -1.27 0) (length 2.54) (name "PR1" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin input line (at -11.43 1.27 0) (length 2.54) (name "MODE" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin power_in line (at -11.43 -3.81 0) (length 2.54) (name "VIN2" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin passive line (at 11.43 1.27 180) (length 2.54) (name "VOUT" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin open_collector line (at 11.43 -1.27 180) (length 2.54) (name "ST" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))))))
-(symbol (lib_id "r7:TPS2116DRLR") (at 125.73 69.85 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e75fdf02-64c5-5958-8bdd-f4cfef4e93cc") (property "Reference" "U10" (at 125.73 59.5 0) (effects (font (size 1.27 1.27))))(property "Value" "TPS2116DRLR / automatic power" (at 125.73 61.5 0) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:SOT-583-8_L2.1-W1.6-P0.50-LS1.6-BL" (at 125.73 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://www.lcsc.com/product-detail/C3235557.html" (at 125.73 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C3235557" (at 125.73 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "TPS2116DRLR" (at 125.73 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "Texas Instruments" (at 125.73 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C3235557.html" (at 125.73 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "USB-C priority, keyboard connector fallback; 30k/10k sets nominal 4.0V switching threshold. Reverse-current blocking; no guaranteed 100mA input current limit." (at 125.73 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 125.73 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 125.73 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "ea4611dd-a619-5488-b65c-d0cbe5fa8782"))(pin "2" (uuid "5b2b38df-bb0f-5fae-9484-64a2715345a6"))(pin "3" (uuid "3a7e8914-edc0-5e1e-90c4-1f0940539d66"))(pin "4" (uuid "301edc69-c3de-511f-b03f-295fe44d6604"))(pin "5" (uuid "c0819fd3-ebeb-5da7-aeb9-142b974a3e5b"))(pin "6" (uuid "7d4ce3bb-95ce-5370-97a4-5135f02a833a"))(pin "7" (uuid "ebec0fdc-18c1-53b9-a3e8-12815dce7495"))(pin "8" (uuid "780e234d-cd79-5a64-bf2c-1b68c3c5e961"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "U10") (unit 1)))))
-(symbol (lib_id "r7:C") (at 76.2 69.85 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a1c95673-726f-50f3-a33e-af5cb2357a34") (property "Reference" "C36" (at 78.74 68.58 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7u / 10V" (at 78.74 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "lcsc:C0402" (at 76.2 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A475MP5NRNC_4-7uF-475-20-10V_C23733.html" (at 76.2 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C23733" (at 76.2 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "CL05A475MP5NRNC" (at 76.2 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "SAMSUNG(三星)" (at 76.2 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C23733.html" (at 76.2 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "" (at 76.2 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 76.2 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 76.2 69.85 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "cb1d92c1-8ffb-52ba-ad18-0f923a71f8d2"))(pin "2" (uuid "42bf6e65-3bdb-5477-b4f4-7ee31056e284"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "C36") (unit 1)))))
-(symbol (lib_id "r7:R") (at 96.52 71.12 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9a134859-52ae-522b-83aa-6866f21cd4a8") (property "Reference" "R24" (at 96.52 67.82 90) (effects (font (size 1.27 1.27))))(property "Value" "30k" (at 96.52 74.42 90) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:R0402" (at 96.52 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://www.lcsc.com/product-detail/C25776.html" (at 96.52 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C25776" (at 96.52 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "0402WGF3002TCE" (at 96.52 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "UNI-ROYAL" (at 96.52 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C25776.html" (at 96.52 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "" (at 96.52 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 96.52 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 96.52 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "6e840e90-811f-586b-9904-564e09fead45"))(pin "2" (uuid "bb6f6064-a4fc-5252-8fcc-bd6a0133afde"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "R24") (unit 1)))))
-(symbol (lib_id "r7:R") (at 104.14 74.93 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b346d5de-55e5-5cd6-9e2b-420615672c7f") (property "Reference" "R25" (at 106.68 73.66 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10k" (at 106.68 76.2 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "lcsc:R0402" (at 104.14 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html" (at 104.14 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C25744" (at 104.14 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "0402WGF1002TCE" (at 104.14 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "UNI-ROYAL(厚声)" (at 104.14 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C25744.html" (at 104.14 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "" (at 104.14 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 104.14 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 104.14 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "8f3da1a8-2552-5235-a00b-eb6ff14b88c3"))(pin "2" (uuid "abfaf20a-0568-5014-8afc-b8124af3d938"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "R25") (unit 1)))))
-(symbol (lib_id "r7:C") (at 76.2 100.33 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0c9e748c-2eb4-50bf-8932-133e154df61c") (property "Reference" "C37" (at 78.74 99.06 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "4.7u / 10V" (at 78.74 101.6 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "lcsc:C0402" (at 76.2 100.33 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A475MP5NRNC_4-7uF-475-20-10V_C23733.html" (at 76.2 100.33 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C23733" (at 76.2 100.33 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "CL05A475MP5NRNC" (at 76.2 100.33 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "SAMSUNG(三星)" (at 76.2 100.33 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C23733.html" (at 76.2 100.33 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "" (at 76.2 100.33 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 76.2 100.33 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 76.2 100.33 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "2195bc0b-ff1b-55d0-b25b-806671cf41e2"))(pin "2" (uuid "10b376da-1c6f-5073-8f2f-1a2b1cdbd379"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "C37") (unit 1)))))
-(symbol (lib_id "r7:AP63203WU-7") (at 243.84 68.58 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a0a1ee5c-0fe3-5d4a-98f7-82c089276cdf") (property "Reference" "U6" (at 243.84 62.04 0) (effects (font (size 1.27 1.27))))(property "Value" "AP63203WU-7 / 3V3" (at 243.84 64.04 0) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL" (at 243.84 68.58 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://www.lcsc.com/datasheet/C780769.pdf" (at 243.84 68.58 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C780769" (at 243.84 68.58 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "AP63203WU-7" (at 243.84 68.58 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "DIODES(美台)" (at 243.84 68.58 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C780769.html" (at 243.84 68.58 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "3V3 buck from diode-OR SYS_5V. Normal: Amiga power. Recovery: USB-C power. Verify minimum input after diode drop, inrush and USB recovery current." (at 243.84 68.58 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 243.84 68.58 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 243.84 68.58 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "3" (uuid "ee10d209-b2e4-5c37-95ab-93dfa02831a4"))(pin "2" (uuid "84472e46-584c-5368-94a7-fe75d8d6a5e8"))(pin "4" (uuid "c7f820c7-fece-5d15-a56e-145e83c84fbe"))(pin "6" (uuid "f6012659-188b-59bd-b0bc-8073bbcaec84"))(pin "5" (uuid "f2a62c5e-0127-51cd-8108-866630e67302"))(pin "1" (uuid "27878021-708f-574e-b0dd-236a921c7b7e"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "U6") (unit 1)))))
-(symbol (lib_id "r7:C") (at 210.82 72.39 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c29a7dea-4d41-5eb8-827c-1f4b4b180c10") (property "Reference" "C9" (at 213.36 71.12 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10u / 25V" (at 213.36 73.66 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "lcsc:C0805" (at 210.82 72.39 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21A106KAYNNNE_10uF-106-10-25V_C15850.html" (at 210.82 72.39 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C15850" (at 210.82 72.39 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "CL21A106KAYNNNE" (at 210.82 72.39 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "SAMSUNG(三星)" (at 210.82 72.39 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C15850.html" (at 210.82 72.39 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "" (at 210.82 72.39 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 210.82 72.39 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 210.82 72.39 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "052eef6f-5996-5b8f-8920-68f825f53dc3"))(pin "2" (uuid "5682f5d1-058e-5c4e-a4ca-982e670054c0"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "C9") (unit 1)))))
-(symbol (lib_id "r7:C") (at 274.32 58.42 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "898838db-6c4f-5f22-a120-08117ada1e48") (property "Reference" "C12" (at 274.32 55.12 90) (effects (font (size 1.27 1.27))))(property "Value" "100n / 16V" (at 274.32 61.72 90) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:C0402" (at 274.32 58.42 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html" (at 274.32 58.42 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C1525" (at 274.32 58.42 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "CL05B104KO5NNNC" (at 274.32 58.42 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "SAMSUNG(三星)" (at 274.32 58.42 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C1525.html" (at 274.32 58.42 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "" (at 274.32 58.42 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 274.32 58.42 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 274.32 58.42 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "e29eb980-0eeb-544e-8f73-cf14b802124e"))(pin "2" (uuid "27cf5e89-f1b7-5233-9932-53269577d57f"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "C12") (unit 1)))))
-(symbol (lib_id "r7:SRN4018-4R7M") (at 284.48 71.12 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "7fc15414-c661-58f7-94d0-0db304bbd65b") (property "Reference" "L2" (at 284.48 67.82 0) (effects (font (size 1.27 1.27))))(property "Value" "4.7uH / 1.9A" (at 284.48 74.42 0) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:IND-SMD_L4.0-W4.0_SRN4018TA" (at 284.48 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://www.lcsc.com/datasheet/C780206.pdf" (at 284.48 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C780206" (at 284.48 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "SRN4018-4R7M" (at 284.48 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "BOURNS" (at 284.48 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C780206.html" (at 284.48 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "" (at 284.48 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 284.48 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 284.48 71.12 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "2" (uuid "c899b7e7-951b-5158-95d6-a783f651cc39"))(pin "1" (uuid "d62105c2-a280-571c-a812-88b0f50bf453"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "L2") (unit 1)))))
-(symbol (lib_id "r7:C") (at 304.8 74.93 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "dac8adea-5270-5912-b327-e2d573c9f339") (property "Reference" "C10" (at 307.34 73.66 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "22u / 25V" (at 307.34 76.2 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "lcsc:C0805" (at 304.8 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://product.samsungsem.com/mlcc/CL21A226MAQNNN.do" (at 304.8 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C45783" (at 304.8 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "CL21A226MAQNNNE" (at 304.8 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "SAMSUNG(三星)" (at 304.8 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C45783.html" (at 304.8 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "0805 selected for DC-bias margin: pair approximately 29.8uF typical at 3.3V, versus 19.5uF for former 0603 pair. Verify regulator transients on hardware." (at 304.8 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 304.8 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 304.8 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "95e4f593-e9db-54ee-bdce-c343e78ffefc"))(pin "2" (uuid "75069198-c104-51d5-99a0-25ced1f90b19"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "C10") (unit 1)))))
-(symbol (lib_id "r7:C") (at 322.58 74.93 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "16ab109b-a25b-5e86-be2a-3366d5c2b1bb") (property "Reference" "C11" (at 325.12 73.66 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "22u / 25V" (at 325.12 76.2 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "lcsc:C0805" (at 322.58 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://product.samsungsem.com/mlcc/CL21A226MAQNNN.do" (at 322.58 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C45783" (at 322.58 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "CL21A226MAQNNNE" (at 322.58 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "SAMSUNG(三星)" (at 322.58 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C45783.html" (at 322.58 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "0805 selected for DC-bias margin: pair approximately 29.8uF typical at 3.3V, versus 19.5uF for former 0603 pair. Verify regulator transients on hardware." (at 322.58 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 322.58 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 322.58 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "dfa5504e-d234-5471-8f97-3bed557ffe61"))(pin "2" (uuid "b72f1148-d803-5714-b5bf-860ca55feefb"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "C11") (unit 1)))))
-(symbol (lib_id "r7:C") (at 340.36 74.93 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c3307795-45b2-5bf9-9243-f7b6f25fd575") (property "Reference" "C26" (at 342.9 73.66 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "10u / 25V" (at 342.9 76.2 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "lcsc:C0805" (at 340.36 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21A106KAYNNNE_10uF-106-10-25V_C15850.html" (at 340.36 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "C15850" (at 340.36 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "CL21A106KAYNNNE" (at 340.36 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "SAMSUNG(三星)" (at 340.36 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "https://www.lcsc.com/product-detail/C15850.html" (at 340.36 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "" (at 340.36 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 340.36 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(property "FT Rotation Offset" "0" (at 340.36 74.93 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "4c453980-4689-5b08-b319-4c00ce4d34bf"))(pin "2" (uuid "6b3306f3-1ebc-5b48-ae6e-1d8f17977458"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "C26") (unit 1)))))
-(symbol (lib_id "r7:PWR_FLAG") (at 45.72 152.4 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "4b8f1fb3-07ab-595c-be31-93372b03b168") (property "Reference" "#FLG01" (at 45.72 147.32 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Value" "PWR_FLAG" (at 45.72 147.32 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 45.72 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "" (at 45.72 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "" (at 45.72 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "" (at 45.72 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "" (at 45.72 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "" (at 45.72 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "External input or converter output supply declaration." (at 45.72 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 45.72 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "1536ae60-3941-597f-b28b-3fd40dc09773"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#FLG01") (unit 1)))))
-(symbol (lib_id "r7:PWR_FLAG") (at 83.82 152.4 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "b56432ce-d837-5d9b-8680-39ca7f547db0") (property "Reference" "#FLG02" (at 83.82 147.32 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Value" "PWR_FLAG" (at 83.82 147.32 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 83.82 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "" (at 83.82 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "" (at 83.82 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "" (at 83.82 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "" (at 83.82 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "" (at 83.82 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "External input or converter output supply declaration." (at 83.82 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 83.82 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "a52eafb6-ddaf-5a49-be42-7b5a0d0a5062"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#FLG02") (unit 1)))))
-(symbol (lib_id "r7:PWR_FLAG") (at 121.92 152.4 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "773896e8-2a9a-57d9-aa72-ad67dd5084b9") (property "Reference" "#FLG05" (at 121.92 147.32 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Value" "PWR_FLAG" (at 121.92 147.32 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 121.92 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Datasheet" "" (at 121.92 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "LCSC Part #" "" (at 121.92 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "MPN" "" (at 121.92 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Manufacturer" "" (at 121.92 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Source" "" (at 121.92 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Sourcing note" "External input or converter output supply declaration." (at 121.92 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(property "Function" "" (at 121.92 152.4 0) (effects (font (size 1.27 1.27))) (hide yes))(pin "1" (uuid "4baa6c41-55cd-5ad3-ae4d-58da7fc24b05"))(instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#FLG05") (unit 1)))))
-(symbol (lib_id "r7:PWR_RAIL") (at 63.5 66.04 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "51d8ff0b-66bd-5e3a-af87-086631738bb4") (property "Reference" "#PWR066" (at 63.5 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "USB_C_VBUS" (at 63.5 62.23 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 63.5 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 63.5 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f0270f83-9455-5df7-a883-87a89b80d3bb")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR066") (unit 1)))))
-(symbol (lib_id "r7:GND") (at 76.2 73.66 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "48a8b2b8-735a-5be6-9dd1-cc62be4dffea") (property "Reference" "#PWR067" (at 76.2 73.66 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "GND" (at 76.2 77.47 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 76.2 73.66 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 76.2 73.66 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c8c2c9df-acef-5d82-80a6-0f57059f1d64")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR067") (unit 1)))))
-(symbol (lib_id "r7:GND") (at 104.14 78.74 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "7cb7e552-b2b6-520d-b59d-97999d9c1128") (property "Reference" "#PWR068" (at 104.14 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "GND" (at 104.14 82.55 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 104.14 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 104.14 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6b26eb1e-18af-595d-8907-3fd767617e12")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR068") (unit 1)))))
-(symbol (lib_id "r7:PWR_RAIL") (at 63.5 96.52 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "055c6c98-fcad-54e0-8f78-6c422543da71") (property "Reference" "#PWR069" (at 63.5 96.52 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "AMIGA_5V" (at 63.5 92.71 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 63.5 96.52 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 63.5 96.52 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d1500c0c-c872-59b6-98f0-55fd952a5582")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR069") (unit 1)))))
-(symbol (lib_id "r7:GND") (at 76.2 104.14 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "3802c3b3-c754-5f16-bbb9-9e9353c6c6b9") (property "Reference" "#PWR070" (at 76.2 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "GND" (at 76.2 107.95 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 76.2 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 76.2 104.14 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d5ad5c47-c3fa-5d67-9ed3-1aee858d3869")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR070") (unit 1)))))
-(symbol (lib_id "r7:GND") (at 127 78.74 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "0683881e-1fcb-54e9-90d9-8efa25c403bd") (property "Reference" "#PWR071" (at 127 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "GND" (at 127 82.55 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 127 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 127 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "470c8a71-b9d0-571f-931d-33cb22f737ab")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR071") (unit 1)))))
-(symbol (lib_id "r7:PWR_RAIL") (at 157.48 66.04 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "8e31f68d-881b-5e5d-ac7d-3ec1b410409e") (property "Reference" "#PWR072" (at 157.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "SYS_5V" (at 157.48 62.23 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 157.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 157.48 66.04 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7720c2ce-c3a0-5ec6-8b36-6e3ac4be7b13")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR072") (unit 1)))))
-(symbol (lib_id "r7:PWR_RAIL") (at 195.58 68.58 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "e6d5b203-1f94-5982-8c1d-22250b3def02") (property "Reference" "#PWR073" (at 195.58 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "SYS_5V" (at 195.58 64.77 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 195.58 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 195.58 68.58 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cff58f7b-2979-5ad7-a273-458f05f4b21c")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR073") (unit 1)))))
-(symbol (lib_id "r7:GND") (at 210.82 76.2 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "e885c2df-bcf8-5ba6-a58b-27aff0a64744") (property "Reference" "#PWR074" (at 210.82 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "GND" (at 210.82 80.01 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 210.82 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 210.82 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "523ce659-2025-52c0-91b6-f41bd0f1f3b0")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR074") (unit 1)))))
-(symbol (lib_id "r7:GND") (at 226.06 73.66 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "3fb43369-3f93-5314-b921-00eb1e5052e0") (property "Reference" "#PWR075" (at 226.06 73.66 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "GND" (at 226.06 77.47 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 226.06 73.66 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 226.06 73.66 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "511a4507-9844-5206-adbd-3eb0f8fb2116")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR075") (unit 1)))))
-(symbol (lib_id "r7:GND") (at 304.8 78.74 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "cda914af-8067-5a24-b914-4216eb1a59ee") (property "Reference" "#PWR076" (at 304.8 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "GND" (at 304.8 82.55 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 304.8 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 304.8 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "070ca152-5bf2-5d18-b6ef-de5b961511cd")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR076") (unit 1)))))
-(symbol (lib_id "r7:GND") (at 322.58 78.74 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "b4919f5a-cccf-57e0-9155-d862468ff0bf") (property "Reference" "#PWR077" (at 322.58 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "GND" (at 322.58 82.55 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 322.58 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 322.58 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3ef8594f-b80f-5e4c-8f4f-4ab0fd0a8ea1")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR077") (unit 1)))))
-(symbol (lib_id "r7:GND") (at 340.36 78.74 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "a90aebcd-e054-5986-b40e-0945b1f1f7e3") (property "Reference" "#PWR078" (at 340.36 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "GND" (at 340.36 82.55 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 340.36 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 340.36 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b0d0072e-c892-5bf2-a04d-64177307ca8c")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR078") (unit 1)))))
-(symbol (lib_id "r7:PWR_RAIL") (at 297.18 71.12 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "8f0eaad7-c162-5a6f-9010-611b2eae9971") (property "Reference" "#PWR079" (at 297.18 71.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "+3V3" (at 297.18 67.31 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 297.18 71.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 297.18 71.12 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "67e06713-a413-5132-b0e9-e93c80ef1bb4")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR079") (unit 1)))))
-(symbol (lib_id "r7:PWR_RAIL") (at 55.88 157.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "40d61604-be1e-569e-8745-a85ada3ec7dc") (property "Reference" "#PWR080" (at 55.88 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "AMIGA_5V" (at 55.88 153.67 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 55.88 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 55.88 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ada3ac39-42d5-5e5c-a360-5a10bda4884d")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR080") (unit 1)))))
-(symbol (lib_id "r7:GND") (at 83.82 157.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "ae8e0e9b-e757-59c3-a14a-e600b83f1f23") (property "Reference" "#PWR081" (at 83.82 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "GND" (at 83.82 161.29 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 83.82 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 83.82 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4b6b173f-8965-5596-9bd5-c345a6070224")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR081") (unit 1)))))
-(symbol (lib_id "r7:PWR_RAIL") (at 132.08 157.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "edd54336-5c65-5de7-b07d-2d232741dce6") (property "Reference" "#PWR082" (at 132.08 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Value" "+3V3" (at 132.08 153.67 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 132.08 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 132.08 157.48 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "10804f81-b526-509b-8d1a-9dd95be2df5a")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR082") (unit 1)))))
-(wire (pts (xy 63.5 66.04) (xy 76.2 66.04)) (stroke (width 0) (type default)) (uuid "4c146409-71b2-563b-a99f-a6af34250e21"))
-(wire (pts (xy 76.2 66.04) (xy 88.9 66.04)) (stroke (width 0) (type default)) (uuid "412ae414-95c6-58cf-9b39-67c35d49eb69"))
-(wire (pts (xy 88.9 66.04) (xy 109.22 66.04)) (stroke (width 0) (type default)) (uuid "b1e9b72e-1181-5edb-977d-1e54a28c55c8"))
-(wire (pts (xy 109.22 66.04) (xy 114.3 66.04)) (stroke (width 0) (type default)) (uuid "07908715-3177-59a0-a96c-1178b3761c9c"))
-(wire (pts (xy 114.3 68.58) (xy 109.22 68.58)) (stroke (width 0) (type default)) (uuid "87260f50-3d00-5f57-9db7-0147409b1eb4"))
-(wire (pts (xy 109.22 68.58) (xy 109.22 66.04)) (stroke (width 0) (type default)) (uuid "eaf032e0-81c6-5904-9259-99b458e438cf"))
-(wire (pts (xy 92.71 71.12) (xy 88.9 71.12)) (stroke (width 0) (type default)) (uuid "4c0488dc-1dda-5e73-b2c9-5df57a77cf81"))
-(wire (pts (xy 88.9 71.12) (xy 88.9 66.04)) (stroke (width 0) (type default)) (uuid "8d4c81bb-51b7-5440-8c97-cfc46055fa78"))
-(wire (pts (xy 100.33 71.12) (xy 101.6 71.12)) (stroke (width 0) (type default)) (uuid "6e236b20-8879-58c1-9d4d-76f08e03be49"))
-(wire (pts (xy 101.6 71.12) (xy 104.14 71.12)) (stroke (width 0) (type default)) (uuid "bfe5a178-dd15-5b01-83bf-d27fc7120a59"))
-(wire (pts (xy 104.14 71.12) (xy 114.3 71.12)) (stroke (width 0) (type default)) (uuid "7e710c9d-d412-517a-89f7-7fdf9a4dd824"))
-(wire (pts (xy 63.5 96.52) (xy 76.2 96.52)) (stroke (width 0) (type default)) (uuid "983dafa1-8702-589c-8f3d-64b7dae3a9f6"))
-(wire (pts (xy 76.2 96.52) (xy 111.76 96.52)) (stroke (width 0) (type default)) (uuid "abda42e1-5c74-5c6f-a088-b4d0afa0fd22"))
-(wire (pts (xy 111.76 96.52) (xy 111.76 73.66)) (stroke (width 0) (type default)) (uuid "e84b75df-5a62-558a-9dab-1d6eda21bfcb"))
-(wire (pts (xy 111.76 73.66) (xy 114.3 73.66)) (stroke (width 0) (type default)) (uuid "502d308d-547f-5b9b-b05b-830f188f9c74"))
-(wire (pts (xy 137.16 68.58) (xy 142.24 68.58)) (stroke (width 0) (type default)) (uuid "796e967b-1b5a-5439-af9b-28293e293389"))
-(wire (pts (xy 142.24 68.58) (xy 142.24 66.04)) (stroke (width 0) (type default)) (uuid "7621ef52-43fa-5c8f-8ba4-3dcd6cdd3e68"))
-(wire (pts (xy 137.16 66.04) (xy 142.24 66.04)) (stroke (width 0) (type default)) (uuid "5368ab9b-3c6e-5496-bf5d-3cb63cf0add7"))
-(wire (pts (xy 142.24 66.04) (xy 157.48 66.04)) (stroke (width 0) (type default)) (uuid "77dca7a1-ab4a-57aa-9f7b-fa8a4adfe65c"))
-(wire (pts (xy 101.6 71.12) (xy 101.6 60.96)) (stroke (width 0) (type default)) (uuid "595af5bb-af38-59f6-b99d-ce175e2e5475"))
-(wire (pts (xy 195.58 68.58) (xy 210.82 68.58)) (stroke (width 0) (type default)) (uuid "defbbede-05b8-552b-9370-aeae38e7b75b"))
-(wire (pts (xy 210.82 68.58) (xy 223.52 68.58)) (stroke (width 0) (type default)) (uuid "be664111-d8eb-5b44-845a-323d29fa29ad"))
-(wire (pts (xy 223.52 68.58) (xy 228.6 68.58)) (stroke (width 0) (type default)) (uuid "ae0b90a4-875c-5650-abbe-f4fcbfc8539a"))
-(wire (pts (xy 228.6 71.12) (xy 223.52 71.12)) (stroke (width 0) (type default)) (uuid "2aee4472-b664-5066-a299-f362cd704408"))
-(wire (pts (xy 223.52 71.12) (xy 223.52 68.58)) (stroke (width 0) (type default)) (uuid "b80c5f64-93ec-5891-b33e-6b1a0fb1be77"))
-(wire (pts (xy 228.6 73.66) (xy 226.06 73.66)) (stroke (width 0) (type default)) (uuid "a62255c6-6ecd-548c-9344-9313d02caaa0"))
-(wire (pts (xy 259.08 68.58) (xy 264.16 68.58)) (stroke (width 0) (type default)) (uuid "bfb02ba6-d6bf-511b-953e-78676ed17e5c"))
-(wire (pts (xy 264.16 68.58) (xy 264.16 58.42)) (stroke (width 0) (type default)) (uuid "a01b4941-b6e7-5478-89b5-980548bacd55"))
-(wire (pts (xy 264.16 58.42) (xy 270.51 58.42)) (stroke (width 0) (type default)) (uuid "f72ae84d-260a-519f-82e2-2822789178c5"))
-(wire (pts (xy 278.13 58.42) (xy 279.4 58.42)) (stroke (width 0) (type default)) (uuid "e6a452b5-3af2-5c1a-8b1f-58bad0d1b20e"))
-(wire (pts (xy 279.4 58.42) (xy 279.4 71.12)) (stroke (width 0) (type default)) (uuid "fc5b4b31-6709-569a-8473-b943b02d6fb9"))
-(wire (pts (xy 259.08 71.12) (xy 271.78 71.12)) (stroke (width 0) (type default)) (uuid "4164cf0a-a22f-5084-9717-d839c9b99dbf"))
-(wire (pts (xy 271.78 71.12) (xy 279.4 71.12)) (stroke (width 0) (type default)) (uuid "928d3596-c35b-5dc4-a936-9ec2064b3dbb"))
-(wire (pts (xy 289.56 71.12) (xy 297.18 71.12)) (stroke (width 0) (type default)) (uuid "deb397e1-7665-53fc-adde-44cdc1adcd8e"))
-(wire (pts (xy 297.18 71.12) (xy 304.8 71.12)) (stroke (width 0) (type default)) (uuid "722863de-5806-51f4-b092-2ffeff3e3e07"))
-(wire (pts (xy 304.8 71.12) (xy 322.58 71.12)) (stroke (width 0) (type default)) (uuid "918a0a56-dbf2-53e8-956f-91b859e51a91"))
-(wire (pts (xy 322.58 71.12) (xy 340.36 71.12)) (stroke (width 0) (type default)) (uuid "dfc57922-734b-5c6a-a673-f9f26df89e24"))
-(wire (pts (xy 259.08 73.66) (xy 261.62 73.66)) (stroke (width 0) (type default)) (uuid "afd69852-6967-5dfb-8340-179f7fd0fdc9"))
-(wire (pts (xy 261.62 73.66) (xy 261.62 96.52)) (stroke (width 0) (type default)) (uuid "6f0edd6e-16d6-5640-92b3-8534171c008c"))
-(wire (pts (xy 261.62 96.52) (xy 297.18 96.52)) (stroke (width 0) (type default)) (uuid "f233d35e-07e4-5447-aba5-f05081511d82"))
-(wire (pts (xy 297.18 96.52) (xy 297.18 71.12)) (stroke (width 0) (type default)) (uuid "7513ac1a-9976-591e-a08d-c3013445af60"))
-(wire (pts (xy 264.16 58.42) (xy 264.16 53.34)) (stroke (width 0) (type default)) (uuid "ae822fd0-c125-5a72-9614-e25698ba278b"))
-(wire (pts (xy 271.78 71.12) (xy 271.78 78.74)) (stroke (width 0) (type default)) (uuid "70570800-6e8b-55f0-b0a6-0ad25758ff25"))
-(wire (pts (xy 45.72 152.4) (xy 45.72 157.48)) (stroke (width 0) (type default)) (uuid "4986868e-c8a7-51a0-8caf-d764392e625c"))
-(wire (pts (xy 45.72 157.48) (xy 55.88 157.48)) (stroke (width 0) (type default)) (uuid "70bb3165-16c0-5ef0-b495-a0012da0701a"))
-(wire (pts (xy 83.82 152.4) (xy 83.82 157.48)) (stroke (width 0) (type default)) (uuid "9b6ced87-51a7-53aa-8a39-25b2a86f8e26"))
-(wire (pts (xy 121.92 152.4) (xy 121.92 157.48)) (stroke (width 0) (type default)) (uuid "a3f2877e-01fa-5794-8ae6-891d62d9c56e"))
-(wire (pts (xy 121.92 157.48) (xy 132.08 157.48)) (stroke (width 0) (type default)) (uuid "855e2bf2-53f5-57eb-ab6d-8e1af8e5361b"))
-(junction (at 76.2 66.04) (diameter 0) (color 0 0 0 0) (uuid "cc9b6c72-d39f-5695-9186-88e90c8aa9d1"))
-(junction (at 76.2 96.52) (diameter 0) (color 0 0 0 0) (uuid "ed59b189-c56e-5916-8b7f-ba0159e0d48c"))
-(junction (at 88.9 66.04) (diameter 0) (color 0 0 0 0) (uuid "89ab4f87-5b12-5f53-9923-1a29a5e50461"))
-(junction (at 101.6 71.12) (diameter 0) (color 0 0 0 0) (uuid "53bd889d-58e7-5b28-9541-524747d45ff7"))
-(junction (at 104.14 71.12) (diameter 0) (color 0 0 0 0) (uuid "4d8bf706-a833-5074-8c8a-8ba324ce3183"))
-(junction (at 109.22 66.04) (diameter 0) (color 0 0 0 0) (uuid "74431ef4-06cc-5e90-8e2a-97fc9751d46a"))
-(junction (at 142.24 66.04) (diameter 0) (color 0 0 0 0) (uuid "2caa3c65-bb72-5e94-90da-f606d43a5dee"))
-(junction (at 210.82 68.58) (diameter 0) (color 0 0 0 0) (uuid "27849e62-e148-5bf7-ae35-c9c04db68c41"))
-(junction (at 223.52 68.58) (diameter 0) (color 0 0 0 0) (uuid "5281c779-abd9-56d6-9972-1b44145ab2e2"))
-(junction (at 264.16 58.42) (diameter 0) (color 0 0 0 0) (uuid "def4bcfb-66de-5244-8ea0-562b1ef83320"))
-(junction (at 271.78 71.12) (diameter 0) (color 0 0 0 0) (uuid "bb5479da-a63b-5dc3-9a5c-5d2c6898bbfe"))
-(junction (at 279.4 71.12) (diameter 0) (color 0 0 0 0) (uuid "f89e0a09-f1d4-5b98-bc24-4b71677549d0"))
-(junction (at 297.18 71.12) (diameter 0) (color 0 0 0 0) (uuid "a9264666-fafc-5062-a9ab-88999982fbbe"))
-(junction (at 304.8 71.12) (diameter 0) (color 0 0 0 0) (uuid "28c3e4b1-bb88-55da-af93-7a4bfc49d6de"))
-(junction (at 322.58 71.12) (diameter 0) (color 0 0 0 0) (uuid "2df5a92d-f8fa-54ef-b6aa-b8d80ae5c76a"))
-(no_connect (at 137.16 71.12) (uuid "c64e44f4-672f-59f5-bbad-584d7e84a555"))
-(global_label "POWER_PRIORITY" (shape passive) (at 101.6 60.96 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e9f38984-c51c-5d6d-8983-5027b3304d3c") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 101.6 60.96 0) (effects (font (size 1.27 1.27)) (hide yes))))
-(global_label "BUCK_BST" (shape passive) (at 264.16 53.34 90) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bf656129-6b03-5d2d-b315-8781b888c298") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 264.16 53.34 0) (effects (font (size 1.27 1.27)) (hide yes))))
-(global_label "BUCK_SW" (shape passive) (at 271.78 78.74 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "36248451-7f36-5c4a-a842-252fd39329ed") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 271.78 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))))
-(text "Power: USB-C / Amiga 5 V source selection -> SYS_5V -> 3.3 V buck" (exclude_from_sim no) (at 25.4 30.48 0) (effects (font (size 2.0 2.0) (bold yes)) (justify left bottom)) (uuid "ed15bb38-69d0-5c00-96aa-793aa651a373"))
-(text "5 V source selection (USB-C has priority)" (exclude_from_sim no) (at 26.67 43.94 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "9e4e954c-e39d-5828-bcb9-e82ac2cc8aae"))
-(text "PR1 divider: USB-C takes over above ~4.0 V (R24 30k / R25 10k)." (exclude_from_sim no) (at 30.48 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "687ab580-d373-508d-822f-6437d239672b"))
-(text "Mini-DIN pin 4 (AMIGA_5V) is the fallback input; reverse current is blocked." (exclude_from_sim no) (at 30.48 116.84 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "224d00ec-5b5c-5051-b8f3-bf98bdda5391"))
-(text "3.3 V buck converter" (exclude_from_sim no) (at 184.15 43.94 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "c637acec-223a-5304-9dff-edf74fe28d38"))
-(text "Keep C9 / C10 / C11 and the SW node loop compact." (exclude_from_sim no) (at 187.96 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8fd9e233-946a-51b5-9659-2a2a60840a87"))
-(text "AP63203 fixed 3.3 V output; FB senses +3V3 directly." (exclude_from_sim no) (at 187.96 116.84 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2fe2390f-b617-5164-8063-7db976d70c05"))
-(text "ERC power flags" (exclude_from_sim no) (at 26.67 137.92 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left bottom)) (uuid "b76085fb-4077-506e-b1d9-f19d87b6e0e2"))
-(text "USB 500 mA PTC (USB sheet) is overload protection; total draw is limited by the Amiga port." (exclude_from_sim no) (at 25.4 185.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b7a6f90e-ff82-5a7c-aee7-c17225e2022e"))
-(text "A4000 keyboard port: documented 100 mA budget. Measure complete r7 / peripheral demand." (exclude_from_sim no) (at 25.4 190.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a913fe7d-e39c-5b5f-9874-ad89a9bceba8"))
-(rectangle (start 25.4 40.64) (end 170.18 121.92) (stroke (width 0) (type dash) (color 132 132 132 1)) (fill (type none)) (uuid "279c45c7-b414-512e-9362-7e15a359609d"))
-(rectangle (start 182.88 40.64) (end 365.76 121.92) (stroke (width 0) (type dash) (color 132 132 132 1)) (fill (type none)) (uuid "bcc0d797-fd72-5537-9b75-b8ee330da6be"))
-(rectangle (start 25.4 134.62) (end 170.18 167.64) (stroke (width 0) (type dash) (color 132 132 132 1)) (fill (type none)) (uuid "485f19fe-79e1-538d-b43f-9e675feaba03"))
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a83f67a8-0545-5652-abb2-9a494970b81b")
+	(paper "A3")
+	(title_block
+		(title "AmigaHID r7 - Power")
+		(date "2026-12-10")
+		(rev "7 prototype")
+		(company "AmigaHID")
+	)
+	(lib_symbols
+		(symbol "r7:AP63203WU-7"
+			(pin_names
+				(offset 0.5)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "AP63203WU-7"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AP63203WU-7_0_1"
+				(rectangle
+					(start -10.16 2.54)
+					(end 10.16 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "AP63203WU-7_1_1"
+				(pin input line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "FB"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -2.54 0)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "VIN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 -5.08 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 15.24 -2.54 180)
+					(length 5.08)
+					(name "SW"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "BST"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "r7:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "r7:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol: ground net GND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "r7:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "r7:PWR_RAIL"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_RAIL"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol: global supply net named by its Value"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_RAIL_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PWR_RAIL_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "r7:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "r7:SRN4018-4R7M"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SRN4018-4R7M"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lcsc:IND-SMD_L4.0-W4.0_SRN4018TA"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C780206.pdf"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "BOURNS"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SRN4018-4R7M"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C780206"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Power Inductors"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SRN4018-4R7M_0_1"
+				(arc
+					(start -4.29 0.02)
+					(mid -3.28 1.11)
+					(end -2.27 0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.13 0.02)
+					(mid -1.12 1.11)
+					(end -0.11 0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.02 0.02)
+					(mid 1.03 1.11)
+					(end 2.04 0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 2.21 0.02)
+					(mid 3.22 1.09)
+					(end 4.23 0.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "r7:TPS2116DRLR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS2116DRLR"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "model:SOT-583-8_L2.1-W1.6-P0.50-LS1.6-BL"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C3235557.pdf"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TI(德州仪器)"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TPS2116DRLR"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C3235557"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS2116DRLR_0_1"
+				(rectangle
+					(start -8.89 6.35)
+					(end 8.89 -6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -7.62 5.08)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 1.27 -8.89 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 11.43 3.81 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -11.43 3.81 0)
+					(length 2.54)
+					(name "VIN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -1.27 0)
+					(length 2.54)
+					(name "PR1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 1.27 0)
+					(length 2.54)
+					(name "MODE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -11.43 -3.81 0)
+					(length 2.54)
+					(name "VIN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 1.27 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 11.43 -1.27 180)
+					(length 2.54)
+					(name "ST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 25.4 40.64)
+		(end 170.18 121.92)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 132 132 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "279c45c7-b414-512e-9362-7e15a359609d")
+	)
+	(rectangle
+		(start 25.4 134.62)
+		(end 170.18 167.64)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 132 132 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "485f19fe-79e1-538d-b43f-9e675feaba03")
+	)
+	(rectangle
+		(start 182.88 40.64)
+		(end 365.76 121.92)
+		(stroke
+			(width 0)
+			(type dash)
+			(color 132 132 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bcc0d797-fd72-5537-9b75-b8ee330da6be")
+	)
+	(text "Mini-DIN pin 4 (AMIGA_5V) is the fallback input; reverse current is blocked."
+		(exclude_from_sim no)
+		(at 30.48 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "224d00ec-5b5c-5051-b8f3-bf98bdda5391")
+	)
+	(text "AP63203 fixed 3.3 V output; FB senses +3V3 directly."
+		(exclude_from_sim no)
+		(at 187.96 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2fe2390f-b617-5164-8063-7db976d70c05")
+	)
+	(text "PR1 divider: USB-C takes over above ~4.0 V (R24 30k / R25 10k)."
+		(exclude_from_sim no)
+		(at 30.48 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "687ab580-d373-508d-822f-6437d239672b")
+	)
+	(text "Keep C9 / C10 / C11 and the SW node loop compact."
+		(exclude_from_sim no)
+		(at 187.96 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8fd9e233-946a-51b5-9659-2a2a60840a87")
+	)
+	(text "5 V source selection (USB-C has priority)"
+		(exclude_from_sim no)
+		(at 26.67 43.94 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9e4e954c-e39d-5828-bcb9-e82ac2cc8aae")
+	)
+	(text "A4000 keyboard port: documented 100 mA budget. Measure complete r7 / peripheral demand."
+		(exclude_from_sim no)
+		(at 25.4 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a913fe7d-e39c-5b5f-9874-ad89a9bceba8")
+	)
+	(text "ERC power flags"
+		(exclude_from_sim no)
+		(at 26.67 137.92 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b76085fb-4077-506e-b1d9-f19d87b6e0e2")
+	)
+	(text "USB 500 mA PTC (USB sheet) is overload protection; total draw is limited by the Amiga port."
+		(exclude_from_sim no)
+		(at 25.4 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7a6f90e-ff82-5a7c-aee7-c17225e2022e")
+	)
+	(text "3.3 V buck converter"
+		(exclude_from_sim no)
+		(at 184.15 43.94 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c637acec-223a-5304-9dff-edf74fe28d38")
+	)
+	(text "Power: USB-C / Amiga 5 V source selection -> SYS_5V -> 3.3 V buck"
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed15bb38-69d0-5c00-96aa-793aa651a373")
+	)
+	(junction
+		(at 210.82 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "27849e62-e148-5bf7-ae35-c9c04db68c41")
+	)
+	(junction
+		(at 304.8 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28c3e4b1-bb88-55da-af93-7a4bfc49d6de")
+	)
+	(junction
+		(at 142.24 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2caa3c65-bb72-5e94-90da-f606d43a5dee")
+	)
+	(junction
+		(at 322.58 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2df5a92d-f8fa-54ef-b6aa-b8d80ae5c76a")
+	)
+	(junction
+		(at 104.14 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4d8bf706-a833-5074-8c8a-8ba324ce3183")
+	)
+	(junction
+		(at 223.52 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5281c779-abd9-56d6-9972-1b44145ab2e2")
+	)
+	(junction
+		(at 101.6 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "53bd889d-58e7-5b28-9541-524747d45ff7")
+	)
+	(junction
+		(at 109.22 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74431ef4-06cc-5e90-8e2a-97fc9751d46a")
+	)
+	(junction
+		(at 88.9 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "89ab4f87-5b12-5f53-9923-1a29a5e50461")
+	)
+	(junction
+		(at 297.18 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9264666-fafc-5062-a9ab-88999982fbbe")
+	)
+	(junction
+		(at 271.78 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb5479da-a63b-5dc3-9a5c-5d2c6898bbfe")
+	)
+	(junction
+		(at 76.2 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc9b6c72-d39f-5695-9186-88e90c8aa9d1")
+	)
+	(junction
+		(at 264.16 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "def4bcfb-66de-5244-8ea0-562b1ef83320")
+	)
+	(junction
+		(at 76.2 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed59b189-c56e-5916-8b7f-ba0159e0d48c")
+	)
+	(junction
+		(at 279.4 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f89e0a09-f1d4-5b98-bc24-4b71677549d0")
+	)
+	(no_connect
+		(at 137.16 71.12)
+		(uuid "c64e44f4-672f-59f5-bbad-584d7e84a555")
+	)
+	(wire
+		(pts
+			(xy 109.22 66.04) (xy 114.3 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07908715-3177-59a0-a96c-1178b3761c9c")
+	)
+	(wire
+		(pts
+			(xy 228.6 71.12) (xy 223.52 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2aee4472-b664-5066-a299-f362cd704408")
+	)
+	(wire
+		(pts
+			(xy 76.2 66.04) (xy 88.9 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "412ae414-95c6-58cf-9b39-67c35d49eb69")
+	)
+	(wire
+		(pts
+			(xy 259.08 71.12) (xy 271.78 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4164cf0a-a22f-5084-9717-d839c9b99dbf")
+	)
+	(wire
+		(pts
+			(xy 45.72 152.4) (xy 45.72 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4986868e-c8a7-51a0-8caf-d764392e625c")
+	)
+	(wire
+		(pts
+			(xy 92.71 71.12) (xy 88.9 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c0488dc-1dda-5e73-b2c9-5df57a77cf81")
+	)
+	(wire
+		(pts
+			(xy 63.5 66.04) (xy 76.2 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c146409-71b2-563b-a99f-a6af34250e21")
+	)
+	(wire
+		(pts
+			(xy 111.76 73.66) (xy 114.3 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "502d308d-547f-5b9b-b05b-830f188f9c74")
+	)
+	(wire
+		(pts
+			(xy 137.16 66.04) (xy 142.24 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5368ab9b-3c6e-5496-bf5d-3cb63cf0add7")
+	)
+	(wire
+		(pts
+			(xy 101.6 71.12) (xy 101.6 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "595af5bb-af38-59f6-b99d-ce175e2e5475")
+	)
+	(wire
+		(pts
+			(xy 100.33 71.12) (xy 101.6 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e236b20-8879-58c1-9d4d-76f08e03be49")
+	)
+	(wire
+		(pts
+			(xy 261.62 73.66) (xy 261.62 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f0edd6e-16d6-5640-92b3-8534171c008c")
+	)
+	(wire
+		(pts
+			(xy 271.78 71.12) (xy 271.78 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70570800-6e8b-55f0-b0a6-0ad25758ff25")
+	)
+	(wire
+		(pts
+			(xy 45.72 157.48) (xy 55.88 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70bb3165-16c0-5ef0-b495-a0012da0701a")
+	)
+	(wire
+		(pts
+			(xy 297.18 71.12) (xy 304.8 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "722863de-5806-51f4-b092-2ffeff3e3e07")
+	)
+	(wire
+		(pts
+			(xy 297.18 96.52) (xy 297.18 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7513ac1a-9976-591e-a08d-c3013445af60")
+	)
+	(wire
+		(pts
+			(xy 142.24 68.58) (xy 142.24 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7621ef52-43fa-5c8f-8ba4-3dcd6cdd3e68")
+	)
+	(wire
+		(pts
+			(xy 142.24 66.04) (xy 157.48 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77dca7a1-ab4a-57aa-9f7b-fa8a4adfe65c")
+	)
+	(wire
+		(pts
+			(xy 137.16 68.58) (xy 142.24 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "796e967b-1b5a-5439-af9b-28293e293389")
+	)
+	(wire
+		(pts
+			(xy 104.14 71.12) (xy 114.3 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e710c9d-d412-517a-89f7-7fdf9a4dd824")
+	)
+	(wire
+		(pts
+			(xy 121.92 157.48) (xy 132.08 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "855e2bf2-53f5-57eb-ab6d-8e1af8e5361b")
+	)
+	(wire
+		(pts
+			(xy 114.3 68.58) (xy 109.22 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87260f50-3d00-5f57-9db7-0147409b1eb4")
+	)
+	(wire
+		(pts
+			(xy 88.9 71.12) (xy 88.9 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d4c81bb-51b7-5440-8c97-cfc46055fa78")
+	)
+	(wire
+		(pts
+			(xy 304.8 71.12) (xy 322.58 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "918a0a56-dbf2-53e8-956f-91b859e51a91")
+	)
+	(wire
+		(pts
+			(xy 271.78 71.12) (xy 279.4 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "928d3596-c35b-5dc4-a936-9ec2064b3dbb")
+	)
+	(wire
+		(pts
+			(xy 63.5 96.52) (xy 76.2 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "983dafa1-8702-589c-8f3d-64b7dae3a9f6")
+	)
+	(wire
+		(pts
+			(xy 83.82 152.4) (xy 83.82 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b6ced87-51a7-53aa-8a39-25b2a86f8e26")
+	)
+	(wire
+		(pts
+			(xy 264.16 68.58) (xy 264.16 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a01b4941-b6e7-5478-89b5-980548bacd55")
+	)
+	(wire
+		(pts
+			(xy 121.92 152.4) (xy 121.92 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3f2877e-01fa-5794-8ae6-891d62d9c56e")
+	)
+	(wire
+		(pts
+			(xy 228.6 73.66) (xy 226.06 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a62255c6-6ecd-548c-9344-9313d02caaa0")
+	)
+	(wire
+		(pts
+			(xy 76.2 96.52) (xy 111.76 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abda42e1-5c74-5c6f-a088-b4d0afa0fd22")
+	)
+	(wire
+		(pts
+			(xy 223.52 68.58) (xy 228.6 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae0b90a4-875c-5650-abbe-f4fcbfc8539a")
+	)
+	(wire
+		(pts
+			(xy 264.16 58.42) (xy 264.16 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae822fd0-c125-5a72-9614-e25698ba278b")
+	)
+	(wire
+		(pts
+			(xy 259.08 73.66) (xy 261.62 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afd69852-6967-5dfb-8340-179f7fd0fdc9")
+	)
+	(wire
+		(pts
+			(xy 88.9 66.04) (xy 109.22 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1e9b72e-1181-5edb-977d-1e54a28c55c8")
+	)
+	(wire
+		(pts
+			(xy 223.52 71.12) (xy 223.52 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b80c5f64-93ec-5891-b33e-6b1a0fb1be77")
+	)
+	(wire
+		(pts
+			(xy 210.82 68.58) (xy 223.52 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be664111-d8eb-5b44-845a-323d29fa29ad")
+	)
+	(wire
+		(pts
+			(xy 259.08 68.58) (xy 264.16 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfb02ba6-d6bf-511b-953e-78676ed17e5c")
+	)
+	(wire
+		(pts
+			(xy 101.6 71.12) (xy 104.14 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfe5a178-dd15-5b01-83bf-d27fc7120a59")
+	)
+	(wire
+		(pts
+			(xy 289.56 71.12) (xy 297.18 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deb397e1-7665-53fc-adde-44cdc1adcd8e")
+	)
+	(wire
+		(pts
+			(xy 195.58 68.58) (xy 210.82 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "defbbede-05b8-552b-9370-aeae38e7b75b")
+	)
+	(wire
+		(pts
+			(xy 322.58 71.12) (xy 340.36 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfc57922-734b-5c6a-a673-f9f26df89e24")
+	)
+	(wire
+		(pts
+			(xy 278.13 58.42) (xy 279.4 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6a452b5-3af2-5c1a-8b1f-58bad0d1b20e")
+	)
+	(wire
+		(pts
+			(xy 111.76 96.52) (xy 111.76 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e84b75df-5a62-558a-9dab-1d6eda21bfcb")
+	)
+	(wire
+		(pts
+			(xy 109.22 68.58) (xy 109.22 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaf032e0-81c6-5904-9259-99b458e438cf")
+	)
+	(wire
+		(pts
+			(xy 261.62 96.52) (xy 297.18 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f233d35e-07e4-5447-aba5-f05081511d82")
+	)
+	(wire
+		(pts
+			(xy 264.16 58.42) (xy 270.51 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f72ae84d-260a-519f-82e2-2822789178c5")
+	)
+	(wire
+		(pts
+			(xy 279.4 58.42) (xy 279.4 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc5b4b31-6709-569a-8473-b943b02d6fb9")
+	)
+	(global_label "BUCK_SW"
+		(shape passive)
+		(at 271.78 78.74 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "36248451-7f36-5c4a-a842-252fd39329ed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.78 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BUCK_BST"
+		(shape passive)
+		(at 264.16 53.34 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bf656129-6b03-5d2d-b315-8781b888c298")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.16 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "POWER_PRIORITY"
+		(shape passive)
+		(at 101.6 60.96 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e9f38984-c51c-5d6d-8983-5027b3304d3c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:PWR_RAIL")
+		(at 63.5 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "055c6c98-fcad-54e0-8f78-6c422543da71")
+		(property "Reference" "#PWR069"
+			(at 63.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AMIGA_5V"
+			(at 63.5 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1500c0c-c872-59b6-98f0-55fd952a5582")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:GND")
+		(at 127 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0683881e-1fcb-54e9-90d9-8efa25c403bd")
+		(property "Reference" "#PWR071"
+			(at 127 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 127 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 127 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "470c8a71-b9d0-571f-931d-33cb22f737ab")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:C")
+		(at 76.2 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0c9e748c-2eb4-50bf-8932-133e154df61c")
+		(property "Reference" "C37"
+			(at 78.74 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u / 10V"
+			(at 78.74 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc:C0402"
+			(at 76.2 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A475MP5NRNC_4-7uF-475-20-10V_C23733.html"
+			(at 76.2 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C23733"
+			(at 76.2 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A475MP5NRNC"
+			(at 76.2 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 76.2 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C23733.html"
+			(at 76.2 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" ""
+			(at 76.2 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 76.2 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 76.2 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2195bc0b-ff1b-55d0-b25b-806671cf41e2")
+		)
+		(pin "2"
+			(uuid "10b376da-1c6f-5073-8f2f-1a2b1cdbd379")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:C")
+		(at 322.58 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "16ab109b-a25b-5e86-be2a-3366d5c2b1bb")
+		(property "Reference" "C11"
+			(at 325.12 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u / 25V"
+			(at 325.12 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc:C0805"
+			(at 322.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL21A226MAQNNN.do"
+			(at 322.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 322.58 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C45783"
+			(at 322.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 322.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 322.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C45783.html"
+			(at 322.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" "0805 selected for DC-bias margin: pair approximately 29.8uF typical at 3.3V, versus 19.5uF for former 0603 pair. Verify regulator transients on hardware."
+			(at 322.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 322.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 322.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfa5504e-d234-5471-8f97-3bed557ffe61")
+		)
+		(pin "2"
+			(uuid "b72f1148-d803-5714-b5bf-860ca55feefb")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:GND")
+		(at 76.2 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3802c3b3-c754-5f16-bbb9-9e9353c6c6b9")
+		(property "Reference" "#PWR070"
+			(at 76.2 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5ad5c47-c3fa-5d67-9ed3-1aee858d3869")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:GND")
+		(at 226.06 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3fb43369-3f93-5314-b921-00eb1e5052e0")
+		(property "Reference" "#PWR075"
+			(at 226.06 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "511a4507-9844-5206-adbd-3eb0f8fb2116")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR075")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:PWR_RAIL")
+		(at 55.88 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40d61604-be1e-569e-8745-a85ada3ec7dc")
+		(property "Reference" "#PWR080"
+			(at 55.88 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AMIGA_5V"
+			(at 55.88 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 55.88 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ada3ac39-42d5-5e5c-a360-5a10bda4884d")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:GND")
+		(at 76.2 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "48a8b2b8-735a-5be6-9dd1-cc62be4dffea")
+		(property "Reference" "#PWR067"
+			(at 76.2 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8c2c9df-acef-5d82-80a6-0f57059f1d64")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:PWR_FLAG")
+		(at 45.72 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b8f1fb3-07ab-595c-be31-93372b03b168")
+		(property "Reference" "#FLG01"
+			(at 45.72 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 45.72 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 45.72 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 45.72 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 45.72 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 45.72 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" "External input or converter output supply declaration."
+			(at 45.72 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 45.72 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1536ae60-3941-597f-b28b-3fd40dc09773")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:PWR_RAIL")
+		(at 63.5 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51d8ff0b-66bd-5e3a-af87-086631738bb4")
+		(property "Reference" "#PWR066"
+			(at 63.5 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_VBUS"
+			(at 63.5 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0270f83-9455-5df7-a883-87a89b80d3bb")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:PWR_FLAG")
+		(at 121.92 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "773896e8-2a9a-57d9-aa72-ad67dd5084b9")
+		(property "Reference" "#FLG05"
+			(at 121.92 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 121.92 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 121.92 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 121.92 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 121.92 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 121.92 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" "External input or converter output supply declaration."
+			(at 121.92 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 121.92 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4baa6c41-55cd-5ad3-ae4d-58da7fc24b05")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:GND")
+		(at 104.14 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7cb7e552-b2b6-520d-b59d-97999d9c1128")
+		(property "Reference" "#PWR068"
+			(at 104.14 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b26eb1e-18af-595d-8907-3fd767617e12")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:SRN4018-4R7M")
+		(at 284.48 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7fc15414-c661-58f7-94d0-0db304bbd65b")
+		(property "Reference" "L2"
+			(at 284.48 67.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7uH / 1.9A"
+			(at 284.48 74.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc:IND-SMD_L4.0-W4.0_SRN4018TA"
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C780206.pdf"
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 284.48 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C780206"
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SRN4018-4R7M"
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BOURNS"
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C780206.html"
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" ""
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 284.48 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c899b7e7-951b-5158-95d6-a783f651cc39")
+		)
+		(pin "1"
+			(uuid "d62105c2-a280-571c-a812-88b0f50bf453")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "L2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:C")
+		(at 274.32 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "898838db-6c4f-5f22-a120-08117ada1e48")
+		(property "Reference" "C12"
+			(at 274.32 55.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100n / 16V"
+			(at 274.32 61.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc:C0402"
+			(at 274.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05B104KO5NNNC_100nF-104-10-16V_C1525.html"
+			(at 274.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 274.32 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C1525"
+			(at 274.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 274.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 274.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C1525.html"
+			(at 274.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" ""
+			(at 274.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 274.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 274.32 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e29eb980-0eeb-544e-8f73-cf14b802124e")
+		)
+		(pin "2"
+			(uuid "27cf5e89-f1b7-5233-9932-53269577d57f")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:PWR_RAIL")
+		(at 157.48 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8e31f68d-881b-5e5d-ac7d-3ec1b410409e")
+		(property "Reference" "#PWR072"
+			(at 157.48 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SYS_5V"
+			(at 157.48 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.48 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 157.48 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7720c2ce-c3a0-5ec6-8b36-6e3ac4be7b13")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:PWR_RAIL")
+		(at 297.18 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f0eaad7-c162-5a6f-9010-611b2eae9971")
+		(property "Reference" "#PWR079"
+			(at 297.18 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 297.18 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 297.18 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 297.18 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 297.18 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67e06713-a413-5132-b0e9-e93c80ef1bb4")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:R")
+		(at 96.52 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a134859-52ae-522b-83aa-6866f21cd4a8")
+		(property "Reference" "R24"
+			(at 96.52 67.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "30k"
+			(at 96.52 74.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc:R0402"
+			(at 96.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25776.html"
+			(at 96.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25776"
+			(at 96.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF3002TCE"
+			(at 96.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 96.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C25776.html"
+			(at 96.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" ""
+			(at 96.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 96.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 96.52 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e840e90-811f-586b-9904-564e09fead45")
+		)
+		(pin "2"
+			(uuid "bb6f6064-a4fc-5252-8fcc-bd6a0133afde")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:AP63203WU-7")
+		(at 243.84 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a0a1ee5c-0fe3-5d4a-98f7-82c089276cdf")
+		(property "Reference" "U6"
+			(at 243.84 62.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AP63203WU-7 / 3V3"
+			(at 243.84 64.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL"
+			(at 243.84 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C780769.pdf"
+			(at 243.84 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C780769"
+			(at 243.84 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AP63203WU-7"
+			(at 243.84 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "DIODES(美台)"
+			(at 243.84 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C780769.html"
+			(at 243.84 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" "3V3 buck from diode-OR SYS_5V. Normal: Amiga power. Recovery: USB-C power. Verify minimum input after diode drop, inrush and USB recovery current."
+			(at 243.84 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 243.84 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 243.84 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "ee10d209-b2e4-5c37-95ab-93dfa02831a4")
+		)
+		(pin "2"
+			(uuid "84472e46-584c-5368-94a7-fe75d8d6a5e8")
+		)
+		(pin "4"
+			(uuid "c7f820c7-fece-5d15-a56e-145e83c84fbe")
+		)
+		(pin "6"
+			(uuid "f6012659-188b-59bd-b0bc-8073bbcaec84")
+		)
+		(pin "5"
+			(uuid "f2a62c5e-0127-51cd-8108-866630e67302")
+		)
+		(pin "1"
+			(uuid "27878021-708f-574e-b0dd-236a921c7b7e")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:C")
+		(at 76.2 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a1c95673-726f-50f3-a33e-af5cb2357a34")
+		(property "Reference" "C36"
+			(at 78.74 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u / 10V"
+			(at 78.74 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc:C0402"
+			(at 76.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL05A475MP5NRNC_4-7uF-475-20-10V_C23733.html"
+			(at 76.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C23733"
+			(at 76.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A475MP5NRNC"
+			(at 76.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 76.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C23733.html"
+			(at 76.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" ""
+			(at 76.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 76.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 76.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb1d92c1-8ffb-52ba-ad18-0f923a71f8d2")
+		)
+		(pin "2"
+			(uuid "42bf6e65-3bdb-5477-b4f4-7ee31056e284")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:GND")
+		(at 340.36 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a90aebcd-e054-5986-b40e-0945b1f1f7e3")
+		(property "Reference" "#PWR078"
+			(at 340.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 340.36 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b0d0072e-c892-5bf2-a04d-64177307ca8c")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR078")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:GND")
+		(at 83.82 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae8e0e9b-e757-59c3-a14a-e600b83f1f23")
+		(property "Reference" "#PWR081"
+			(at 83.82 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 83.82 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b6b173f-8965-5596-9bd5-c345a6070224")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:R")
+		(at 104.14 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b346d5de-55e5-5cd6-9e2b-420615672c7f")
+		(property "Reference" "R25"
+			(at 106.68 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 106.68 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc:R0402"
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html"
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25744"
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(厚声)"
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C25744.html"
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" ""
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 104.14 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f3da1a8-2552-5235-a00b-eb6ff14b88c3")
+		)
+		(pin "2"
+			(uuid "abfaf20a-0568-5014-8afc-b8124af3d938")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:GND")
+		(at 322.58 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b4919f5a-cccf-57e0-9155-d862468ff0bf")
+		(property "Reference" "#PWR077"
+			(at 322.58 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 322.58 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 322.58 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 322.58 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ef8594f-b80f-5e4c-8f4f-4ab0fd0a8ea1")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR077")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:PWR_FLAG")
+		(at 83.82 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b56432ce-d837-5d9b-8680-39ca7f547db0")
+		(property "Reference" "#FLG02"
+			(at 83.82 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 83.82 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 83.82 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 83.82 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 83.82 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 83.82 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" "External input or converter output supply declaration."
+			(at 83.82 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 83.82 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a52eafb6-ddaf-5a49-be42-7b5a0d0a5062")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:C")
+		(at 210.82 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c29a7dea-4d41-5eb8-827c-1f4b4b180c10")
+		(property "Reference" "C9"
+			(at 213.36 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u / 25V"
+			(at 213.36 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc:C0805"
+			(at 210.82 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21A106KAYNNNE_10uF-106-10-25V_C15850.html"
+			(at 210.82 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15850"
+			(at 210.82 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 210.82 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 210.82 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C15850.html"
+			(at 210.82 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" ""
+			(at 210.82 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 210.82 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 210.82 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "052eef6f-5996-5b8f-8920-68f825f53dc3")
+		)
+		(pin "2"
+			(uuid "5682f5d1-058e-5c4e-a4ca-982e670054c0")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:C")
+		(at 340.36 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c3307795-45b2-5bf9-9243-f7b6f25fd575")
+		(property "Reference" "C26"
+			(at 342.9 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u / 25V"
+			(at 342.9 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc:C0805"
+			(at 340.36 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21A106KAYNNNE_10uF-106-10-25V_C15850.html"
+			(at 340.36 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15850"
+			(at 340.36 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 340.36 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 340.36 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C15850.html"
+			(at 340.36 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" ""
+			(at 340.36 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 340.36 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 340.36 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c453980-4689-5b08-b319-4c00ce4d34bf")
+		)
+		(pin "2"
+			(uuid "6b3306f3-1ebc-5b48-ae6e-1d8f17977458")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:GND")
+		(at 304.8 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cda914af-8067-5a24-b914-4216eb1a59ee")
+		(property "Reference" "#PWR076"
+			(at 304.8 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 304.8 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 304.8 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.8 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.8 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "070ca152-5bf2-5d18-b6ef-de5b961511cd")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:C")
+		(at 304.8 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dac8adea-5270-5912-b327-e2d573c9f339")
+		(property "Reference" "C10"
+			(at 307.34 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u / 25V"
+			(at 307.34 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc:C0805"
+			(at 304.8 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL21A226MAQNNN.do"
+			(at 304.8 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.8 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C45783"
+			(at 304.8 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 304.8 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 304.8 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C45783.html"
+			(at 304.8 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" "0805 selected for DC-bias margin: pair approximately 29.8uF typical at 3.3V, versus 19.5uF for former 0603 pair. Verify regulator transients on hardware."
+			(at 304.8 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 304.8 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 304.8 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95e4f593-e9db-54ee-bdce-c343e78ffefc")
+		)
+		(pin "2"
+			(uuid "75069198-c104-51d5-99a0-25ced1f90b19")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:PWR_RAIL")
+		(at 195.58 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e6d5b203-1f94-5982-8c1d-22250b3def02")
+		(property "Reference" "#PWR073"
+			(at 195.58 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SYS_5V"
+			(at 195.58 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195.58 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 195.58 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cff58f7b-2979-5ad7-a273-458f05f4b21c")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:TPS2116DRLR")
+		(at 125.73 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e75fdf02-64c5-5958-8bdd-f4cfef4e93cc")
+		(property "Reference" "U10"
+			(at 125.73 59.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS2116DRLR / automatic power"
+			(at 125.73 61.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc:SOT-583-8_L2.1-W1.6-P0.50-LS1.6-BL"
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3235557.html"
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 125.73 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C3235557"
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS2116DRLR"
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "https://www.lcsc.com/product-detail/C3235557.html"
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing note" "USB-C priority, keyboard connector fallback; 30k/10k sets nominal 4.0V switching threshold. Reverse-current blocking; no guaranteed 100mA input current limit."
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Rotation Offset" "0"
+			(at 125.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea4611dd-a619-5488-b65c-d0cbe5fa8782")
+		)
+		(pin "2"
+			(uuid "5b2b38df-bb0f-5fae-9484-64a2715345a6")
+		)
+		(pin "3"
+			(uuid "3a7e8914-edc0-5e1e-90c4-1f0940539d66")
+		)
+		(pin "4"
+			(uuid "301edc69-c3de-511f-b03f-295fe44d6604")
+		)
+		(pin "5"
+			(uuid "c0819fd3-ebeb-5da7-aeb9-142b974a3e5b")
+		)
+		(pin "6"
+			(uuid "7d4ce3bb-95ce-5370-97a4-5135f02a833a")
+		)
+		(pin "7"
+			(uuid "ebec0fdc-18c1-53b9-a3e8-12815dce7495")
+		)
+		(pin "8"
+			(uuid "780e234d-cd79-5a64-bf2c-1b68c3c5e961")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:GND")
+		(at 210.82 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e885c2df-bcf8-5ba6-a58b-27aff0a64744")
+		(property "Reference" "#PWR074"
+			(at 210.82 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 210.82 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "523ce659-2025-52c0-91b6-f41bd0f1f3b0")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "r7:PWR_RAIL")
+		(at 132.08 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "edd54336-5c65-5de7-b07d-2d232741dce6")
+		(property "Reference" "#PWR082"
+			(at 132.08 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 132.08 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10804f81-b526-509b-8d1a-9dd95be2df5a")
+		)
+		(instances
+			(project "amigahid-pico"
+				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
 )

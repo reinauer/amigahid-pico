@@ -256,7 +256,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "AmigaHID r7"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -675,13 +675,38 @@
       {
         "filename": "amigahid-pico.kicad_sch",
         "name": "amigahid-pico",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "ff2744a6-52b1-58c8-86a8-fcabde260809"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "ff2744a6-52b1-58c8-86a8-fcabde260809",
+      "amigahid-pico"
+    ],
+    [
+      "2aea3dab-5b50-5a48-8c3c-af45ea3ac90d",
+      "Amiga I/O"
+    ],
+    [
+      "edc230b2-1bff-577e-8434-477faad4fc4b",
+      "Controller"
+    ],
+    [
+      "21f82cae-1bb7-532e-8931-8f5f8682699c",
+      "Power"
+    ],
+    [
+      "74690397-5344-55cf-b0c1-1127ba962b8d",
+      "USB"
+    ],
+    [
+      "8dadfc4f-4a2f-52ca-9723-ffafb4658d83",
+      "Reset & Recovery"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
