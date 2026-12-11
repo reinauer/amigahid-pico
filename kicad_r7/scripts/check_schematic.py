@@ -1,16 +1,14 @@
 #!/usr/bin/env python3
-"""Check circuit.json against the hand-drawn schematic and refresh BOM.csv / SOURCING.csv.
+"""Check circuit.json against the hand-drawn schematic.
 
 The KiCad schematic is the source of truth for connectivity. circuit.json stays the
-parts database used by check_reset.py, the BOM and the factory
-review export, so this script fails if the two disagree on any part field or pin
-net. It never writes schematic or PCB files.
-
-    python3 scripts/check_schematic.py            # check only
-    python3 scripts/check_schematic.py --bom      # check, then rewrite BOM.csv / SOURCING.csv
+parts database used by check_reset.py and tests/check-r7-pins.py, so this script
+fails if the two disagree on any part field or pin net. It also requires parts that
+share an LCSC code to share value, footprint and MPN, so Fabrication Toolkit groups
+them into one BOM row. It never writes any files.
 """
 from pathlib import Path
-import csv, json, shutil, subprocess, sys, tempfile, xml.etree.ElementTree as ET
+import json, shutil, subprocess, sys, tempfile, xml.etree.ElementTree as ET
 
 R = Path(__file__).resolve().parents[1]
 CLI = shutil.which('kicad-cli') or '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
@@ -49,22 +47,15 @@ for ref, c in sorted(want.items()):
         if (net or '') != got:
             errors.append(f'{ref}.{pin}: circuit.json {net!r} != schematic {got!r}')
 
+groups = {}
+for c in parts:   # one LCSC code = one Fabrication Toolkit BOM row
+    if c.get('lcsc'):
+        sig = (c['value'], c['footprint'], c['mpn'])
+        if groups.setdefault(c['lcsc'], sig) != sig:
+            errors.append(f"{c['ref']}: {c['lcsc']} differs from other parts with that code: {sig} vs {groups[c['lcsc']]}")
+
 if errors:
     print(f'{len(errors)} mismatches between circuit.json and the schematic:')
     for e in errors: print('  ' + e)
     sys.exit(1)
 print(f'circuit.json matches the schematic: {len(want)} parts, {len(set(pinnet.values()))} nets.')
-
-if '--bom' in sys.argv:
-    fields = ['Reference', 'Value', 'LCSC Part #', 'MPN', 'Manufacturer', 'Footprint', 'Datasheet', 'Source', 'Notes', 'Function']
-    rows = [dict(zip(fields, [c['ref'], c['value'], c['lcsc'], c['mpn'], c['manufacturer'], c['footprint'], c['datasheet'],
-                              f'https://www.lcsc.com/product-detail/{c["lcsc"]}.html', c.get('source_note', ''), c.get('function', '')]))
-            for c in parts if c['lcsc']]
-    groups = {}
-    for row in rows:   # keep KiCad / Fabrication Toolkit grouping consistent with LCSC codes
-        sig = tuple(row[k] for k in ['Value', 'Footprint', 'MPN'])
-        assert groups.setdefault(row['LCSC Part #'], sig) == sig, f'Inconsistent BOM identity: {row["LCSC Part #"]}'
-    for name in ['BOM.csv', 'SOURCING.csv']:
-        with (R / name).open('w') as f:
-            w = csv.DictWriter(f, fieldnames=fields); w.writeheader(); w.writerows(rows)
-    print(f'Wrote BOM.csv and SOURCING.csv: {len(rows)} assembled parts.')

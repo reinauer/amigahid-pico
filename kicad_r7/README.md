@@ -177,8 +177,8 @@ Sources: [SOIC flash](https://www.lcsc.com/product-detail/C5355146.html) and
 
 ## Sourcing and footprint provenance
 
-[BOM.csv](BOM.csv) and [SOURCING.csv](SOURCING.csv) list **110 assembled parts** (45 unique LCSC codes).
-Every purchased schematic part has an `LCSC Part #` field. Holes and bare test
+The schematic has **115 assembled parts** (49 unique LCSC codes); Fabrication Toolkit
+exports the BOM from their fields. Every purchased schematic part has an `LCSC Part #` field. Holes and bare test
 pads are non-BOM geometry and have no part number. The OLED module and enclosure
 hardware are external assemblies, as in r6; the PCB BOM includes J3.
 `assembly-accessories.json` specifies the retained r6 SH1106 module and mounting
@@ -287,7 +287,7 @@ and the fabrication requirements below.
 Before ordering, obtain the factory's acceptance of:
 
 1. The stackup, filled/capped via process, impedance target and thickness.
-2. All 45 part numbers, actual batch allocation, placement minima and attrition.
+2. All 49 part numbers, actual batch allocation, placement minima and attrition.
 3. Factory through-hole soldering after SMT reflow, 1 mm connector retention,
    and a placement preview confirming the explicit JLC rotations and polarity.
 4. Installation of the retained r6 OLED and specified nylon hardware.
@@ -323,7 +323,7 @@ Before ordering, obtain the factory's acceptance of:
 
 Identical purchased parts now have identical Value, Footprint and LCSC fields.
 Circuit roles such as CC1, BOOTSEL and hub decoupling are in the separate
-`Function` field. Fabrication Toolkit therefore emits **45 BOM rows for 110
+`Function` field. Fabrication Toolkit therefore emits **49 BOM rows for 115
 components**, without splitting identical LCSC parts across multiple rows.
 
 The project saves **Apply automatic translations = off** in
@@ -381,9 +381,10 @@ minor resistor/capacitor savings.
 ## Rebuilding and validation boundaries
 
 The hand-drawn KiCad schematic is the source of truth for connectivity.
-`circuit.json` remains the parts database for `check_reset.py` and the BOM;
-`scripts/check_schematic.py` fails if it disagrees with the schematic and, with
-`--bom`, rewrites `BOM.csv` / `SOURCING.csv`. The board is edited by hand in
+`circuit.json` remains the parts database for `check_reset.py` and the firmware
+pin-map test; `scripts/check_schematic.py` fails if it disagrees with the
+schematic, or if parts sharing an LCSC code differ in value, footprint or MPN
+(which would split Fabrication Toolkit BOM rows). The board is edited by hand in
 KiCad. The one-time scripts that migrated r6, generated the first placement,
 routing, stackup and rules, corrected the supplier libraries and attached
 3D models were removed after they ran; they are in git history up to commit
