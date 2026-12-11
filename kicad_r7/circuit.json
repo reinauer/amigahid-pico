@@ -678,15 +678,15 @@
     },
     {
       "ref": "U6",
-      "value": "AP63203WU-7 / 3V3",
-      "lcsc": "C780769",
-      "symbol": "AP63203WU-7",
+      "value": "AP63200WU-7 / 3V3",
+      "lcsc": "C2071868",
+      "symbol": "AP63200WU-7",
       "footprint": "lcsc:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL",
-      "mpn": "AP63203WU-7",
+      "mpn": "AP63200WU-7",
       "manufacturer": "DIODES(\u7f8e\u53f0)",
-      "datasheet": "https://www.lcsc.com/datasheet/C780769.pdf",
+      "datasheet": "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf",
       "nets": {
-        "1": "+3V3",
+        "1": "BUCK_FB",
         "2": "SYS_5V",
         "3": "SYS_5V",
         "4": "GND",
@@ -694,7 +694,7 @@
         "6": "BUCK_BST"
       },
       "sheet": "power",
-      "source_note": "3V3 buck from diode-OR SYS_5V. Normal: Amiga power. Recovery: USB-C power. Verify minimum input after diode drop, inrush and USB recovery current."
+      "source_note": "3V3 buck from diode-OR SYS_5V. Normal: Amiga power. Recovery: USB-C power. Adjustable AP63200 (replaces out-of-stock fixed AP63203, same pinout); R30 / R31 set 3.30 V. Verify minimum input after diode drop, inrush and USB recovery current."
     },
     {
       "ref": "L1",
@@ -2246,6 +2246,54 @@
       },
       "sheet": "amiga_io",
       "source_note": "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source."
+    },
+    {
+      "ref": "R30",
+      "value": "75k",
+      "lcsc": "C25798",
+      "symbol": "R",
+      "footprint": "lcsc:R0402",
+      "mpn": "0402WGF7502TCE",
+      "manufacturer": "UNI-ROYAL(\u539a\u58f0)",
+      "datasheet": "https://www.lcsc.com/product-detail/C25798.html",
+      "nets": {
+        "1": "BUCK_FB",
+        "2": "+3V3"
+      },
+      "sheet": "power",
+      "source_note": "Top AP63200 feedback divider. Vout = 0.8 V x (1 + R30 / R31) = 3.30 V. 1% basic/preferred parts instead of the datasheet 196k / 62k (extended)."
+    },
+    {
+      "ref": "R31",
+      "value": "24k",
+      "lcsc": "C25769",
+      "symbol": "R",
+      "footprint": "lcsc:R0402",
+      "mpn": "0402WGF2402TCE",
+      "manufacturer": "UNI-ROYAL(\u539a\u58f0)",
+      "datasheet": "https://www.lcsc.com/product-detail/C25769.html",
+      "nets": {
+        "1": "BUCK_FB",
+        "2": "GND"
+      },
+      "sheet": "power",
+      "source_note": "Bottom AP63200 feedback divider. Vout = 0.8 V x (1 + R30 / R31) = 3.30 V. 1% basic/preferred parts instead of the datasheet 196k / 62k (extended)."
+    },
+    {
+      "ref": "C42",
+      "value": "100p / 50V",
+      "lcsc": "C1546",
+      "symbol": "C",
+      "footprint": "lcsc:C0402",
+      "mpn": "0402CG101J500NT",
+      "manufacturer": "FH(\u98ce\u534e)",
+      "datasheet": "https://www.lcsc.com/product-detail/C1546.html",
+      "nets": {
+        "1": "BUCK_FB",
+        "2": "+3V3"
+      },
+      "sheet": "power",
+      "source_note": "Optional feed-forward capacitor across R30 (datasheet 10-220 pF, 100 pF typical). C0G."
     }
   ],
   "catalog": {
@@ -2381,13 +2429,6 @@
       "mpn": "0603WAF4701T5E",
       "manufacturer": "UNI-ROYAL(\u539a\u58f0)",
       "datasheet": "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_4-7KR-4701-1_C23162.html"
-    },
-    "C780769": {
-      "symbol": "AP63203WU-7",
-      "footprint": "lcsc:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL",
-      "mpn": "AP63203WU-7",
-      "manufacturer": "DIODES(\u7f8e\u53f0)",
-      "datasheet": "https://www.lcsc.com/datasheet/C780769.pdf"
     },
     "C5355146": {
       "symbol": "W25Q32JVSNIQ",
@@ -2661,6 +2702,34 @@
       "mpn": "SLLB510100",
       "manufacturer": "Alps Alpine",
       "datasheet": "https://tech.alpsalpine.com/e/products/detail/SLLB510100/"
+    },
+    "C2071868": {
+      "symbol": "AP63200WU-7",
+      "footprint": "lcsc:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL",
+      "mpn": "AP63200WU-7",
+      "manufacturer": "DIODES(\u7f8e\u53f0)",
+      "datasheet": "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf"
+    },
+    "C25798": {
+      "symbol": "0402WGF7502TCE",
+      "footprint": "lcsc:R0402",
+      "mpn": "0402WGF7502TCE",
+      "manufacturer": "UNI-ROYAL(\u539a\u58f0)",
+      "datasheet": "https://www.lcsc.com/product-detail/C25798.html"
+    },
+    "C25769": {
+      "symbol": "0402WGF2402TCE",
+      "footprint": "lcsc:R0402",
+      "mpn": "0402WGF2402TCE",
+      "manufacturer": "UNI-ROYAL(\u539a\u58f0)",
+      "datasheet": "https://www.lcsc.com/product-detail/C25769.html"
+    },
+    "C1546": {
+      "symbol": "0402CG101J500NT",
+      "footprint": "lcsc:C0402",
+      "mpn": "0402CG101J500NT",
+      "manufacturer": "FH(\u98ce\u534e)",
+      "datasheet": "https://www.lcsc.com/product-detail/C1546.html"
     }
   },
   "notes": [

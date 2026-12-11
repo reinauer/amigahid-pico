@@ -116,7 +116,7 @@ These typical values exclude initial tolerance, temperature and aging; they
 are not guaranteed minima. The larger parts provide more transient margin.
 Sources: [Samsung 0603 curves](https://product.samsungsem.com/mlcc/CL10A226MQ8NRN.do),
 [Samsung 0805 curves](https://product.samsungsem.com/mlcc/CL21A226MAQNNN.do), and
-[AP63203 application guidance](https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf).
+[AP6320x application guidance](https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf).
 C3's displayed voltage was also corrected to 25 V to match its existing C15850
 part number.
 

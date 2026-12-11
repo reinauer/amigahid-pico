@@ -116,13 +116,6 @@
         "U5"
       ]
     },
-    "C780769": {
-      "offset_deg": 0,
-      "footprint": "lcsc:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL",
-      "refs": [
-        "U6"
-      ]
-    },
     "C42411119": {
       "offset_deg": 180,
       "footprint": "lcsc:IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T",
@@ -388,6 +381,35 @@
         "D8"
       ],
       "note": "Same LCSC/EasyEDA SOD-123 source as D2 (pad 1 = cathode, AMIGA_5V). Offset 0 assumed; not yet checked against the JLC placement preview."
+    },
+    "C2071868": {
+      "offset_deg": 0,
+      "footprint": "lcsc:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL",
+      "refs": [
+        "U6"
+      ],
+      "note": "Pin-compatible replacement for the AP63203 (C780769) in the same LCSC TSOT-26 footprint; offset 0 carried over, recheck in the JLC placement preview."
+    },
+    "C25798": {
+      "offset_deg": 0,
+      "footprint": "lcsc:R0402",
+      "refs": [
+        "R30"
+      ]
+    },
+    "C25769": {
+      "offset_deg": 0,
+      "footprint": "lcsc:R0402",
+      "refs": [
+        "R31"
+      ]
+    },
+    "C1546": {
+      "offset_deg": 0,
+      "footprint": "lcsc:C0402",
+      "refs": [
+        "C42"
+      ]
     }
   }
 }

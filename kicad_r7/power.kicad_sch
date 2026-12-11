@@ -11,193 +11,7 @@
 		(company "AmigaHID")
 	)
 	(lib_symbols
-		(symbol "r7:AP63203WU-7"
-			(pin_names
-				(offset 0.5)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "AP63203WU-7"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "AP63203WU-7_0_1"
-				(rectangle
-					(start -10.16 2.54)
-					(end 10.16 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "AP63203WU-7_1_1"
-				(pin input line
-					(at 15.24 -5.08 180)
-					(length 5.08)
-					(name "FB"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 -2.54 0)
-					(length 5.08)
-					(name "EN"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -15.24 0 0)
-					(length 5.08)
-					(name "VIN"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -15.24 -5.08 0)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 15.24 -2.54 180)
-					(length 5.08)
-					(name "SW"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 0 180)
-					(length 5.08)
-					(name "BST"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+		(symbol "r7:AP63200WU-7" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 5.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "AP63200WU-7" (at 0 2.54 0) (effects (font (size 1.27 1.27)))) (symbol "AP63200WU-7_0_1" (rectangle (start -10.16 2.54) (end 10.16 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "AP63200WU-7_1_1" (pin power_in line (at -15.24 0.0 0) (length 5.08) (name "VIN" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1))))) (pin input line (at -15.24 -2.54 0) (length 5.08) (name "EN" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1))))) (pin power_in line (at -15.24 -5.08 0) (length 5.08) (name "GND" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1))))) (pin passive line (at 15.24 0.0 180) (length 5.08) (name "BST" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1))))) (pin power_out line (at 15.24 -2.54 180) (length 5.08) (name "SW" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1))))) (pin input line (at 15.24 -5.08 180) (length 5.08) (name "FB" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))))
 		(symbol "r7:C"
 			(pin_numbers
 				(hide yes)
@@ -1336,7 +1150,7 @@
 		)
 		(uuid "224d00ec-5b5c-5051-b8f3-bf98bdda5391")
 	)
-	(text "AP63203 fixed 3.3 V output; FB senses +3V3 directly."
+	(text "AP63200: R30 / R31 set +3V3 = 0.8 V x (1 + 75k / 24k) = 3.30 V; C42 is the optional feed-forward cap."
 		(exclude_from_sim no)
 		(at 187.96 116.84 0)
 		(effects
@@ -1982,16 +1796,6 @@
 			(type default)
 		)
 		(uuid "eaf032e0-81c6-5904-9259-99b458e438cf")
-	)
-	(wire
-		(pts
-			(xy 261.62 96.52) (xy 297.18 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f233d35e-07e4-5447-aba5-f05081511d82")
 	)
 	(wire
 		(pts
@@ -3906,7 +3710,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:AP63203WU-7")
+		(lib_id "r7:AP63200WU-7")
 		(at 243.84 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -3926,7 +3730,7 @@
 				)
 			)
 		)
-		(property "Value" "AP63203WU-7 / 3V3"
+		(property "Value" "AP63200WU-7 / 3V3"
 			(at 243.84 64.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3947,7 +3751,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C780769.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf"
 			(at 243.84 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3968,7 +3772,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C780769"
+		(property "LCSC Part #" "C2071868"
 			(at 243.84 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3979,7 +3783,7 @@
 				)
 			)
 		)
-		(property "MPN" "AP63203WU-7"
+		(property "MPN" "AP63200WU-7"
 			(at 243.84 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4001,7 +3805,7 @@
 				)
 			)
 		)
-		(property "Source" "https://www.lcsc.com/product-detail/C780769.html"
+		(property "Source" "https://www.lcsc.com/product-detail/C2071868.html"
 			(at 243.84 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4012,7 +3816,7 @@
 				)
 			)
 		)
-		(property "Sourcing note" "3V3 buck from diode-OR SYS_5V. Normal: Amiga power. Recovery: USB-C power. Verify minimum input after diode drop, inrush and USB recovery current."
+		(property "Sourcing note" "3V3 buck from diode-OR SYS_5V. Normal: Amiga power. Recovery: USB-C power. Adjustable AP63200 (replaces out-of-stock fixed AP63203, same pinout); R30 / R31 set 3.30 V. Verify minimum input after diode drop, inrush and USB recovery current."
 			(at 243.84 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5704,4 +5508,22 @@
 			)
 		)
 	)
+	(symbol (lib_id "r7:R") (at 279.4 96.52 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "0e4052df-75f4-5dbd-a3bd-132242fe14ba") (property "Reference" "R30" (at 279.4 90.81 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "75k" (at 279.4 93.35 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "lcsc:R0402" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/product-detail/C25798.html" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "LCSC Part #" "C25798" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "0402WGF7502TCE" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "UNI-ROYAL(厚声)" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Source" "https://www.lcsc.com/product-detail/C25798.html" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Sourcing note" "Top AP63200 feedback divider. Vout = 0.8 V x (1 + R30 / R31) = 3.30 V. 1% basic/preferred parts instead of the datasheet 196k / 62k (extended)." (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Function" "" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "FT Rotation Offset" "0" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "52076374-b38d-5840-afa7-a67eee1517df")) (pin "2" (uuid "5469aced-7e87-5c98-b21b-0254e562b1ab")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "R30") (unit 1)))))
+	(symbol (lib_id "r7:R") (at 261.62 101.6 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "3e38d8c5-b868-5476-983f-1beb1f284be2") (property "Reference" "R31" (at 264.16 100.33 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "24k" (at 264.16 102.87 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "lcsc:R0402" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/product-detail/C25769.html" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "LCSC Part #" "C25769" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "0402WGF2402TCE" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "UNI-ROYAL(厚声)" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Source" "https://www.lcsc.com/product-detail/C25769.html" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Sourcing note" "Bottom AP63200 feedback divider. Vout = 0.8 V x (1 + R30 / R31) = 3.30 V. 1% basic/preferred parts instead of the datasheet 196k / 62k (extended)." (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Function" "" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "FT Rotation Offset" "0" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "003bdd21-28d3-51d3-b63f-2c411a5458f2")) (pin "2" (uuid "30b637ac-c1aa-55b4-992c-a79cfa489844")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "R31") (unit 1)))))
+	(symbol (lib_id "r7:C") (at 279.4 104.14 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "e97e4dec-641d-5709-944e-20e39ce28c71") (property "Reference" "C42" (at 279.4 108.58 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "100p / 50V" (at 279.4 110.49 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "lcsc:C0402" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/product-detail/C1546.html" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "LCSC Part #" "C1546" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "0402CG101J500NT" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "FH(风华)" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Source" "https://www.lcsc.com/product-detail/C1546.html" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Sourcing note" "Optional feed-forward capacitor across R30 (datasheet 10-220 pF, 100 pF typical). C0G." (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Function" "" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "FT Rotation Offset" "0" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "0d52aa31-0a5d-5b39-8a28-a398024ce412")) (pin "2" (uuid "f7c4ea03-91cb-5bc3-a34d-c1fe265db604")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "C42") (unit 1)))))
+	(symbol (lib_id "r7:GND") (at 261.62 105.41 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "e9a3027a-6db4-5905-bc6b-e6c6e3ea3db3") (property "Reference" "#PWR131" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 261.62 109.22 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "e85ad794-043b-57ef-8489-b68bbf2c1fdf")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR131") (unit 1)))))
+	(wire (pts (xy 261.62 96.52) (xy 271.78 96.52)) (stroke (width 0) (type default)) (uuid "432d54b2-2ae9-5386-8538-01fb06627399"))
+	(wire (pts (xy 271.78 96.52) (xy 275.59 96.52)) (stroke (width 0) (type default)) (uuid "19f9782d-ee44-5783-977b-7dd13da4cff2"))
+	(wire (pts (xy 283.21 96.52) (xy 287.02 96.52)) (stroke (width 0) (type default)) (uuid "f3f90910-4c64-5ca1-98ac-b8e176be2f7e"))
+	(wire (pts (xy 287.02 96.52) (xy 297.18 96.52)) (stroke (width 0) (type default)) (uuid "57cecda7-dde2-5d56-9add-1b30bebaeb9f"))
+	(wire (pts (xy 271.78 96.52) (xy 271.78 104.14)) (stroke (width 0) (type default)) (uuid "41848270-5f35-5e47-8c94-ad66cf1bb241"))
+	(wire (pts (xy 271.78 104.14) (xy 275.59 104.14)) (stroke (width 0) (type default)) (uuid "d85d3ed2-53eb-56c4-aec6-5a39d1b2605c"))
+	(wire (pts (xy 283.21 104.14) (xy 287.02 104.14)) (stroke (width 0) (type default)) (uuid "a7b845c4-0b70-5413-859b-52a17986f13a"))
+	(wire (pts (xy 287.02 104.14) (xy 287.02 96.52)) (stroke (width 0) (type default)) (uuid "6e217fbd-0dfc-584e-9fac-2c90a6de7f53"))
+	(wire (pts (xy 261.62 96.52) (xy 261.62 97.79)) (stroke (width 0) (type default)) (uuid "48e55fa2-520f-55a0-bda0-5f3973b0ca1f"))
+	(wire (pts (xy 259.08 96.52) (xy 261.62 96.52)) (stroke (width 0) (type default)) (uuid "b4952d58-1b77-591c-895f-85717efdcd2c"))
+	(junction (at 261.62 96.52) (diameter 0) (color 0 0 0 0) (uuid "04261b57-bbdf-5654-b3b5-adf99425fd5f"))
+	(junction (at 271.78 96.52) (diameter 0) (color 0 0 0 0) (uuid "7182479c-e88f-598a-bdd9-901c3de16765"))
+	(junction (at 287.02 96.52) (diameter 0) (color 0 0 0 0) (uuid "d45bd3db-32e4-5775-ac0d-c444841be13b"))
+	(global_label "BUCK_FB" (shape passive) (at 259.08 96.52 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a7e064ee-f8a8-56fd-a3d9-4327a49291ff") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 259.08 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
 )
