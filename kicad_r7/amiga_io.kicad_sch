@@ -11,7 +11,7 @@
 		(company "AmigaHID")
 	)
 	(lib_symbols
-		(symbol "amigahid:B5819W_C8598" (in_bom yes) (on_board yes) (property "Reference" "D" (id 0) (at 0 5.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "B5819W_C8598" (id 1) (at 0 -5.08 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1" (id 2) (at 0 -7.62 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (id 3) (at 0 -10.16 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "CJ(江苏长电/长晶)" (id 4) (at 0 -12.70 0) (effects (font (size 1.27 1.27)) hide)) (property "MPN" "B5819W SL" (id 5) (at 0 -15.24 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC Part" "C8598" (id 6) (at 0 -17.78 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "Schottky Barrier Diodes (SBD)" (id 8) (at 0 -20.32 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "B5819W SL" (id 9) (at 0 -22.86 0) (effects (font (size 1.27 1.27)) hide)) (symbol "B5819W_C8598_0_1" (polyline (pts (xy 1.27 1.52) (xy -1.27 -0.00) (xy 1.27 -1.52) (xy 1.27 1.52)) (stroke (width 0) (type default)) (fill (type background))) (polyline (pts (xy -0.51 -1.78) (xy -0.51 -2.29) (xy -1.27 -2.29) (xy -1.27 1.02) (xy -1.27 1.78) (xy -2.03 1.78) (xy -2.03 1.27)) (stroke (width 0) (type default)) (fill (type none))) (pin passive line (at -5.08 -0.00 0) (length 3.81) (name "-" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 5.08 -0.00 180) (length 3.81) (name "+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))))
+		(symbol "amigahid:B5819W_C8598" (in_bom yes) (on_board yes) (property "Reference" "D" (id 0) (at 0 5.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "B5819W_C8598" (id 1) (at 0 -5.08 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "amigahid:SOD-123_L2.7-W1.6-LS3.7-RD-1" (id 2) (at 0 -7.62 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (id 3) (at 0 -10.16 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "CJ(江苏长电/长晶)" (id 4) (at 0 -12.70 0) (effects (font (size 1.27 1.27)) hide)) (property "MPN" "B5819W SL" (id 5) (at 0 -15.24 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC Part" "C8598" (id 6) (at 0 -17.78 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "Schottky Barrier Diodes (SBD)" (id 8) (at 0 -20.32 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "B5819W SL" (id 9) (at 0 -22.86 0) (effects (font (size 1.27 1.27)) hide)) (symbol "B5819W_C8598_0_1" (polyline (pts (xy 1.27 1.52) (xy -1.27 -0.00) (xy 1.27 -1.52) (xy 1.27 1.52)) (stroke (width 0) (type default)) (fill (type background))) (polyline (pts (xy -0.51 -1.78) (xy -0.51 -2.29) (xy -1.27 -2.29) (xy -1.27 1.02) (xy -1.27 1.78) (xy -2.03 1.78) (xy -2.03 1.27)) (stroke (width 0) (type default)) (fill (type none))) (pin passive line (at -5.08 -0.00 0) (length 3.81) (name "-" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 5.08 -0.00 180) (length 3.81) (name "+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))))
 		(symbol "amigahid:AO3400A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -38,7 +38,7 @@
 					)
 				)
 			)
-			(property "Footprint" "model:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+			(property "Footprint" "amigahid:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1696,7 +1696,7 @@
 					)
 				)
 			)
-			(property "Footprint" "lcsc:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
+			(property "Footprint" "amigahid:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
 				(at 0 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5831,7 +5831,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:R0402"
+		(property "Footprint" "amigahid:R0402"
 			(at 63.5 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5988,7 +5988,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+		(property "Footprint" "amigahid:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
 			(at 78.74 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -6452,7 +6452,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
+		(property "Footprint" "amigahid:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
 			(at 152.4 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6739,7 +6739,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:CONN-TH_DS1093-01-PN60"
+		(property "Footprint" "amigahid:CONN-TH_DS1093-01-PN60"
 			(at 309.88 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -6909,7 +6909,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+		(property "Footprint" "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 			(at 63.5 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7082,7 +7082,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+		(property "Footprint" "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 			(at 226.06 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7333,7 +7333,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
+		(property "Footprint" "amigahid:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
 			(at 152.4 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -7544,7 +7544,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:DE9_Female_C50380980"
+		(property "Footprint" "amigahid:DE9_Female_C50380980"
 			(at 309.88 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7952,7 +7952,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+		(property "Footprint" "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 			(at 63.5 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -8125,7 +8125,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+		(property "Footprint" "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 			(at 226.06 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8452,7 +8452,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:C0603"
+		(property "Footprint" "amigahid:C0603"
 			(at 162.56 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -8609,7 +8609,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:C0805"
+		(property "Footprint" "amigahid:C0805"
 			(at 347.98 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -8842,7 +8842,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:R0402"
+		(property "Footprint" "amigahid:R0402"
 			(at 91.44 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9073,7 +9073,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+		(property "Footprint" "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 			(at 226.06 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -9248,7 +9248,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:R0402"
+		(property "Footprint" "amigahid:R0402"
 			(at 63.5 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -9862,7 +9862,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:DE9_Female_C50380980"
+		(property "Footprint" "amigahid:DE9_Female_C50380980"
 			(at 309.88 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10347,7 +10347,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:C0603"
+		(property "Footprint" "amigahid:C0603"
 			(at 142.24 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -10502,7 +10502,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+		(property "Footprint" "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 			(at 63.5 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -10675,7 +10675,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+		(property "Footprint" "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 			(at 63.5 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10927,7 +10927,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+		(property "Footprint" "amigahid:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
 			(at 53.34 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -11085,7 +11085,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+		(property "Footprint" "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 			(at 226.06 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -11463,10 +11463,10 @@
 	(text "Amiga 5 V sources" (exclude_from_sim no) (at 200.66 172.72 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left bottom)) (uuid "c7c0c60d-89a6-54cc-987c-3d81ed9d35bb"))
 	(global_label "JOY1_5V" (shape passive) (at 210.82 182.88 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f8203007-5cf7-5dd4-bbfc-713500e13721") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 210.82 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
 	(wire (pts (xy 210.82 182.88) (xy 215.9 182.88)) (stroke (width 0) (type default)) (uuid "4152cc84-b944-52fb-bf07-168ee5d2e037"))
-	(symbol (lib_id "amigahid:B5819W_C8598") (at 220.98 182.88 180) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "dfa54067-a6a9-56c4-947c-b759bfbcd627") (property "Reference" "D7" (at 220.98 179.58 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "B5819W / DE9 5 V" (at 220.98 186.18 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "LCSC Part #" "C8598" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "MPN" "B5819W SL" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Manufacturer" "CJ(江苏长电/长晶)" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Source" "https://www.lcsc.com/product-detail/C8598.html" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Sourcing note" "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source." (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Function" "" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "0" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "fa586052-09e6-5b57-bda0-49f517f6b7e7")) (pin "2" (uuid "3db0ddc2-2c06-5cc0-a805-2b08140a5645")) (instances (project "amigahid" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "D7") (unit 1)))))
+	(symbol (lib_id "amigahid:B5819W_C8598") (at 220.98 182.88 180) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "dfa54067-a6a9-56c4-947c-b759bfbcd627") (property "Reference" "D7" (at 220.98 179.58 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "B5819W / DE9 5 V" (at 220.98 186.18 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "amigahid:SOD-123_L2.7-W1.6-LS3.7-RD-1" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "LCSC Part #" "C8598" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "MPN" "B5819W SL" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Manufacturer" "CJ(江苏长电/长晶)" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Source" "https://www.lcsc.com/product-detail/C8598.html" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Sourcing note" "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source." (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Function" "" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "0" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "fa586052-09e6-5b57-bda0-49f517f6b7e7")) (pin "2" (uuid "3db0ddc2-2c06-5cc0-a805-2b08140a5645")) (instances (project "amigahid" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "D7") (unit 1)))))
 	(global_label "JOY2_5V" (shape passive) (at 210.82 193.04 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "905ad804-f5f5-5b47-b2cb-b39a8e5cead9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 210.82 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
 	(wire (pts (xy 210.82 193.04) (xy 215.9 193.04)) (stroke (width 0) (type default)) (uuid "38a288c0-678a-56ea-88a4-900d50d9f935"))
-	(symbol (lib_id "amigahid:B5819W_C8598") (at 220.98 193.04 180) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9014ea34-16c4-560e-b469-9994d1d80a67") (property "Reference" "D8" (at 220.98 189.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "B5819W / DE9 5 V" (at 220.98 196.34 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "LCSC Part #" "C8598" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "MPN" "B5819W SL" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Manufacturer" "CJ(江苏长电/长晶)" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Source" "https://www.lcsc.com/product-detail/C8598.html" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Sourcing note" "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source." (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Function" "" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "0" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "63101d90-7cfb-5422-a8c1-becbcca50556")) (pin "2" (uuid "338ed160-d446-5be9-966b-0b36170e37d3")) (instances (project "amigahid" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "D8") (unit 1)))))
+	(symbol (lib_id "amigahid:B5819W_C8598") (at 220.98 193.04 180) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9014ea34-16c4-560e-b469-9994d1d80a67") (property "Reference" "D8" (at 220.98 189.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "B5819W / DE9 5 V" (at 220.98 196.34 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "amigahid:SOD-123_L2.7-W1.6-LS3.7-RD-1" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "LCSC Part #" "C8598" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "MPN" "B5819W SL" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Manufacturer" "CJ(江苏长电/长晶)" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Source" "https://www.lcsc.com/product-detail/C8598.html" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Sourcing note" "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source." (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Function" "" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "0" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "63101d90-7cfb-5422-a8c1-becbcca50556")) (pin "2" (uuid "338ed160-d446-5be9-966b-0b36170e37d3")) (instances (project "amigahid" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "D8") (unit 1)))))
 	(wire (pts (xy 226.06 182.88) (xy 236.22 182.88)) (stroke (width 0) (type default)) (uuid "3196374c-6cdf-5c29-9263-10ea826cc706"))
 	(wire (pts (xy 226.06 193.04) (xy 236.22 193.04)) (stroke (width 0) (type default)) (uuid "b761a5f3-864b-52d7-afdf-0c7d539f1ec8"))
 	(wire (pts (xy 236.22 193.04) (xy 236.22 177.8)) (stroke (width 0) (type default)) (uuid "8a02ff2c-da4e-5c4a-83e0-b82a561ae70f"))

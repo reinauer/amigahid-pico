@@ -154,7 +154,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+	(footprint "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 		(layer "F.Cu")
 		(uuid "0103872c-43b0-4054-9fe4-9834cd80bedd")
 		(at 50.3 24 -90)
@@ -470,7 +470,7 @@
 			(uuid "cb39f0c7-a440-482d-a522-2b047571736f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C192513/model.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -482,7 +482,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T"
+	(footprint "amigahid:IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T"
 		(layer "F.Cu")
 		(uuid "0413f271-eb09-4d26-94e2-78b46ddc1d8b")
 		(at 33.5 20.5)
@@ -749,7 +749,7 @@
 			(uuid "17187465-9aea-49ac-bdcd-30f4a94b4ce2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C42411119/model.3dshapes/IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T.step"
 			(offset
 				(xyz 0 0.01 0.05)
 			)
@@ -761,7 +761,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+	(footprint "amigahid:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
 		(layer "F.Cu")
 		(uuid "04e15988-f0ce-4ba7-aefc-4b0e916c20e0")
 		(at 52 54)
@@ -1103,7 +1103,7 @@
 			(uuid "1631454d-b0ed-40ce-88b1-7bf8196a4f89")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C7836/model.3dshapes/SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1115,7 +1115,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "05c9de75-e978-4624-833f-bca5f1637d72")
 		(at 32 51.3 -90)
@@ -1390,7 +1390,7 @@
 			(uuid "bd82c283-0064-4f34-9356-f62002810310")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -1402,7 +1402,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0805"
+	(footprint "amigahid:C0805"
 		(layer "F.Cu")
 		(uuid "0664f662-637b-4436-a194-2a8e51e391d2")
 		(at 10 32 90)
@@ -1721,7 +1721,7 @@
 			(uuid "e708dd10-e3a1-4c97-ab87-4da984978368")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C15850/model.3dshapes/C0805_L2.0-W1.3-H1.3.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0805_L2.0-W1.3-H1.3.step"
 			(offset
 				(xyz 0 -0 0.65)
 			)
@@ -1733,7 +1733,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "070dda96-5118-4dc7-a5db-cea895f6b41c")
 		(at 46.3 50.8 180)
@@ -2008,7 +2008,7 @@
 			(uuid "cb6897c6-aa3f-4ef4-b0cf-478599cdbf97")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25741/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -2020,7 +2020,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:DE9_Female_C50380980"
+	(footprint "amigahid:DE9_Female_C50380980"
 		(layer "F.Cu")
 		(uuid "08cdb829-e362-43f7-87e8-a84d3ff14bc4")
 		(at 12 4.4 180)
@@ -2582,7 +2582,7 @@
 			(uuid "38e66d3e-ef3b-42d4-927a-2bb621ad0144")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/models/DSUB-9_Socket_Horizontal.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/DSUB-9_Socket_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2594,7 +2594,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0603"
+	(footprint "amigahid:C0603"
 		(layer "F.Cu")
 		(uuid "0a78b12b-8450-4fa6-991e-f8f0e6fc16e6")
 		(at 6.79 14.4 -90)
@@ -2913,7 +2913,7 @@
 			(uuid "eddd395e-0383-4903-88ef-1272d4d4eac8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C14663/model.3dshapes/C0603_L1.6-W0.8-H0.8.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0603_L1.6-W0.8-H0.8.step"
 			(offset
 				(xyz 0 -0 0.4)
 			)
@@ -2925,7 +2925,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0805"
+	(footprint "amigahid:C0805"
 		(layer "F.Cu")
 		(uuid "0f1dbc9d-2628-4408-a40b-2ad7e7bfa355")
 		(at 23.7 51.8 90)
@@ -3244,7 +3244,7 @@
 			(uuid "fe128252-66e2-44a2-9e83-959ad013c136")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C45783/model.3dshapes/C0805_L2.0-W1.3-H1.3.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0805_L2.0-W1.3-H1.3.step"
 			(offset
 				(xyz 0 -0 0.65)
 			)
@@ -3439,7 +3439,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "118f213b-1eed-43ac-8563-4d2aa4bf9ddb")
 		(at 26.8 53.5 180)
@@ -3758,7 +3758,7 @@
 			(uuid "1b83e5ae-206a-4329-b590-53754773c14a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -3770,7 +3770,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "1191400f-577b-4408-940c-9f6411db65ce")
 		(at 54 50.9 180)
@@ -4045,7 +4045,7 @@
 			(uuid "1ca199d2-675b-4506-a7c3-741cba638a6d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25741/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -4057,7 +4057,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "14687f0b-c1b1-4ea5-842f-601215071822")
 		(at 20 51.5 180)
@@ -4375,7 +4375,7 @@
 			(uuid "036d2e88-3da8-4f84-8365-1c5e62c30991")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -4387,7 +4387,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "14bd8889-03a4-4040-bc25-cafe17c28aa8")
 		(at 42.9 58.9 90)
@@ -4706,7 +4706,7 @@
 			(uuid "2964bd67-e165-439a-9561-a86934d3413d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C23733/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -4718,7 +4718,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:SOP-8_L4.9-W3.9-P1.27-LS6.0-BL"
+	(footprint "amigahid:SOP-8_L4.9-W3.9-P1.27-LS6.0-BL"
 		(layer "F.Cu")
 		(uuid "1723ad0c-81ef-4d13-9e42-91b0f2aaa664")
 		(at 18 25)
@@ -5058,7 +5058,7 @@
 			(uuid "4d9aa8f2-98c1-4f43-8094-873398a57df9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C5355146/model.3dshapes/SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOP-8_L4.9-W3.9-P1.27-LS6.0-BL-1.step"
 			(offset
 				(xyz -0.01 0.07 0.8)
 			)
@@ -5070,7 +5070,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "2178d918-c84b-4a38-a38f-e03f5508c4b7")
 		(at 11.2 53.3 180)
@@ -5345,7 +5345,7 @@
 			(uuid "4ef94ca0-e081-4bd0-b763-d20f230a52e1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25117/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5540,7 +5540,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "2423dc58-6478-4c53-9546-c24aeb7e1439")
 		(at 30.5 44.5)
@@ -5815,7 +5815,7 @@
 			(uuid "a166485a-cbe6-438f-b383-c2da0e395dd0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -5827,7 +5827,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "2739266e-b7b6-4324-9ebf-7366a2b36e62")
 		(at 66.8 52)
@@ -6146,7 +6146,7 @@
 			(uuid "d7553958-2c4c-4ad7-81fe-30bed4c22217")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -6158,7 +6158,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "29844718-76e7-462e-85f4-71b9713fdd8c")
 		(at 30 46 90)
@@ -6433,7 +6433,7 @@
 			(uuid "188132a7-4029-4bfb-8d85-2542d9528369")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -6445,7 +6445,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "2a010c2a-fa53-45c2-a0e3-4a36ae490a9f")
 		(at 54.3 26.8 180)
@@ -6764,7 +6764,7 @@
 			(uuid "c32075ea-3db6-4d9d-8a41-5d5bc55aeaae")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C15195/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6983,7 +6983,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "lcsc:SOT-9X3-3_L1.0-W0.8-P0.35-LS1.0-BR"
+	(footprint "amigahid:SOT-9X3-3_L1.0-W0.8-P0.35-LS1.0-BR"
 		(layer "F.Cu")
 		(uuid "2ce23b5e-9b75-420f-b6af-dff9cf832add")
 		(at 62.5 51)
@@ -7260,7 +7260,7 @@
 			(uuid "b88d7e76-9cc8-426b-9b04-b882831cc2d6")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C97502/model.3dshapes/SOT-9X3-3_L1.0-W0.8-H0.5-LD1.0-P0.35.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOT-9X3-3_L1.0-W0.8-H0.5-LD1.0-P0.35.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7455,7 +7455,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+	(footprint "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 		(layer "F.Cu")
 		(uuid "2e9d4a04-b93e-4d7c-81b7-2bc64c8ceb26")
 		(at 40.1 19.7)
@@ -7771,7 +7771,7 @@
 			(uuid "f8b33658-306c-4e22-9b31-d51aa96e143b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C192513/model.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7783,7 +7783,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "2f742264-4e99-40c4-b9f4-058c616e0cf0")
 		(at 7 33 90)
@@ -8102,7 +8102,7 @@
 			(uuid "229d652b-f2bb-4ac4-b06b-244e59e81d9e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -8114,7 +8114,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:SW-SMD_2P-TS24CA"
+	(footprint "amigahid:SW-SMD_2P-TS24CA"
 		(layer "F.Cu")
 		(uuid "2fd63af0-ddd5-4d00-a042-e45e833d2261")
 		(at 49 57.7 180)
@@ -8488,7 +8488,7 @@
 			(uuid "62f458a7-42a6-4e81-b1c1-21f38f3c0c16")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C393942/model.3dshapes/SW-SMD_2P-TS24CA.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SW-SMD_2P-TS24CA.step"
 			(offset
 				(xyz 0 1.05 0.86)
 			)
@@ -8500,7 +8500,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "33fc6e55-acff-40fb-a733-42dd4a41c10b")
 		(at 45.6 55.4 90)
@@ -8775,7 +8775,7 @@
 			(uuid "bf7e6927-03e4-4c71-aceb-5c83b94a723e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25776/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9202,7 +9202,7 @@
 			(uuid "e2c6e397-0535-47ca-ab54-0dc85a4b5dbf")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/models/SOT-23-6.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOT-23-6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9214,7 +9214,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL"
+	(footprint "amigahid:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL"
 		(layer "F.Cu")
 		(uuid "36fa3982-077a-4f9c-9836-76714eff5e48")
 		(at 27 50.1 180)
@@ -9590,7 +9590,7 @@
 			(uuid "70e3f61d-d0db-4b9c-bf98-fca8ed4369bf")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C780769/model.3dshapes/TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL.step"
 			(offset
 				(xyz 0 0 0.62)
 			)
@@ -9602,7 +9602,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0805"
+	(footprint "amigahid:C0805"
 		(layer "F.Cu")
 		(uuid "37f27fec-eb95-4ef4-8aae-8f08d7b3cef2")
 		(at 26.4 46.7)
@@ -9921,7 +9921,7 @@
 			(uuid "b53f76fa-740f-42ca-9a13-45174a7ff39a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C15850/model.3dshapes/C0805_L2.0-W1.3-H1.3.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0805_L2.0-W1.3-H1.3.step"
 			(offset
 				(xyz 0 -0 0.65)
 			)
@@ -9933,7 +9933,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+	(footprint "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 		(layer "F.Cu")
 		(uuid "3bbf7a30-e8f8-4000-affd-ef1e79e6d363")
 		(at 14.6 9.5)
@@ -10249,7 +10249,7 @@
 			(uuid "cef1b127-08ba-404a-af3a-33be5388a1e8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C192513/model.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10261,7 +10261,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "40053c3d-a472-4cb4-8980-e8153436b676")
 		(at 41.3 44.5)
@@ -10580,7 +10580,7 @@
 			(uuid "fdf8c043-b4fe-4cc3-b6c0-9db81f311a9f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -10592,7 +10592,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "44dc74b4-15a6-4ad9-971d-151d5d49c1e8")
 		(at 46.3 49.8)
@@ -10911,7 +10911,7 @@
 			(uuid "dd218ee3-2b12-42ed-b090-eff5f552ee6e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -10923,7 +10923,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "4bc48771-59b8-4afb-b221-0094095a1931")
 		(at 43.2 33.1)
@@ -11242,7 +11242,7 @@
 			(uuid "8772196f-ccc6-4907-9ed4-a642665f660d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -11254,7 +11254,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:QFN-16_L3.0-W3.0-P0.50-BL-EP1.7"
+	(footprint "amigahid:QFN-16_L3.0-W3.0-P0.50-BL-EP1.7"
 		(layer "F.Cu")
 		(uuid "4e8ccbff-b7fa-485a-8d49-c9de1915422c")
 		(at 43.5 36 -90)
@@ -11708,7 +11708,7 @@
 			(uuid "cc7eff4f-cbd1-48a8-8197-a173d1b680ed")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C5373042/model.3dshapes/QFN-16_L3.0-W3.0-P0.50-EP1.7.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/QFN-16_L3.0-W3.0-P0.50-EP1.7.step"
 			(offset
 				(xyz 0 -0 0)
 			)
@@ -11720,7 +11720,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "4ecb4e8f-9963-4aec-96e3-23723478574a")
 		(at 31.8 34.08 -90)
@@ -12039,7 +12039,7 @@
 			(uuid "4a05da5f-fb07-4008-bde1-42f58604d833")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -12051,7 +12051,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "527e0c35-ef86-4e55-9676-e5893f503d5d")
 		(at 47.75 54 90)
@@ -12326,7 +12326,7 @@
 			(uuid "fd41ee9f-01c9-432c-8952-bcfd364ad9bd")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -12338,7 +12338,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0603"
+	(footprint "amigahid:C0603"
 		(layer "F.Cu")
 		(uuid "54b811a9-0405-4304-a500-03858b4f4692")
 		(at 51.3 51)
@@ -12657,7 +12657,7 @@
 			(uuid "67c358fb-032c-4c59-839d-f4596fdd6921")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C14663/model.3dshapes/C0603_L1.6-W0.8-H0.8.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0603_L1.6-W0.8-H0.8.step"
 			(offset
 				(xyz 0 -0 0.4)
 			)
@@ -12669,7 +12669,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0603"
+	(footprint "amigahid:C0603"
 		(layer "F.Cu")
 		(uuid "55c79fd5-51b5-4828-83f3-d854ec1e298a")
 		(at 45 19.5 90)
@@ -12988,7 +12988,7 @@
 			(uuid "68812611-d1ad-40a9-96ba-36e7613b25fb")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C14663/model.3dshapes/C0603_L1.6-W0.8-H0.8.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0603_L1.6-W0.8-H0.8.step"
 			(offset
 				(xyz 0 -0 0.4)
 			)
@@ -13000,7 +13000,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:HDR-TH_4P-P2.54-V-F"
+	(footprint "amigahid:HDR-TH_4P-P2.54-V-F"
 		(layer "F.Cu")
 		(uuid "56021a2c-43e6-43eb-bed4-82c2f6096dce")
 		(at 34.84 16.29)
@@ -13319,7 +13319,7 @@
 			(uuid "4e5ac9a9-d972-4039-98ab-c35a838e8118")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C7509546/model.3dshapes/HDR-TH_4P-P2.54-V-F.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/HDR-TH_4P-P2.54-V-F.step"
 			(offset
 				(xyz 0 -0 0)
 			)
@@ -13331,7 +13331,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "5a173964-71dc-4282-99f4-8dcbf93b859a")
 		(at 42.9 57.3 -90)
@@ -13650,7 +13650,7 @@
 			(uuid "4e498863-7798-4944-b959-695d23e21dee")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C23733/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -13662,7 +13662,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "5c86a71e-420a-4318-81b5-f67b9d2ab63b")
 		(at 37.005 28.4)
@@ -13981,7 +13981,7 @@
 			(uuid "4819cf49-efe4-468f-bc89-dfc5708750ea")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -13993,7 +13993,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "5e54be0a-aecc-4a65-af5f-d2a0d4000030")
 		(at 17.9 40)
@@ -14268,7 +14268,7 @@
 			(uuid "75ac20a4-ed3c-4e8b-8224-1e3a65f7bb09")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -14280,7 +14280,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0805"
+	(footprint "amigahid:C0805"
 		(layer "F.Cu")
 		(uuid "5f3e5212-c5cb-4d50-9319-fc1b1d2c2ed3")
 		(at 38 44 180)
@@ -14599,7 +14599,7 @@
 			(uuid "d838dff7-67e8-4a99-a2b1-20711fad0085")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C15850/model.3dshapes/C0805_L2.0-W1.3-H1.3.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0805_L2.0-W1.3-H1.3.step"
 			(offset
 				(xyz 0 -0 0.65)
 			)
@@ -14611,7 +14611,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:TSSOP-14_L5.0-W4.5-P0.65-LS6.4-BL"
+	(footprint "amigahid:TSSOP-14_L5.0-W4.5-P0.65-LS6.4-BL"
 		(layer "F.Cu")
 		(uuid "5f837377-89fc-47dd-88b8-96c255ce7600")
 		(at 41.3 48 90)
@@ -15006,7 +15006,7 @@
 			(uuid "d4226bd7-0aee-4a05-bf5b-50d897b06cec")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C2866652/model.3dshapes/TSSOP-14_L5.0-W4.5-P0.65-LS6.4-BL.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/TSSOP-14_L5.0-W4.5-P0.65-LS6.4-BL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15018,7 +15018,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "60068e8c-b9b7-4f22-b988-6214409d8ad9")
 		(at 37.005 27.4)
@@ -15337,7 +15337,7 @@
 			(uuid "a875a0a9-ceeb-41e5-94f0-ec316c06f41d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -15349,7 +15349,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:LED-SMD_L1.6-W0.8-R-RD"
+	(footprint "amigahid:LED-SMD_L1.6-W0.8-R-RD"
 		(layer "F.Cu")
 		(uuid "60c21f36-e106-42ea-95e6-6ca1b98f376d")
 		(at 6.5 27 90)
@@ -15674,7 +15674,7 @@
 			(uuid "3b152746-7971-4b87-978f-ed34b7e5b20f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C2286/model.3dshapes/LED0603_L1.6-W0.8-H0.6.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/LED0603_L1.6-W0.8-H0.6.step"
 			(offset
 				(xyz 0 -0.01 0.01)
 			)
@@ -15686,7 +15686,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+	(footprint "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 		(layer "F.Cu")
 		(uuid "64d11fc8-1ba8-4ab4-be11-9b2b8522161c")
 		(at 50.3 29 -90)
@@ -16002,7 +16002,7 @@
 			(uuid "da4d6c85-6a37-442a-9a01-f55e81209e3c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C192513/model.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16014,7 +16014,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "706497a3-2a97-4f2d-933b-dcc459b83662")
 		(at 59.8 30.5 -90)
@@ -16333,7 +16333,7 @@
 			(uuid "06751b4f-17b2-4088-9d91-0320d064faf5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C23733/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -16345,7 +16345,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+	(footprint "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 		(layer "F.Cu")
 		(uuid "74b0fb0d-32f7-4b70-a4fc-14f03fdb457d")
 		(at 22.5 36 90)
@@ -16661,7 +16661,7 @@
 			(uuid "a5df64af-b068-4de5-9a99-b5c62a7a8b50")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C192513/model.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16673,7 +16673,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "757122ad-3c19-449d-a3bc-f87898a94074")
 		(at 31.9 49.1 -90)
@@ -16948,7 +16948,7 @@
 			(uuid "4ac20571-8f67-48b0-bcf6-e8c10e43b158")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -16960,7 +16960,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "76b56865-17fb-41cd-b39c-b6d108fd5cff")
 		(at 4.9 27.3 -90)
@@ -17235,7 +17235,7 @@
 			(uuid "21003a8d-5acb-455d-8f2a-2eec9cb6b3b8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C11702/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -17247,7 +17247,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:USB-C_SMD-TYPE-C-31-M-12_1"
+	(footprint "amigahid:USB-C_SMD-TYPE-C-31-M-12_1"
 		(layer "F.Cu")
 		(uuid "7f6d6d4f-21e7-43b1-93a5-8d04ca9cf521")
 		(at 60 56)
@@ -17653,7 +17653,7 @@
 			(uuid "f760d71d-d483-46c4-9438-86f6f1d57e45")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C165948/model.3dshapes/USB-C_SMD-TYPE-C-31-M-12_1.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/USB-C_SMD-TYPE-C-31-M-12_1.step"
 			(offset
 				(xyz 0 -0.25 -0)
 			)
@@ -17665,7 +17665,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:CRYSTAL-SMD_4P-L3.2-W2.5-BL"
+	(footprint "amigahid:CRYSTAL-SMD_4P-L3.2-W2.5-BL"
 		(layer "F.Cu")
 		(uuid "80f43a41-8833-44df-9115-a401379cbf17")
 		(at 31 38.9)
@@ -17975,7 +17975,7 @@
 			(uuid "3f9aaf44-cb73-4be8-b70d-0ef41b0fc19b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C20625731/model.3dshapes/CRYSTAL-SMD_4P-L3.2-W2.5-BL.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/CRYSTAL-SMD_4P-L3.2-W2.5-BL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17987,7 +17987,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "82e83404-d063-4de5-8693-0f944a0c7c47")
 		(at 29.6 36.5 180)
@@ -18306,7 +18306,7 @@
 			(uuid "832cd5be-5477-40ad-ac5d-c26e28fa70ad")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C86285/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -18318,7 +18318,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "839d8bbe-e6bb-4287-87ec-114015e661ef")
 		(at 33.5 19)
@@ -18637,7 +18637,7 @@
 			(uuid "e57ea84d-e562-4a52-b139-31a2f512f729")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C23733/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -18649,7 +18649,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0805"
+	(footprint "amigahid:C0805"
 		(layer "F.Cu")
 		(uuid "83c64d18-d9e4-46b0-b743-e2a913677b2a")
 		(at 30.05 49.5 90)
@@ -18968,7 +18968,7 @@
 			(uuid "bda74058-02c2-4cd8-9099-952249a07b86")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C45783/model.3dshapes/C0805_L2.0-W1.3-H1.3.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0805_L2.0-W1.3-H1.3.step"
 			(offset
 				(xyz 0 -0 0.65)
 			)
@@ -18980,7 +18980,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "840c7df6-0205-4b1e-85bf-2fcfa29cba8d")
 		(at 31 46 -90)
@@ -19255,7 +19255,7 @@
 			(uuid "1105a177-4070-48bd-ac87-395a89d7470c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25741/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -19267,7 +19267,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
+	(footprint "amigahid:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
 		(layer "F.Cu")
 		(uuid "84e28fda-03d1-4cdc-b837-899ae6fae425")
 		(at 11.99 16.5)
@@ -19691,7 +19691,7 @@
 			(uuid "82967e3b-688e-4ce6-ad6d-4a5b73613890")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C15298/model.3dshapes/TSSOP-20_L6.5-W4.4-H1.0-LS6.4-P0.65.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/TSSOP-20_L6.5-W4.4-H1.0-LS6.4-P0.65.step"
 			(offset
 				(xyz 0 0 0.02)
 			)
@@ -19703,7 +19703,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "88218d60-82be-4351-84fa-9cfe73bdaee8")
 		(at 14 27.7)
@@ -19978,7 +19978,7 @@
 			(uuid "ef722aa2-3dd5-4d52-b635-e0d26410bbc1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -19990,7 +19990,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+	(footprint "amigahid:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
 		(layer "F.Cu")
 		(uuid "8b17e5e4-0aa7-4138-9147-6d205b90783e")
 		(at 57.5 27.4)
@@ -20268,7 +20268,7 @@
 			(uuid "0f62a0b0-fd4b-425f-95c1-8553e1f45804")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C131941/model.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20463,7 +20463,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "lcsc:USB-A-TH_USB-M-51"
+	(footprint "amigahid:USB-A-TH_USB-M-51"
 		(layer "F.Cu")
 		(uuid "8c78ea10-d59f-4026-9ff6-9c859025a02e")
 		(at 58.6 41.5 90)
@@ -21357,7 +21357,7 @@
 			(uuid "ca797a71-74f3-4d3d-956a-d4662c00b96c")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C2341/model.3dshapes/USB-A-TH_8P-L14.7-W17.7-H16.0-S5.7.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/USB-A-TH_8P-L14.7-W17.7-H16.0-S5.7.step"
 			(offset
 				(xyz 0 4.05 -0.41)
 			)
@@ -21369,7 +21369,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "8ce07bc8-f80a-42c8-9b2e-dd5579a4d0dd")
 		(at 36.7 51.5 -90)
@@ -21644,7 +21644,7 @@
 			(uuid "7bd970a4-e1b5-4485-9d78-76b20c5c1507")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -21656,7 +21656,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "8d23eca1-d7b9-4db4-a057-885ac591797d")
 		(at 24.515 29.4 180)
@@ -21975,7 +21975,7 @@
 			(uuid "766bb77a-7894-42ba-804f-9fa6ad1c40b1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -21987,7 +21987,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "8daf1329-7151-4156-8c97-48816aa52726")
 		(at 54.3 25.8)
@@ -22262,7 +22262,7 @@
 			(uuid "7af98a6c-a8e1-4b8c-8550-571b11d92495")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25741/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -22274,7 +22274,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:UQFN-10_L2.0-W1.5-P0.50-BL"
+	(footprint "amigahid:UQFN-10_L2.0-W1.5-P0.50-BL"
 		(layer "F.Cu")
 		(uuid "96790e22-d9eb-4209-9353-34ed963ef3aa")
 		(at 34.1 11.6 90)
@@ -22657,7 +22657,7 @@
 			(uuid "e5ee0535-9d3a-4d81-872d-c84051316da8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C128396/model.3dshapes/UQFN-10_L2.0-W1.5-H0.6-P0.50.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/UQFN-10_L2.0-W1.5-H0.6-P0.50.step"
 			(offset
 				(xyz 0 0 0.02)
 			)
@@ -22669,7 +22669,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "9939af3f-13ec-4dca-9b2a-292c2a4c5885")
 		(at 14.1 22.7 -90)
@@ -22988,7 +22988,7 @@
 			(uuid "08352950-0e9a-4841-9c6c-f4679296bbe5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -23000,7 +23000,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "9b956821-9032-4a40-905b-b48d70d21eaa")
 		(at 14 34)
@@ -23319,7 +23319,7 @@
 			(uuid "4654f02e-6638-454e-b8bd-c375560aeb43")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -23331,7 +23331,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:SOD-123_L2.8-W1.8-LS3.7-RD"
+	(footprint "amigahid:SOD-123_L2.8-W1.8-LS3.7-RD"
 		(layer "F.Cu")
 		(uuid "a1cb6263-e6b9-4d81-91c1-14663308ee0f")
 		(at 44 54 90)
@@ -23678,7 +23678,7 @@
 			(uuid "70f13788-a556-4e53-a7f6-a7b35bce01d4")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C131469/model.3dshapes/SOD-123_L2.8-W1.8-LS3.7-RD.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOD-123_L2.8-W1.8-LS3.7-RD.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23690,7 +23690,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "a44a9aa0-e550-4e88-a518-a3668cb0df8a")
 		(at 34.2 13.7)
@@ -24009,7 +24009,7 @@
 			(uuid "a9c4fa8a-a477-4b86-a80b-f039dd14481f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -24021,7 +24021,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:F1206"
+	(footprint "amigahid:F1206"
 		(layer "F.Cu")
 		(uuid "a4f624eb-dd94-4b25-a616-8543082cac8e")
 		(at 56 31)
@@ -24317,7 +24317,7 @@
 			(uuid "a91b16a7-9d3f-4c11-b11a-937946eb1255")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C75464/model.3dshapes/F1206_L3.2-W1.7-H0.6.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/F1206_L3.2-W1.7-H0.6.step"
 			(offset
 				(xyz 0 0 -0)
 			)
@@ -24329,7 +24329,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "a665ff09-0398-4f12-9ed5-a6ef12fd3c3c")
 		(at 34.4 32.9)
@@ -24648,7 +24648,7 @@
 			(uuid "53ef83c3-0523-4f0f-a9f3-2eb5e9d83eb0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -24660,7 +24660,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+	(footprint "amigahid:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
 		(layer "F.Cu")
 		(uuid "a6761151-4665-49f4-9852-f3ec7d655266")
 		(at 33.8 46)
@@ -24937,7 +24937,7 @@
 			(uuid "5e0d4014-255d-4a06-8caf-d8d7b5a3817a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C20917/model.3dshapes/SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24949,7 +24949,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "a9bc2283-bcf5-41dc-b109-e687ebf84d6d")
 		(at 28.6 21.2 90)
@@ -25268,7 +25268,7 @@
 			(uuid "57f0667e-fe69-4ea3-82a5-e29b4694f98f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -25280,7 +25280,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "aa0375ee-9e71-4656-b1ec-7c800149e4dc")
 		(at 34.2 23 180)
@@ -25599,7 +25599,7 @@
 			(uuid "898b953b-046d-4031-978c-e011de20ad0d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C23733/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -25611,7 +25611,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "ac4aadc8-2e27-4671-bc2a-53c047115d89")
 		(at 37 23.9)
@@ -25930,7 +25930,7 @@
 			(uuid "fb20aa81-03a2-4983-893a-0481f58c79ec")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -25942,7 +25942,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "ad54f0c3-9683-4c11-8557-d0054a6e7259")
 		(at 36.2 20.7 90)
@@ -26261,7 +26261,7 @@
 			(uuid "83af762d-341e-4b26-ba7c-9ac4348f401a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C23733/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -26273,7 +26273,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:WIRELM-SMD_RMC20452T"
+	(footprint "amigahid:WIRELM-SMD_RMC20452T"
 		(layer "F.Cu")
 		(uuid "aec4475e-b657-4747-af57-9a903d416c04")
 		(at 9.5 44 90)
@@ -26904,7 +26904,7 @@
 			(uuid "2d2aee82-570b-4f37-92e5-87f605365115")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C49451547/RM2-official/3d_models/rpi_rmc20452t.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/rpi_rmc20452t.step"
 			(offset
 				(xyz 0 2.5 0)
 			)
@@ -26916,7 +26916,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "b07b8d38-89e9-4cce-ba0d-8bef76e23a84")
 		(at 24.52 27 180)
@@ -27235,7 +27235,7 @@
 			(uuid "75a12647-5360-4521-85b8-b6ecbdaf56e2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -27951,7 +27951,7 @@
 			(uuid "1b2f1767-8506-44a5-9a1c-a0cbccef644f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/models/SLLB510100.wrl"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SLLB510100.wrl"
 			(offset
 				(xyz 0 0 -0.2)
 			)
@@ -27963,7 +27963,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0603"
+	(footprint "amigahid:R0603"
 		(layer "F.Cu")
 		(uuid "b23eb2b7-a590-432b-ba3c-cf8efbb5d663")
 		(at 24.5 18.4 90)
@@ -28238,7 +28238,7 @@
 			(uuid "e8592745-84f0-49c4-ab84-098fb7c435af")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C23162/model.3dshapes/R0603.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0603.step"
 			(offset
 				(xyz -0 0.01 0.01)
 			)
@@ -28250,7 +28250,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:QFN-60_L7.0-W7.0-P0.40-TL-EP3.4"
+	(footprint "amigahid:QFN-60_L7.0-W7.0-P0.40-TL-EP3.4"
 		(layer "F.Cu")
 		(uuid "b55990f4-807e-4c8b-ae36-dd59197f6a3c")
 		(at 31 28)
@@ -29024,7 +29024,7 @@
 			(uuid "5bbeebac-b1c6-4940-9527-0b5397bf95c3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C42411118/model.3dshapes/QFN-60_L7.0-W7.0-P0.40-TL-EP3.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/QFN-60_L7.0-W7.0-P0.40-TL-EP3.4.step"
 			(offset
 				(xyz 0 -0 0)
 			)
@@ -29036,7 +29036,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:CAP-SMD_BD6.3-L6.6-W6.6-LS7.4-FD"
+	(footprint "amigahid:CAP-SMD_BD6.3-L6.6-W6.6-LS7.4-FD"
 		(layer "F.Cu")
 		(uuid "b6ff88bf-764e-48b7-82b4-d32491e2c95f")
 		(at 65 29)
@@ -29386,7 +29386,7 @@
 			(uuid "45fa8dc1-97dd-48b0-b48a-fccfa599be64")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C19270700/model.3dshapes/CAP-SMD_BD6.3-L6.6-W6.6-LS7.4-FD.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/CAP-SMD_BD6.3-L6.6-W6.6-LS7.4-FD.step"
 			(offset
 				(xyz -0 0 0.02)
 			)
@@ -29398,7 +29398,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "b96b5f09-35e9-47e8-ab68-05751f15d163")
 		(at 65 51.5)
@@ -29673,7 +29673,7 @@
 			(uuid "41894c56-146e-46b9-b8c2-56e200dbfbcd")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25905/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -29685,7 +29685,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:CONN-TH_DS1093-01-PN60"
+	(footprint "amigahid:CONN-TH_DS1093-01-PN60"
 		(layer "F.Cu")
 		(uuid "b97b35a1-6b64-4111-bd27-e28c530eca75")
 		(at 62 16.35 90)
@@ -29959,7 +29959,7 @@
 			(uuid "92ab6031-f73a-5999-a8fe-f6bd89cbd2b6")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C77848/model.3dshapes/CONN-TH_DS1093-01-PN60.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/CONN-TH_DS1093-01-PN60.step"
 			(offset
 				(xyz 0 -1.58 0)
 			)
@@ -29971,7 +29971,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+	(footprint "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 		(layer "F.Cu")
 		(uuid "ba55d0f3-a397-4284-811a-b58857b5000e")
 		(at 9.8 22.8)
@@ -30287,7 +30287,7 @@
 			(uuid "1a16f701-54c5-46cb-bee2-6c6edadf30f0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C192513/model.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30299,7 +30299,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+	(footprint "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 		(layer "F.Cu")
 		(uuid "bc585cca-9401-4bda-8063-0b81c31480a9")
 		(at 9.6 9.5)
@@ -30615,7 +30615,7 @@
 			(uuid "6eecb3aa-7ce2-4d43-9a28-2a7f36ecd79f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C192513/model.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30627,7 +30627,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "bcd79b51-d65d-4be4-8b4d-cfde2d7b7c66")
 		(at 34.7 22.1 180)
@@ -30902,7 +30902,7 @@
 			(uuid "20010afa-4728-437a-b86f-8033992d47e4")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25105/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -30914,7 +30914,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "beb37396-3ea4-48b3-9595-3f9c2eca7c05")
 		(at 31 36.07 -90)
@@ -31189,7 +31189,7 @@
 			(uuid "1c3359f1-425a-4b0b-909e-98ea5ca8b3a3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C11702/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -31201,7 +31201,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "c05066e2-8c6f-495d-92cf-ab92238e8310")
 		(at 24.515 24.6 180)
@@ -31520,7 +31520,7 @@
 			(uuid "9ff0080f-2743-4c50-9cbc-83a26b468ce5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -31532,7 +31532,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "c4d0b0c1-66c7-45dd-8d1e-f75ed4998b79")
 		(at 18 57.5 90)
@@ -31806,7 +31806,7 @@
 			(uuid "7e567a77-77a3-452d-a7f3-fe1e392ceef1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -31818,7 +31818,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:SOT-583-8_L2.1-W1.6-P0.50-LS1.6-BL"
+	(footprint "amigahid:SOT-583-8_L2.1-W1.6-P0.50-LS1.6-BL"
 		(layer "F.Cu")
 		(uuid "c5a2b826-6cf0-4e2a-a856-102668a2a7c0")
 		(at 44.8 58)
@@ -32130,7 +32130,7 @@
 			(uuid "28f60aed-4518-4ac9-bb6a-119db8550eea")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C3235557/model.3dshapes/SOT-583-8_L2.1-W1.6-P0.50-LS1.6-BL.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOT-583-8_L2.1-W1.6-P0.50-LS1.6-BL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32142,7 +32142,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "c875d5ae-5321-406e-9438-4e4aaa9f0f15")
 		(at 30 22 90)
@@ -32417,7 +32417,7 @@
 			(uuid "4e6137d8-31b3-412f-a2ef-152ea33b2cea")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25100/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -32429,7 +32429,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "ca0b1151-6755-4fec-bbfe-4c901bc060ba")
 		(at 45.6 53 90)
@@ -32704,7 +32704,7 @@
 			(uuid "f3ae77f3-9b24-4799-b268-e0fb1904fc26")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -32716,7 +32716,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "d1a406c5-55a7-43f8-ae58-ad8f769c0834")
 		(at 32.58 36.5)
@@ -33035,7 +33035,7 @@
 			(uuid "4443fac6-962e-4592-bc7c-3fac887dee27")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C86285/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -33047,7 +33047,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+	(footprint "amigahid:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
 		(layer "F.Cu")
 		(uuid "d5797982-aeb6-41d4-81ff-72da18a423bf")
 		(at 34.5 50)
@@ -33324,7 +33324,7 @@
 			(uuid "325d03be-c361-4508-9434-10c85f7f5e7e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C20917/model.3dshapes/SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33336,7 +33336,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:SOT-9X3-3_L1.0-W0.8-P0.35-LS1.0-BR"
+	(footprint "amigahid:SOT-9X3-3_L1.0-W0.8-P0.35-LS1.0-BR"
 		(layer "F.Cu")
 		(uuid "d6ff69e1-3c7b-4bd9-a0df-63310330e0ae")
 		(at 51.5 41.5 180)
@@ -33613,7 +33613,7 @@
 			(uuid "6918aa2d-4411-428b-b55a-c2008cc5247f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C97502/model.3dshapes/SOT-9X3-3_L1.0-W0.8-H0.5-LD1.0-P0.35.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOT-9X3-3_L1.0-W0.8-H0.5-LD1.0-P0.35.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33625,7 +33625,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "d7bfbc7b-7524-4471-b482-da32db2b663c")
 		(at 29.2 34.08 -90)
@@ -33944,7 +33944,7 @@
 			(uuid "e6eedc4b-b143-47bc-a269-fea90e4e2700")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -33956,7 +33956,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "d87ff4fc-fdc8-4e3e-8284-bd88a4974e19")
 		(at 31 22 90)
@@ -34231,7 +34231,7 @@
 			(uuid "082435f7-cd37-46b4-978f-e251d87a111b")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25100/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -34243,7 +34243,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "d912fb98-d54d-412d-afb9-d158f5d17725")
 		(at 17.9 41.3)
@@ -34518,7 +34518,7 @@
 			(uuid "23aebf83-f40c-4541-8842-7dbe8bbdb3d5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -34530,7 +34530,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:DE9_Female_C50380980"
+	(footprint "amigahid:DE9_Female_C50380980"
 		(layer "F.Cu")
 		(uuid "d91b8061-8962-40c6-b11b-3f125e0c97a4")
 		(at 46 4.4 180)
@@ -35092,7 +35092,7 @@
 			(uuid "5bfc28d9-324a-42f9-9cff-396e008b20b2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/models/DSUB-9_Socket_Horizontal.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/DSUB-9_Socket_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35104,7 +35104,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:CRYSTAL-SMD_4P-L3.2-W2.5-BL"
+	(footprint "amigahid:CRYSTAL-SMD_4P-L3.2-W2.5-BL"
 		(layer "F.Cu")
 		(uuid "d9dafa71-d44a-48bb-9ca0-089bc2747691")
 		(at 38 36.1 90)
@@ -35414,7 +35414,7 @@
 			(uuid "b03f558c-1845-4ac4-872f-669635efada6")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C20625731/model.3dshapes/CRYSTAL-SMD_4P-L3.2-W2.5-BL.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/CRYSTAL-SMD_4P-L3.2-W2.5-BL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35426,7 +35426,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "ddf0eee9-dbbd-44a2-9ad7-e5dde4b28986")
 		(at 14 28.6 180)
@@ -35701,7 +35701,7 @@
 			(uuid "5438248b-a77c-4fd6-be36-463931615c56")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C11702/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)
@@ -35713,7 +35713,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0805"
+	(footprint "amigahid:C0805"
 		(layer "F.Cu")
 		(uuid "e709a888-3753-481f-97f1-4fa297d033ee")
 		(at 22.7 11.7)
@@ -36032,7 +36032,7 @@
 			(uuid "57a41d57-53b0-4149-a541-96a297cf1003")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C15850/model.3dshapes/C0805_L2.0-W1.3-H1.3.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0805_L2.0-W1.3-H1.3.step"
 			(offset
 				(xyz 0 -0 0.65)
 			)
@@ -36044,7 +36044,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
+	(footprint "amigahid:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL"
 		(layer "F.Cu")
 		(uuid "eb032289-b628-48c8-8c54-e5a53ca55037")
 		(at 38.4 31.4 -90)
@@ -36360,7 +36360,7 @@
 			(uuid "27a7dd6d-f492-4a27-a7f6-23729da93d5d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C192513/model.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0603-8P_L3.2-W1.6-H0.6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36372,7 +36372,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0603"
+	(footprint "amigahid:R0603"
 		(layer "F.Cu")
 		(uuid "f1ac6419-3819-4bf4-bf88-05bdb1af9249")
 		(at 24.5 21.9 90)
@@ -36647,7 +36647,7 @@
 			(uuid "11986763-aaa7-4959-9130-773fee4e1923")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C23162/model.3dshapes/R0603.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0603.step"
 			(offset
 				(xyz -0 0.01 0.01)
 			)
@@ -36659,7 +36659,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:SOT-9X3-3_L1.0-W0.8-P0.35-LS1.0-BR"
+	(footprint "amigahid:SOT-9X3-3_L1.0-W0.8-P0.35-LS1.0-BR"
 		(layer "F.Cu")
 		(uuid "f4f41221-f5a9-47e1-ad77-188c41048fa0")
 		(at 51.5 39 180)
@@ -36936,7 +36936,7 @@
 			(uuid "7dab42af-0526-415f-9c17-6447ad3d7486")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C97502/model.3dshapes/SOT-9X3-3_L1.0-W0.8-H0.5-LD1.0-P0.35.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOT-9X3-3_L1.0-W0.8-H0.5-LD1.0-P0.35.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36948,7 +36948,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:IND-SMD_L4.0-W4.0_SRN4018TA"
+	(footprint "amigahid:IND-SMD_L4.0-W4.0_SRN4018TA"
 		(layer "F.Cu")
 		(uuid "f6144f52-27f6-4310-889f-abe6bb11c469")
 		(at 24.95 57 -90)
@@ -37232,7 +37232,7 @@
 			(uuid "2d33be0e-bc26-49b5-a724-53d4cac38ce7")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C780206/model.3dshapes/IND-SMD_L4.0-W4.0_SRN4018TA.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/IND-SMD_L4.0-W4.0_SRN4018TA.step"
 			(offset
 				(xyz 0 -0.02 0.02)
 			)
@@ -37244,7 +37244,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
+	(footprint "amigahid:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL"
 		(layer "F.Cu")
 		(uuid "f79c4d6b-1f40-4d9d-b66f-48ce1ca96b2a")
 		(at 43 25.5 -90)
@@ -37668,7 +37668,7 @@
 			(uuid "78c9658d-1ab0-4dfb-894d-54a84b0f32a2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C15298/model.3dshapes/TSSOP-20_L6.5-W4.4-H1.0-LS6.4-P0.65.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/TSSOP-20_L6.5-W4.4-H1.0-LS6.4-P0.65.step"
 			(offset
 				(xyz 0 0 0.02)
 			)
@@ -37680,7 +37680,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "f7a48fa3-afb4-4cad-ba27-96173a551496")
 		(at 37.005 25)
@@ -37999,7 +37999,7 @@
 			(uuid "a5070b51-7662-4481-b139-d5f8e75d3dc1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -38011,7 +38011,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:C0402"
+	(footprint "amigahid:C0402"
 		(layer "F.Cu")
 		(uuid "fc0b8388-8f2e-4fd5-8c86-e40b6465167b")
 		(at 49.4 54 90)
@@ -38330,7 +38330,7 @@
 			(uuid "4e24e786-cf8b-46b5-9f1e-1cf28153b909")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/C0402_L1.0-W0.5-H0.5.step"
 			(offset
 				(xyz 0 -0 0.25)
 			)
@@ -38342,7 +38342,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+	(footprint "amigahid:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
 		(layer "F.Cu")
 		(uuid "fd0c49f0-1602-42f0-92ba-9c280e576d2c")
 		(at 16 31.4)
@@ -38619,7 +38619,7 @@
 			(uuid "6628a63a-9811-434b-8b3d-573ab3297474")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C20917/model.3dshapes/SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38631,7 +38631,7 @@
 			)
 		)
 	)
-	(footprint "lcsc:R0402"
+	(footprint "amigahid:R0402"
 		(layer "F.Cu")
 		(uuid "ffeb3fdb-af21-4675-a86a-bae24f5f0422")
 		(at 57.75 51.25 90)
@@ -38906,7 +38906,7 @@
 			(uuid "095d2ebb-5eb9-4cb9-8e55-b5cd4931f7f1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/vendor-models/C25905/model.3dshapes/R0402_L1.0-W0.5-H0.4.step"
+		(model "${KIPRJMOD}/amigahid.3dshapes/R0402_L1.0-W0.5-H0.4.step"
 			(offset
 				(xyz 0 -0 -0)
 			)

@@ -37,7 +37,7 @@
 					)
 				)
 			)
-			(property "Footprint" "model:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+			(property "Footprint" "amigahid:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -845,7 +845,7 @@
 					)
 				)
 			)
-			(property "Footprint" "model:TSSOP-14_L5.0-W4.5-P0.65-LS6.4-BL"
+			(property "Footprint" "amigahid:TSSOP-14_L5.0-W4.5-P0.65-LS6.4-BL"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1226,7 +1226,7 @@
 					)
 				)
 			)
-			(property "Footprint" "model:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+			(property "Footprint" "amigahid:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1636,7 +1636,7 @@
 					)
 				)
 			)
-			(property "Footprint" "lcsc:SW-SMD_2P-TS24CA"
+			(property "Footprint" "amigahid:SW-SMD_2P-TS24CA"
 				(at 0 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2918,7 +2918,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc:SW-SMD_2P-TS24CA"
+		(property "Footprint" "amigahid:SW-SMD_2P-TS24CA"
 			(at 55.88 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3081,7 +3081,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:C0402"
+		(property "Footprint" "amigahid:C0402"
 			(at 68.58 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -3557,7 +3557,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+		(property "Footprint" "amigahid:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
 			(at 261.62 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3717,7 +3717,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:C0402"
+		(property "Footprint" "amigahid:C0402"
 			(at 185.42 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3874,7 +3874,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:C0402"
+		(property "Footprint" "amigahid:C0402"
 			(at 109.22 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -4333,7 +4333,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc:R0402"
+		(property "Footprint" "amigahid:R0402"
 			(at 278.13 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4640,7 +4640,7 @@
 				)
 			)
 		)
-		(property "Footprint" "lcsc:R0402"
+		(property "Footprint" "amigahid:R0402"
 			(at 165.1 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4797,7 +4797,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:R0402"
+		(property "Footprint" "amigahid:R0402"
 			(at 142.24 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4954,7 +4954,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:TSSOP-14_L5.0-W4.5-P0.65-LS6.4-BL"
+		(property "Footprint" "amigahid:TSSOP-14_L5.0-W4.5-P0.65-LS6.4-BL"
 			(at 220.98 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5299,7 +5299,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:C0402"
+		(property "Footprint" "amigahid:C0402"
 			(at 48.26 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -5608,7 +5608,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:R0402"
+		(property "Footprint" "amigahid:R0402"
 			(at 76.2 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5765,7 +5765,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+		(property "Footprint" "amigahid:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
 			(at 139.7 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6159,7 +6159,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "lcsc:C0603"
+		(property "Footprint" "amigahid:C0603"
 			(at 88.9 168.91 0)
 			(hide yes)
 			(show_name no)

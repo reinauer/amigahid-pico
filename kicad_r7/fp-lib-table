@@ -1,1 +1,1 @@
-(fp_lib_table (version 7) (lib (name "lcsc") (type "KiCad") (uri "${KIPRJMOD}/lcsc.pretty") (options "") (descr "LCSC footprints and documented supplier-drawing corrections")) (lib (name "amigahid") (type "KiCad") (uri "${KIPRJMOD}/amigahid.pretty") (options "") (descr "Project footprints: mounting holes, test pads, menu lever, reset supervisor")))
+(fp_lib_table (version 7) (lib (name "amigahid") (type "KiCad") (uri "${KIPRJMOD}/amigahid.pretty") (options "") (descr "AmigaHID project footprints; 3D models in amigahid.3dshapes")))
