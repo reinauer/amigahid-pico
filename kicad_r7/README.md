@@ -192,7 +192,7 @@ reconstructed from its LCSC supplier drawing because no usable imported model
 was available. The local `r7.pretty` library also contains the reset supervisor
 and ALPS menu-switch footprints.
 
-Corrections are reproducible in `scripts/prepare_libraries.py`: RM2 pad geometry
+The library footprints carry these corrections to the supplier imports: RM2 pad geometry
 and antenna keepout, connector shield pin numbers, USB-C combined power lands,
 NPTH locating pegs, stacked USB shield row pitch, and four paste apertures on
 the RP2350 exposed land. The MCU's local regulator/decoupling topology follows
@@ -222,7 +222,7 @@ listed placement minimum. J7 uses **CONNFLY DS1093-01-PN60 / C77848** instead.
 Its drawing specifies 1.1 mm signal holes, 2.3 mm shield holes and 13.7 mm shield
 spacing. The front face stays at the existing case opening. The supplier
 footprint needed corrections to shield-hole size and central-tab position;
-these are recorded in `scripts/adopt_connfly_din.py`. C54573054 is a larger
+the corrected footprint is in `lcsc.pretty`, the original in `vendor-originals`. C54573054 is a larger
 full-size DIN connector, so it is not a substitute for this mini-DIN socket.
 
 Keep the exact Abracon L1: winding polarity is part of the RP2350 regulator
@@ -361,11 +361,11 @@ minor resistor/capacitor savings.
 The hand-drawn KiCad schematic is the source of truth for connectivity.
 `circuit.json` remains the parts database for the board scripts and BOM;
 `scripts/check_schematic.py` fails if it disagrees with the schematic and, with
-`--bom`, rewrites `BOM.csv` / `SOURCING.csv`. `scripts/build_board.py` creates a **fresh placement and
-overwrites routing**. `scripts/prepare_routing.py` adds reviewed local routing
-once to that fresh board. Do not rerun these board builders on hand-edited
-routing without retaining a backup. `scripts/configure_rules.py` sets the board
-constraints and power net classes.
+`--bom`, rewrites `BOM.csv` / `SOURCING.csv`. The board is edited by hand in
+KiCad. The one-time scripts that migrated r6, generated the first placement,
+routing, stackup and rules, corrected the supplier libraries and attached
+3D models were removed after they ran; they are in git history up to commit
+16f7df1.
 
 Run `scripts/audit_board.py`, `scripts/check_reset.py` and
 `scripts/check_menu.py` with pcbnew Python

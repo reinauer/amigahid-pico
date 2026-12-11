@@ -2,7 +2,7 @@
 """Check circuit.json against the hand-drawn schematic and refresh BOM.csv / SOURCING.csv.
 
 The KiCad schematic is the source of truth for connectivity. circuit.json stays the
-parts database used by build_board.py, check_reset.py, the BOM and the factory
+parts database used by check_reset.py, the BOM and the factory
 review export, so this script fails if the two disagree on any part field or pin
 net. It never writes schematic or PCB files.
 
