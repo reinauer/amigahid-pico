@@ -10,7 +10,7 @@ import pcbnew as p
 
 ROOT = Path(__file__).resolve().parents[2]
 case = ROOT / 'case_r7'
-src = ROOT / 'kicad_r7/amigahid-pico.kicad_pcb'
+src = ROOT / 'kicad_r7/amigahid.kicad_pcb'
 b = p.LoadBoard(str(src))
 fs = {f.GetReference(): f for f in b.GetFootprints()}
 assert 'H5' not in fs and 'H6' not in fs, 'Shared mounts replace H5/H6'

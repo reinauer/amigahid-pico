@@ -14,7 +14,7 @@ import re
 import pcbnew as p
 
 R = Path(__file__).resolve().parents[1]
-board = R/'amigahid-pico.kicad_pcb'
+board = R/'amigahid.kicad_pcb'
 b = p.LoadBoard(str(board))
 parts = {c['ref']: c for c in json.loads((R/'circuit.json').read_text())['parts'] if c.get('lcsc')}
 orient = json.loads((R/'assembly-orientation.json').read_text())['parts']

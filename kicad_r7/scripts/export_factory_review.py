@@ -17,7 +17,7 @@ import zipfile
 
 R = Path(__file__).resolve().parents[1]
 cli = os.environ.get('KICAD_CLI', '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli')
-board = R / 'amigahid-pico.kicad_pcb'
+board = R / 'amigahid.kicad_pcb'
 digest = hashlib.sha256(board.read_bytes()).hexdigest()
 audit = json.loads((R / 'review/board-audit.json').read_text())
 assert audit['board_sha256'] == digest, 'Run audit_board.py on the current board'
@@ -48,7 +48,7 @@ run('pcb', 'export', 'gerbers', '--layers',
 run('pcb', 'export', 'drill', '--excellon-separate-th', '--generate-map',
     '--map-format', 'pdf', '--generate-report', '--report-path', fab / 'drill-report.txt',
     '--output', str(fab) + '/', board)
-run('pcb', 'export', 'ipcd356', '--output', fab / 'amigahid-pico.d356', board)
+run('pcb', 'export', 'ipcd356', '--output', fab / 'amigahid.d356', board)
 run('pcb', 'export', 'pos', '--format', 'csv', '--units', 'mm', '--side', 'front',
     '--exclude-dnp', '--output', out / 'positions-kicad.csv', board)
 positions = list(csv.DictReader((out / 'positions-kicad.csv').open()))
@@ -72,7 +72,7 @@ with (out / 'via-fill-locations.csv').open('w', newline='') as f:
     for v in audit['vias_to_fill_and_cap']:
         w.writerow([v['uuid'], *v['position_mm'], v['drill_mm'], v['diameter_mm'], v['net']])
 
-run('sch', 'export', 'pdf', '--output', out / 'schematic.pdf', R / 'amigahid-pico.kicad_sch')
+run('sch', 'export', 'pdf', '--output', out / 'schematic.pdf', R / 'amigahid.kicad_sch')
 run('pcb', 'export', 'step', '--force', '--subst-models', '--output', out / 'board.step', board)
 run('pcb', 'export', 'pdf', '--layers', 'F.Cu,In1.Cu,In2.Cu,B.Cu,F.Fab',
     '--common-layers', 'Edge.Cuts', '--mode-multipage', '--scale', '0',
@@ -82,7 +82,7 @@ run('pcb', 'export', 'pdf', '--layers', 'F.Cu,In1.Cu,In2.Cu,B.Cu,F.Fab',
 native = out / 'kicad_r7'
 native.mkdir(exist_ok=True)
 sources = list(R.glob('*.kicad_sch')) + list(R.glob('*.kicad_sym'))
-sources += [board, R / 'amigahid-pico.kicad_pro', R / 'fp-lib-table', R / 'sym-lib-table']
+sources += [board, R / 'amigahid.kicad_pro', R / 'fp-lib-table', R / 'sym-lib-table']
 sources += [R / n for n in ['BOM.csv', 'SOURCING.csv', 'circuit.json', 'README.md',
                            'assembly-accessories.json', 'manufacturing-requirements.json',
                            'electrical-review.json', 'assembly-stock-check.json', 'stock-check.json']]

@@ -5,7 +5,7 @@ from pathlib import Path
 import pcbnew as p
 R=Path(__file__).resolve().parents[1]
 parts={c['ref']:c for c in json.loads((R/'circuit.json').read_text())['parts']}
-b=p.LoadBoard(str(R/'amigahid-pico.kicad_pcb'))
+b=p.LoadBoard(str(R/'amigahid.kicad_pcb'))
 fps={f.GetReference():f for f in b.GetFootprints()}
 def net(ref,pin):
     assert parts[ref]['nets'][pin] == next(q.GetNetname() for q in fps[ref].Pads() if q.GetNumber()==pin)

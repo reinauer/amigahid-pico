@@ -19,7 +19,7 @@ parts = json.loads((R / 'circuit.json').read_text())['parts']
 with tempfile.TemporaryDirectory() as tmp:
     out = Path(tmp) / 'net.xml'
     subprocess.run([CLI, 'sch', 'export', 'netlist', '--format', 'kicadxml', '-o', str(out),
-                    str(R / 'amigahid-pico.kicad_sch')], check=True, capture_output=True)
+                    str(R / 'amigahid.kicad_sch')], check=True, capture_output=True)
     root = ET.parse(out).getroot()
 
 sch = {}

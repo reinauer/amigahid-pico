@@ -15,7 +15,7 @@ expected = {
     'R26': {'1': '+3V3', '2': 'RECOVERY_N'},
     'C41': {'1': '+3V3', '2': 'GND'},
 }
-board = pcbnew.LoadBoard(str(root / 'amigahid-pico.kicad_pcb'))
+board = pcbnew.LoadBoard(str(root / 'amigahid.kicad_pcb'))
 fps = {f.GetReference(): f for f in board.GetFootprints()}
 for ref, pins in expected.items():
     assert parts[ref]['nets'] == pins, ref

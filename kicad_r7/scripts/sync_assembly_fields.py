@@ -7,7 +7,7 @@ from sexpr import parse, children, get, dump
 R = Path(__file__).resolve().parents[1]
 parts = {c['ref']: c for c in json.loads((R/'circuit.json').read_text())['parts']}
 orient = json.loads((R/'assembly-orientation.json').read_text())['parts']
-path = R/'amigahid-pico.kicad_pcb'
+path = R/'amigahid.kicad_pcb'
 board = parse(path.read_text())
 for fp in children(board, 'footprint'):
     props = {p[1]: p for p in children(fp, 'property')}

@@ -5866,7 +5866,7 @@
 			(uuid "de5e664b-a558-5fcf-bf2e-cc96414a0181")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR105")
 					(unit 1)
@@ -6063,7 +6063,7 @@
 			(uuid "cc41aec6-6c18-5703-8325-cfbc2d54f3ee")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "J10")
 					(unit 1)
@@ -6139,7 +6139,7 @@
 			(uuid "5c8da758-5d7a-5893-a14e-76212fa4da69")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR094")
 					(unit 1)
@@ -6297,7 +6297,7 @@
 			(uuid "12882b8a-a333-55b7-8eac-d9f43755cf22")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "D5")
 					(unit 1)
@@ -6458,7 +6458,7 @@
 			(uuid "1977f9d4-f3cd-5698-9bba-967e1ec220ca")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "Y2")
 					(unit 1)
@@ -6613,7 +6613,7 @@
 			(uuid "0f26b44d-614e-557c-b0d0-f2f67f8fa1d3")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "R20")
 					(unit 1)
@@ -6689,7 +6689,7 @@
 			(uuid "13af8c00-d7c7-5a00-8d19-b66087d90209")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR111")
 					(unit 1)
@@ -6765,7 +6765,7 @@
 			(uuid "1048fee0-0c9d-54f1-b147-f44348bca14a")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR095")
 					(unit 1)
@@ -6841,7 +6841,7 @@
 			(uuid "e341bf49-d3ec-5570-9d4d-17b0663caed6")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR088")
 					(unit 1)
@@ -6917,7 +6917,7 @@
 			(uuid "c00d619b-1b78-5a21-ba3c-44bdf0aee43b")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR100")
 					(unit 1)
@@ -6993,7 +6993,7 @@
 			(uuid "4d339875-b3f1-5287-9781-ae7731094040")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR093")
 					(unit 1)
@@ -7069,7 +7069,7 @@
 			(uuid "c2f3c6c8-2d16-50e8-8f5b-01e6f748c07b")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR102")
 					(unit 1)
@@ -7145,7 +7145,7 @@
 			(uuid "43718021-a00f-512d-872d-fa1676ce4c0d")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR083")
 					(unit 1)
@@ -7302,7 +7302,7 @@
 			(uuid "f22a29ba-523f-5b97-a34a-aeda9e1550ff")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "R14")
 					(unit 1)
@@ -7378,7 +7378,7 @@
 			(uuid "54a105a4-3b49-545f-94ad-de9a1cd66ec9")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR084")
 					(unit 1)
@@ -7536,7 +7536,7 @@
 			(uuid "8019039c-45cc-5075-ada5-2fc5fb70a8b5")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "D6")
 					(unit 1)
@@ -7693,7 +7693,7 @@
 			(uuid "6ecb5fe3-71a8-5f9e-bb4c-094d40708ebd")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "C30")
 					(unit 1)
@@ -7848,7 +7848,7 @@
 			(uuid "615fdb78-b677-50bb-a2e8-187565417fe3")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "R7")
 					(unit 1)
@@ -7924,7 +7924,7 @@
 			(uuid "a0ab3962-3d44-5e4d-b185-250557c7a794")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR103")
 					(unit 1)
@@ -8000,7 +8000,7 @@
 			(uuid "c2d3a9bc-51f6-50ca-8f4e-ad2f1ecb00b4")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR087")
 					(unit 1)
@@ -8076,7 +8076,7 @@
 			(uuid "de53de5a-2b5b-50a2-a2a0-1a4b50d904d9")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR101")
 					(unit 1)
@@ -8233,7 +8233,7 @@
 			(uuid "a11c4325-8071-53fe-8e0f-04baf163c2c8")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "R17")
 					(unit 1)
@@ -8309,7 +8309,7 @@
 			(uuid "80b1390d-7033-55ad-aa8b-0345ff30468a")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR106")
 					(unit 1)
@@ -8385,7 +8385,7 @@
 			(uuid "c6649fb4-2e02-5cc8-8040-38a9188f2e8e")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR089")
 					(unit 1)
@@ -8563,7 +8563,7 @@
 			(uuid "6e6121cc-8a05-50c2-9bf8-7d63ed76a3ee")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "J4")
 					(unit 1)
@@ -8718,7 +8718,7 @@
 			(uuid "076005b1-dc9b-5f4b-a730-fe99c556b392")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "R8")
 					(unit 1)
@@ -8860,7 +8860,7 @@
 			(uuid "7806aca3-957a-5304-900e-a190cce983fe")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#FLG04")
 					(unit 1)
@@ -8936,7 +8936,7 @@
 			(uuid "1d911188-21be-5b13-b7de-009607692019")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR099")
 					(unit 1)
@@ -9012,7 +9012,7 @@
 			(uuid "66f2e52d-0fd0-571c-8307-e39c03081a0a")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR096")
 					(unit 1)
@@ -9169,7 +9169,7 @@
 			(uuid "f42553ce-83e0-5ba9-ac36-827f649f01c1")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "C31")
 					(unit 1)
@@ -9245,7 +9245,7 @@
 			(uuid "3189481b-07b5-5afa-a92e-82d40351cc81")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR092")
 					(unit 1)
@@ -9321,7 +9321,7 @@
 			(uuid "cc64706d-1b58-5ad2-8a2d-894c42930e1d")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR098")
 					(unit 1)
@@ -9478,7 +9478,7 @@
 			(uuid "4066d5c1-8b49-5710-a044-00fcbb0d975d")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "C33")
 					(unit 1)
@@ -9554,7 +9554,7 @@
 			(uuid "84ca8ae3-263d-57e2-92d0-7da1d6152645")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR090")
 					(unit 1)
@@ -9711,7 +9711,7 @@
 			(uuid "1de0ae98-3e35-5cf0-b850-d2ef03e9dd27")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "C32")
 					(unit 1)
@@ -9787,7 +9787,7 @@
 			(uuid "066dfba9-dd7e-51aa-aba3-0ef98062f860")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR108")
 					(unit 1)
@@ -9942,7 +9942,7 @@
 			(uuid "7de9dea5-af55-56cd-a9b9-2afb13fd481c")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "D2")
 					(unit 1)
@@ -10099,7 +10099,7 @@
 			(uuid "341bc4b6-28ed-5ba9-bb2b-d6d48081bdf9")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "C38")
 					(unit 1)
@@ -10175,7 +10175,7 @@
 			(uuid "07f84484-7276-5129-960e-0c4be068156b")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR109")
 					(unit 1)
@@ -10335,7 +10335,7 @@
 			(uuid "4888701c-cd8d-5491-8590-0601e337862f")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "D4")
 					(unit 1)
@@ -10411,7 +10411,7 @@
 			(uuid "9fddff28-c14e-5428-9308-6da70e19545f")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR085")
 					(unit 1)
@@ -10613,7 +10613,7 @@
 			(uuid "7e4ca013-f59b-5c03-bc91-d63bab3bc654")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "U8")
 					(unit 1)
@@ -10780,7 +10780,7 @@
 			(uuid "45225ce6-fa91-55c5-be29-a299a0c81170")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "U11")
 					(unit 1)
@@ -10937,7 +10937,7 @@
 			(uuid "4678407a-f457-549a-a5a8-086bf5eb3760")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "C4")
 					(unit 1)
@@ -11013,7 +11013,7 @@
 			(uuid "9e60fdaf-68b1-5f47-922b-201dcd9f16db")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR086")
 					(unit 1)
@@ -11089,7 +11089,7 @@
 			(uuid "52003e10-bc1c-5c79-96ca-377e52e1d36a")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR107")
 					(unit 1)
@@ -11231,7 +11231,7 @@
 			(uuid "67af106c-400e-52c6-9739-12f92cb6f50f")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#FLG08")
 					(unit 1)
@@ -11307,7 +11307,7 @@
 			(uuid "6493a8ca-f1a9-5e7c-91e2-2b5af36e4952")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR110")
 					(unit 1)
@@ -11383,7 +11383,7 @@
 			(uuid "cc27f90c-bf96-511c-899a-9943d0963f1c")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR097")
 					(unit 1)
@@ -11538,7 +11538,7 @@
 			(uuid "b60cc597-4cdd-56f1-b2d0-55e509d1ba1e")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "F1")
 					(unit 1)
@@ -11719,7 +11719,7 @@
 			(uuid "8e697fc8-688d-5347-8592-8ca5548eaad5")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "U7")
 					(unit 1)
@@ -11795,7 +11795,7 @@
 			(uuid "c207e81d-059f-5cf1-87d5-498b6385d0ad")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR091")
 					(unit 1)
@@ -11952,7 +11952,7 @@
 			(uuid "64501b0c-406a-53c2-84e6-89e5beae2211")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "R15")
 					(unit 1)
@@ -12028,7 +12028,7 @@
 			(uuid "4c71fd96-496a-537e-aa27-5bff5cc062ff")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "#PWR104")
 					(unit 1)
@@ -12185,7 +12185,7 @@
 			(uuid "f047f898-797b-5a49-9085-c64677b2da66")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/74690397-5344-55cf-b0c1-1127ba962b8d"
 					(reference "C39")
 					(unit 1)

@@ -5790,7 +5790,7 @@
 			(uuid "48b906f2-740c-51c4-876f-2d2a11d6cce0")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR008")
 					(unit 1)
@@ -5947,7 +5947,7 @@
 			(uuid "daea8bb2-91e5-5a6e-9828-65940ebbb431")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "R21")
 					(unit 1)
@@ -6107,7 +6107,7 @@
 			(uuid "77687c2e-8900-51a4-855b-5bae7abefc01")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "Q1")
 					(unit 1)
@@ -6183,7 +6183,7 @@
 			(uuid "d208987b-17e8-5fa3-9c65-0c28243819f4")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR017")
 					(unit 1)
@@ -6259,7 +6259,7 @@
 			(uuid "53bd4259-f46b-54cb-934d-00c908c85801")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR012")
 					(unit 1)
@@ -6335,7 +6335,7 @@
 			(uuid "8560e7d3-e830-5182-8f5b-f3ab19f848ea")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR019")
 					(unit 1)
@@ -6411,7 +6411,7 @@
 			(uuid "d028cedd-3d0d-56e9-a5dd-0a901cdcf4b8")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR004")
 					(unit 1)
@@ -6622,7 +6622,7 @@
 			(uuid "db782a9c-f44f-5c1c-8544-331ec9ee3dd8")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "U2")
 					(unit 1)
@@ -6698,7 +6698,7 @@
 			(uuid "2aca64eb-60e6-5477-a6e3-56ccc0be8915")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR027")
 					(unit 1)
@@ -6870,7 +6870,7 @@
 			(uuid "ec9e4323-0efa-5a46-87d5-c8c15e7fe859")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "J7")
 					(unit 1)
@@ -7043,7 +7043,7 @@
 			(uuid "cb60af1b-2f27-56d9-ade9-acfd8944e1c3")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "RN6")
 					(unit 1)
@@ -7216,7 +7216,7 @@
 			(uuid "87f3ac4d-12e6-50d6-ba3f-240e4d4428e0")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "RN3")
 					(unit 1)
@@ -7292,7 +7292,7 @@
 			(uuid "7bfa443c-5766-57f2-80dd-3198ac4fd566")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR014")
 					(unit 1)
@@ -7503,7 +7503,7 @@
 			(uuid "541c5f90-a5e3-5bfe-a0b5-4b47e629275d")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "U3")
 					(unit 1)
@@ -7684,7 +7684,7 @@
 			(uuid "c119efde-ef99-50cf-9cd1-522656517423")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "J6")
 					(unit 1)
@@ -7761,7 +7761,7 @@
 			(uuid "96a1cd85-9248-56a9-97f5-927df223f0b0")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR025")
 					(unit 1)
@@ -7837,7 +7837,7 @@
 			(uuid "fdd5b27f-a292-50ac-b1e7-27d19abbf1f3")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR011")
 					(unit 1)
@@ -7913,7 +7913,7 @@
 			(uuid "7e0bbb82-1830-585e-acae-9dbfc2aea558")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR005")
 					(unit 1)
@@ -8086,7 +8086,7 @@
 			(uuid "3d098702-7de7-5168-b192-30ab777f2c89")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "RN8")
 					(unit 1)
@@ -8259,7 +8259,7 @@
 			(uuid "237347dc-0005-5b64-8fdd-e462db62d7ba")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "RN2")
 					(unit 1)
@@ -8335,7 +8335,7 @@
 			(uuid "801dbff0-87af-50dd-9768-cf383d5623c3")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR015")
 					(unit 1)
@@ -8411,7 +8411,7 @@
 			(uuid "2c4deed7-ffb6-5858-bdf1-85cd1d15717a")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR006")
 					(unit 1)
@@ -8568,7 +8568,7 @@
 			(uuid "585992f5-895b-5b4d-a9df-38f62f7ed581")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "C2")
 					(unit 1)
@@ -8725,7 +8725,7 @@
 			(uuid "cfa74b9f-2a1d-5964-9c17-7a20de13f65e")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "C3")
 					(unit 1)
@@ -8801,7 +8801,7 @@
 			(uuid "7ea6d703-7fb2-57c0-8971-41beb9a018ab")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR013")
 					(unit 1)
@@ -8958,7 +8958,7 @@
 			(uuid "02a42584-53ba-526e-9733-38940012e7e8")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "R16")
 					(unit 1)
@@ -9034,7 +9034,7 @@
 			(uuid "7d60628d-f1d3-513e-94aa-f767929fd055")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR007")
 					(unit 1)
@@ -9207,7 +9207,7 @@
 			(uuid "b2d3f4d7-7f4c-54be-bc2f-6d59cfd372a8")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "RN4")
 					(unit 1)
@@ -9364,7 +9364,7 @@
 			(uuid "337b45c6-0866-56a7-adc1-786d10ccd2d7")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "R22")
 					(unit 1)
@@ -9440,7 +9440,7 @@
 			(uuid "c38ff390-45f0-5d7b-bca1-35171286b794")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR026")
 					(unit 1)
@@ -9516,7 +9516,7 @@
 			(uuid "8367c871-399e-543b-b097-26b68c544f64")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR009")
 					(unit 1)
@@ -9592,7 +9592,7 @@
 			(uuid "0a8ac83e-9daf-5ac8-a72b-e28f1c60e068")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR024")
 					(unit 1)
@@ -9668,7 +9668,7 @@
 			(uuid "6015275d-5685-51ec-a059-0dc81d433f33")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR022")
 					(unit 1)
@@ -9744,7 +9744,7 @@
 			(uuid "ffd56534-a112-55f9-a3f3-4a1d2d21d471")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR016")
 					(unit 1)
@@ -9821,7 +9821,7 @@
 			(uuid "81be07c9-5e57-50f5-841b-b2a124db93ea")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR020")
 					(unit 1)
@@ -10002,7 +10002,7 @@
 			(uuid "de6725fa-af2b-5de6-bf6f-e25c076b9ea7")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "J5")
 					(unit 1)
@@ -10078,7 +10078,7 @@
 			(uuid "e2669a21-5c10-500e-ac84-9d6c5e368e44")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR018")
 					(unit 1)
@@ -10154,7 +10154,7 @@
 			(uuid "0f698452-e9cc-57e8-a9bf-7a379a44c7db")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR010")
 					(unit 1)
@@ -10230,7 +10230,7 @@
 			(uuid "1b2eb640-23ad-5fcb-a33c-05aa5ebb09a2")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR028")
 					(unit 1)
@@ -10306,7 +10306,7 @@
 			(uuid "be1336a1-f03d-56ae-bd58-b863853b64d8")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR001")
 					(unit 1)
@@ -10463,7 +10463,7 @@
 			(uuid "b9760495-e6aa-57af-9781-d40d55ecc2e3")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "C1")
 					(unit 1)
@@ -10636,7 +10636,7 @@
 			(uuid "329045f5-c3ce-5507-bbe8-b9e1e0fc1795")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "RN7")
 					(unit 1)
@@ -10809,7 +10809,7 @@
 			(uuid "d47fbbb5-4d29-5d2d-a2ec-e8a0734f31ea")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "RN9")
 					(unit 1)
@@ -10886,7 +10886,7 @@
 			(uuid "c38a4f15-281a-5f4d-8fc2-5827566d400b")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR023")
 					(unit 1)
@@ -11046,7 +11046,7 @@
 			(uuid "f33a7572-6b33-5215-a75d-43bebb422a0e")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "Q3")
 					(unit 1)
@@ -11219,7 +11219,7 @@
 			(uuid "a48e985b-b965-5f62-b34e-7956ad101e61")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "RN1")
 					(unit 1)
@@ -11296,7 +11296,7 @@
 			(uuid "3fddbe7a-5eab-5068-b351-2c124bf25321")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR021")
 					(unit 1)
@@ -11372,7 +11372,7 @@
 			(uuid "6107e121-5b11-5a3d-a30c-d0f49eeb41f4")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR002")
 					(unit 1)
@@ -11448,7 +11448,7 @@
 			(uuid "3c2700b0-848f-5517-8d66-663ef9c8c906")
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d"
 					(reference "#PWR003")
 					(unit 1)
@@ -11463,15 +11463,15 @@
 	(text "Amiga 5 V sources" (exclude_from_sim no) (at 200.66 172.72 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left bottom)) (uuid "c7c0c60d-89a6-54cc-987c-3d81ed9d35bb"))
 	(global_label "JOY1_5V" (shape passive) (at 210.82 182.88 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f8203007-5cf7-5dd4-bbfc-713500e13721") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 210.82 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
 	(wire (pts (xy 210.82 182.88) (xy 215.9 182.88)) (stroke (width 0) (type default)) (uuid "4152cc84-b944-52fb-bf07-168ee5d2e037"))
-	(symbol (lib_id "amigahid:B5819W_C8598") (at 220.98 182.88 180) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "dfa54067-a6a9-56c4-947c-b759bfbcd627") (property "Reference" "D7" (at 220.98 179.58 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "B5819W / DE9 5 V" (at 220.98 186.18 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "LCSC Part #" "C8598" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "MPN" "B5819W SL" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Manufacturer" "CJ(江苏长电/长晶)" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Source" "https://www.lcsc.com/product-detail/C8598.html" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Sourcing note" "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source." (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Function" "" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "0" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "fa586052-09e6-5b57-bda0-49f517f6b7e7")) (pin "2" (uuid "3db0ddc2-2c06-5cc0-a805-2b08140a5645")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "D7") (unit 1)))))
+	(symbol (lib_id "amigahid:B5819W_C8598") (at 220.98 182.88 180) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "dfa54067-a6a9-56c4-947c-b759bfbcd627") (property "Reference" "D7" (at 220.98 179.58 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "B5819W / DE9 5 V" (at 220.98 186.18 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "LCSC Part #" "C8598" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "MPN" "B5819W SL" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Manufacturer" "CJ(江苏长电/长晶)" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Source" "https://www.lcsc.com/product-detail/C8598.html" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Sourcing note" "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source." (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Function" "" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "0" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "fa586052-09e6-5b57-bda0-49f517f6b7e7")) (pin "2" (uuid "3db0ddc2-2c06-5cc0-a805-2b08140a5645")) (instances (project "amigahid" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "D7") (unit 1)))))
 	(global_label "JOY2_5V" (shape passive) (at 210.82 193.04 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "905ad804-f5f5-5b47-b2cb-b39a8e5cead9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 210.82 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
 	(wire (pts (xy 210.82 193.04) (xy 215.9 193.04)) (stroke (width 0) (type default)) (uuid "38a288c0-678a-56ea-88a4-900d50d9f935"))
-	(symbol (lib_id "amigahid:B5819W_C8598") (at 220.98 193.04 180) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9014ea34-16c4-560e-b469-9994d1d80a67") (property "Reference" "D8" (at 220.98 189.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "B5819W / DE9 5 V" (at 220.98 196.34 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "LCSC Part #" "C8598" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "MPN" "B5819W SL" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Manufacturer" "CJ(江苏长电/长晶)" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Source" "https://www.lcsc.com/product-detail/C8598.html" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Sourcing note" "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source." (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Function" "" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "0" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "63101d90-7cfb-5422-a8c1-becbcca50556")) (pin "2" (uuid "338ed160-d446-5be9-966b-0b36170e37d3")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "D8") (unit 1)))))
+	(symbol (lib_id "amigahid:B5819W_C8598") (at 220.98 193.04 180) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9014ea34-16c4-560e-b469-9994d1d80a67") (property "Reference" "D8" (at 220.98 189.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "B5819W / DE9 5 V" (at 220.98 196.34 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "LCSC Part #" "C8598" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "MPN" "B5819W SL" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Manufacturer" "CJ(江苏长电/长晶)" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Source" "https://www.lcsc.com/product-detail/C8598.html" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Sourcing note" "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source." (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Function" "" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "0" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "63101d90-7cfb-5422-a8c1-becbcca50556")) (pin "2" (uuid "338ed160-d446-5be9-966b-0b36170e37d3")) (instances (project "amigahid" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "D8") (unit 1)))))
 	(wire (pts (xy 226.06 182.88) (xy 236.22 182.88)) (stroke (width 0) (type default)) (uuid "3196374c-6cdf-5c29-9263-10ea826cc706"))
 	(wire (pts (xy 226.06 193.04) (xy 236.22 193.04)) (stroke (width 0) (type default)) (uuid "b761a5f3-864b-52d7-afdf-0c7d539f1ec8"))
 	(wire (pts (xy 236.22 193.04) (xy 236.22 177.8)) (stroke (width 0) (type default)) (uuid "8a02ff2c-da4e-5c4a-83e0-b82a561ae70f"))
 	(junction (at 236.22 182.88) (diameter 0) (color 0 0 0 0) (uuid "7f89463a-fd68-5480-8da3-6bbc1326a3dd"))
-	(symbol (lib_id "amigahid:PWR_RAIL") (at 236.22 177.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "67f5311b-3b0c-50f4-ba0f-7524cdc5c114") (property "Reference" "#PWR130" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "AMIGA_5V" (at 236.22 173.99 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "3a1ec914-59d5-59c0-a0a0-ec1fbad2bf1c")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "#PWR130") (unit 1)))))
+	(symbol (lib_id "amigahid:PWR_RAIL") (at 236.22 177.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "67f5311b-3b0c-50f4-ba0f-7524cdc5c114") (property "Reference" "#PWR130" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "AMIGA_5V" (at 236.22 173.99 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "3a1ec914-59d5-59c0-a0a0-ec1fbad2bf1c")) (instances (project "amigahid" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "#PWR130") (unit 1)))))
 	(text "Keyboard pin 4 feeds AMIGA_5V directly; D7 / D8 add DE9 pin 7, so joystick-only" (exclude_from_sim no) (at 200.66 203.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0c586125-838f-56ba-8321-53700b02e786"))
 	(text "setups power the board and enable the bus switches (Q1). Joystick-only: about 4.6 V." (exclude_from_sim no) (at 200.66 208.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1cc07c18-d687-5c1c-b9ae-49b978cdd4b2"))
 )

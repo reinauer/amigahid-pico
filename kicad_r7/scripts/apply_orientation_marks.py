@@ -41,7 +41,7 @@ for key in markers:
     fp = parse(path.read_text())
     apply(fp, key)
     path.write_text(dump(fp)+'\n')
-path = R/'amigahid-pico.kicad_pcb'
+path = R/'amigahid.kicad_pcb'
 board = parse(path.read_text())
 count = 0
 for fp in children(board, 'footprint'):

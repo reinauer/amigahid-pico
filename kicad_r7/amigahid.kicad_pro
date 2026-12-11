@@ -505,7 +505,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "amigahid-pico.kicad_pro",
+    "filename": "amigahid.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -673,8 +673,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "amigahid-pico.kicad_sch",
-        "name": "amigahid-pico",
+        "filename": "amigahid.kicad_sch",
+        "name": "amigahid",
         "uuid": "ff2744a6-52b1-58c8-86a8-fcabde260809"
       }
     ],
@@ -684,7 +684,7 @@
   "sheets": [
     [
       "ff2744a6-52b1-58c8-86a8-fcabde260809",
-      "amigahid-pico"
+      "amigahid"
     ],
     [
       "2aea3dab-5b50-5a48-8c3c-af45ea3ac90d",

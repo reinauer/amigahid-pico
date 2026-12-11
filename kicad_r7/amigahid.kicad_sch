@@ -815,7 +815,7 @@
 			)
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809"
 					(page "4")
 				)
@@ -1031,7 +1031,7 @@
 			)
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809"
 					(page "2")
 				)
@@ -1117,7 +1117,7 @@
 			)
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809"
 					(page "5")
 				)
@@ -1203,7 +1203,7 @@
 			)
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809"
 					(page "6")
 				)
@@ -1459,7 +1459,7 @@
 			)
 		)
 		(instances
-			(project "amigahid-pico"
+			(project "amigahid"
 				(path "/ff2744a6-52b1-58c8-86a8-fcabde260809"
 					(page "3")
 				)

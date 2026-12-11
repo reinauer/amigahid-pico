@@ -12,7 +12,7 @@ from shapely.geometry import LineString, Point
 from shapely.ops import unary_union
 
 R = Path(__file__).resolve().parents[1]
-board_file = R / 'amigahid-pico.kicad_pcb'
+board_file = R / 'amigahid.kicad_pcb'
 b = p.LoadBoard(str(board_file))
 assert b
 parts = {c['ref']: c for c in json.loads((R / 'circuit.json').read_text())['parts']}

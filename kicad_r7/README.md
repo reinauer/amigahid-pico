@@ -18,8 +18,8 @@ review; not released for manufacture.** The r6 project is unchanged.
 - Hierarchical schematic: a block-diagram root page plus five functional sheets
   (Amiga I/O, Controller, Power, USB, Reset & Recovery).
 
-Open [the KiCad project](amigahid-pico.kicad_pro). The normal editable design is
-[the schematic](amigahid-pico.kicad_sch) and [the PCB](amigahid-pico.kicad_pcb).
+Open [the KiCad project](amigahid.kicad_pro). The normal editable design is
+[the schematic](amigahid.kicad_sch) and [the PCB](amigahid.kicad_pcb).
 The matching enclosure is in [`../case_r7`](../case_r7/README.md).
 
 ## Power and recovery
