@@ -20,7 +20,9 @@ for unit in children(chip, 'symbol'):
     for pin in children(unit, 'pin'):
         match = re.match(r'GPIO(\d+)', get(pin, 'name')[1])
         if match:
-            pins[int(match[1])] = parts['U1']['nets'].get(get(pin, 'number')[1])
+            net = parts['U1']['nets'].get(get(pin, 'number')[1])
+            # Nets labelled on the root sheet carry KiCad's leading '/'.
+            pins[int(match[1])] = net.lstrip('/') if net else net
 # Read the actual SDK board header as well as the application's pin map.
 text = subprocess.check_output([
     os.environ.get('CC', 'cc'), '-E', '-dM', '-x', 'c', '-DPICO_RP2350=1',
@@ -49,7 +51,7 @@ for macro, net in expected.items():
 assert pins[int(macros['KBD_AMIGA_RST'])] is None
 for pin, macro in [('1', 'MENU_LEVER_PIN_LEFT'), ('2', 'MENU_LEVER_PIN_RIGHT'),
                    ('T', 'MENU_LEVER_PIN_PUSH')]:
-    assert parts['SW2']['nets'][pin] == expected[macro]
+    assert parts['SW2']['nets'][pin].lstrip('/') == expected[macro]
 assert macros['PICO_DEFAULT_I2C'] == '1'
 assert macros['PICO_DEFAULT_I2C_SDA_PIN'] == macros['I2C_PIN_SDA']
 assert macros['PICO_DEFAULT_I2C_SCL_PIN'] == macros['I2C_PIN_SCL']
