@@ -8502,7 +8502,7 @@
 				)
 			)
 		)
-		(property "Sourcing note" "Both USB-A ports share the Amiga-only 500mA PTC branch. See stock-check.json for dated availability. Confirm the through-hole soldering profile before assembly."
+		(property "Sourcing note" "Both USB-A ports share the Amiga-only 500mA PTC branch. Confirm the through-hole soldering profile before assembly."
 			(at 335.28 157.48 0)
 			(hide yes)
 			(show_name no)

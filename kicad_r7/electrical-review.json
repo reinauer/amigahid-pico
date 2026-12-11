@@ -24,7 +24,7 @@
   "clock_and_usb": {
     "clocks": "Keep two independent 12MHz crystals. RP2350 uses its reference-design load network; CH334P uses its internal approximately 16pF loads per pin. Verify crystal ESR, startup and frequency on hardware with a low-capacitance probe.",
     "speed": "RP2350 native USB is full speed, 12Mbit/s. The hub does not make its upstream link high speed.",
-    "routing": "USB main pairs remain on outer layers. L2 has no signal tracks. Slow L3 routes were removed from a 0.6mm corridor beyond bottom USB copper; added local ground-return vias at layer transitions. See board-audit.json and plane plots. Pad/via antipads remain and require the normal layout review.",
+    "routing": "USB main pairs remain on outer layers. L2 has no signal tracks. Slow L3 routes were removed from a 0.6mm corridor beyond bottom USB copper; added local ground-return vias at layer transitions. Pad/via antipads remain and require the normal layout review.",
     "protection": "TPD2EUSB30 protects each used external data channel. C4 is 220uF/10V low-ESR polymer, 176uF minimum at initial -20% tolerance. No extrapolated compliance claim from DRC."
   },
   "prototype_tests_in_order": [

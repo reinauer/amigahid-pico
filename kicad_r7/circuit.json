@@ -302,7 +302,7 @@
         "9": "GND"
       },
       "sheet": "usb",
-      "source_note": "Both USB-A ports share the Amiga-only 500mA PTC branch. See stock-check.json for dated availability. Confirm the through-hole soldering profile before assembly."
+      "source_note": "Both USB-A ports share the Amiga-only 500mA PTC branch. Confirm the through-hole soldering profile before assembly."
     },
     {
       "ref": "J5",

@@ -199,13 +199,9 @@ the RP2350 exposed land. The MCU's local regulator/decoupling topology follows
 the official [RP2350 hardware design reference](https://datasheets.raspberrypi.com/rp2350/hardware-design-with-rp2350.pdf);
 its reference PCB and license are in `reference/`.
 
-Factory assembly was selected on 2026-10-14. The public JLC assembly stock
-snapshot in [assembly-stock-check.json](assembly-stock-check.json) covers all
-43 of the 45 part numbers and records stock at that check. The supervisor
-and menu switch need a fresh availability check. Direct retail stock is recorded
-separately in [stock-check.json](stock-check.json). Retail unavailability is
-not the same as unavailability in the assembler's inventory. These snapshots
-are dated evidence, not reserved material or an accepted assembly quote.
+Factory assembly was selected on 2026-10-14. The stock figures below are from
+that day's public JLC listings; they are not reserved material or an accepted
+assembly quote. Check live JLC stock for every part when ordering.
 
 | Item | Selected LCSC part | JLC public stock on 2026-10-14 |
 |---|---|---:|
@@ -262,11 +258,11 @@ profile. [LCSC Chinese listing](https://item.szlcsc.com/2717.html).
 
 The final configured KiCad checks report **zero ERC violations, zero DRC
 violations, zero unconnected items and zero schematic parity issues**.
-`scripts/audit_board.py` additionally checks all 110 purchased parts are on top,
-all have project-relative models, the 70 × 66 mm outline, connector drills,
-absence of bottom silkscreen and absence of L3 signal crossings beneath the
-bottom USB pairs. USB layer transitions have ground holes within 2 mm.
-L2 contains no signal tracks. These checks are not measured signal integrity.
+The October 2026 layout audit also confirmed that all purchased parts are on
+top with project-relative models, the 70 × 66 mm outline, connector drills,
+no bottom silkscreen and no L3 signal crossings beneath the bottom USB pairs.
+USB layer transitions have ground holes within 2 mm. L2 contains no signal
+tracks. These checks are not measured signal integrity.
 
 The explicit **JLC04101H-7628 nominal 1 mm** stackup is recorded in the board.
 Main outer USB pairs use 0.2474 mm width / 0.1501 mm gap for the calculator's
@@ -286,7 +282,7 @@ alone does not prevent solder loss there. Connector and mounting holes must
 remain open. The native PCB and exported via list identify the holes to fill.
 This can increase four-layer fabrication cost; obtain a quote for this exact
 process, nominal 1 mm thickness and ENIG. See [JLC via covering guidance](https://jlcpcb.com/help/article/pcb-via-covering)
-and [manufacturing-requirements.json](manufacturing-requirements.json).
+and the fabrication requirements below.
 
 Before ordering, obtain the factory's acceptance of:
 
@@ -296,10 +292,32 @@ Before ordering, obtain the factory's acceptance of:
    and a placement preview confirming the explicit JLC rotations and polarity.
 4. Installation of the retained r6 OLED and specified nylon hardware.
 
-The local `production/factory-review-*.zip` package contains Gerbers, separate
-plated/nonplated drills, IPC-D-356 netlist, BOM, corrected JLC CPL, via list,
-editable KiCad sources, schematic/layer PDFs, board STEP and case STL files.
-It is marked for quotation/CAM review, pending manufacturing acceptance.
+### Fabrication and assembly requirements
+
+- **PCB:** 70 × 66 mm including the left antenna recess (use Edge.Cuts),
+  4 layers, nominal 1.0 mm, ENIG, solder mask both sides, no bottom silkscreen.
+- **Stackup:** JLC04101H-7628, 35 µm / 0.2104 mm prepreg / 15.2 µm / 0.5 mm core /
+  15.2 µm / 0.2104 mm prepreg / 35 µm.
+- **Impedance:** 90 Ω differential on the outer-layer USB main runs, 0.2474 mm
+  width / 0.1501 mm gap; pad escapes and the USB2 neck are narrower. The
+  factory must confirm.
+- **Vias:** all electrical vias epoxy-filled and copper-capped (IPC-4761
+  Type VII), including those in or near solder lands. Do not fill plated
+  connector holes or NPTH locating/mounting holes.
+- **Assembly:** top side only. SMT reflow, then qualified selective, wave or
+  manual soldering for the through-hole connectors; do not reflow connectors
+  without an approved profile.
+- **Polarity to check in the placement preview:** U1/U8 exposed pads,
+  U6/U10/U11/U12/U13 pin 1, Q1–Q3, D2/D7/D8 cathodes, D3 LED, C4 positive
+  terminal, L1 winding dot, SW2 contacts.
+- **Paste:** use the segmented U1 exposed-pad apertures from F.Paste; review
+  stencil thickness for the 0.4 mm-pitch MCU.
+- **Connectors:** J4 contacts 0.92 mm finished holes, shields 2.30 mm; J7
+  contacts 1.10 mm, shields 2.30 mm. Check retention on the 1 mm board.
+- **Display:** the retained r6 SH1106 module (`assembly-accessories.json`), pin
+  order 3V3, GND, SCL, SDA. Do not substitute a GND-first module.
+- **Substitutions:** none without electrical and mechanical review, especially
+  L1, connectors, clocks, flash, the power mux and the isolation parts.
 
 ### Assembly export defaults
 
@@ -310,20 +328,24 @@ components**, without splitting identical LCSC parts across multiple rows.
 
 The project saves **Apply automatic translations = off** in
 `fabrication-toolkit-options.json`. Each assembled symbol and PCB footprint has
-an explicit `FT Rotation Offset` from `assembly-orientation.json`. Do not turn
+an explicit `FT Rotation Offset` field (counter-clockwise degrees added to the
+footprint angle); Update PCB copies it from the schematic. Do not turn
 generic translations back on: its package-name rules rotate these LCSC parts
 incorrectly. This is the documented [Fabrication Toolkit field mechanism](https://github.com/bennymeg/Fabrication-Toolkit#attributes).
 
 The audit corrected the exported rotations of U1, U2, U3, U5, U8, U9, U11,
 U12 and Q1-Q3, plus L1's dotted end and D3's cathode. D2 is correct with its
-cathode toward the bottom edge. The L1 and D3 STEP orientations also now match
-the physical pins. Twenty-five footprints have physical pin-1 dots, cathode
-bars or a positive-terminal mark on top silkscreen; the numbered-pad drawing
-is `production/assembly-orientation.svg`.
+cathode toward the bottom edge. Only L1 and D3 need a non-zero offset (180°):
+JLC's L1 dot is at +X at zero degrees while the PCB's marked pad 1 is −X, and
+JLC's D3 cathode is −X while the imported footprint's cathode pad 1 is +X.
+U6 (AP63200) and D7/D8 use 0°, not yet checked in a placement preview.
+The L1 and D3 STEP orientations also match the physical pins. Twenty-five
+footprints have physical pin-1 dots, cathode bars or a positive-terminal mark
+on top silkscreen.
 
 Regenerate manufacturing files from the checked board before ordering.
-Existing stock/rotation snapshots do not cover the supervisor and menu switch.
-Check U13 pin 1 and SW2 contact orientation in the factory placement preview.
+Check U6 and U13 pin 1, D7/D8 cathodes and SW2 contact orientation in the
+factory placement preview.
 
 For a new upload use `production/gerbers.zip`, `production/bom.csv` and
 `production/positions.csv`, generated together after the checks below.
@@ -346,7 +368,7 @@ been physically validated on r7.
 
 ### Cost discussion
 
-The public assembly snapshot gives **$23.7146 per board** at initial part-price
+The 2026-10-14 JLC prices gave **about $23.71 per board** at initial part-price
 tiers. This excludes OLED, mounting hardware, PCB, assembly/setup, case,
 shipping and tax; it is not a factory quote. The RM2 is about $6.53, the two
 interface buffers total $4.07, and the three USB protectors total $2.05.
@@ -359,7 +381,7 @@ minor resistor/capacitor savings.
 ## Rebuilding and validation boundaries
 
 The hand-drawn KiCad schematic is the source of truth for connectivity.
-`circuit.json` remains the parts database for the board scripts and BOM;
+`circuit.json` remains the parts database for `check_reset.py` and the BOM;
 `scripts/check_schematic.py` fails if it disagrees with the schematic and, with
 `--bom`, rewrites `BOM.csv` / `SOURCING.csv`. The board is edited by hand in
 KiCad. The one-time scripts that migrated r6, generated the first placement,
@@ -367,15 +389,11 @@ routing, stackup and rules, corrected the supplier libraries and attached
 3D models were removed after they ran; they are in git history up to commit
 16f7df1.
 
-Run `scripts/audit_board.py`, `scripts/check_reset.py` and
-`scripts/check_menu.py` with pcbnew Python
+Run `scripts/check_reset.py` and `scripts/check_menu.py` with pcbnew Python
 after filling zones. The reset check verifies the supervisor pinout and keeps
 automatic RUN resets separate from the manual recovery request. Run KiCad
-ERC and DRC with schematic parity, then `scripts/export_factory_review.py`
-with pcbnew Python to
-export the quotation package; it refuses stale checks or reported violations.
-The current outputs live in `review/` and `production/`. Refresh these after
-any change. The JSON ERC/DRC reports list configured ignored checks, including
+ERC and DRC with schematic parity, then generate the Fabrication Toolkit
+outputs in `production/`. The DRC settings ignore some checks, including
 library footprint filters, missing courtyards and tuning-profile geometry;
 there are no per-item DRC exclusions. Copper clearances and connectivity remain
 enabled. DRC does not prove electrical correctness or physical fit.
