@@ -272,3 +272,9 @@ Reference: [Amiga Test Kit's read_gamepad implementation](https://github.com/kei
 CD32 serial output is implemented but remains unverified on physical hardware
 with the current data-line drive behavior. Check pad detection and each button
 in Amiga Test Kit before relying on CD32 mode in games.
+
+The first A3000 test (2026-09-30, open-drain data) showed each button also
+activating the next CD32 buttons in the shift order. A slow-rise model
+reproduced all six reported patterns with about 45 µs data release time; this
+was inferred, not measured. Active drive is the fix. If extra buttons persist,
+scope pin 9 against the pin 6 clock during a read.
