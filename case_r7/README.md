@@ -142,8 +142,8 @@ license. The original case source came from `../amigahid-pico-case`, commit
 `84d0b1838114eac426ddd242eb8ad227578d349e`.
 
 The OLED remains the r6 SH1106 module. Its original drawings are preserved in
-`reference/`; assembly accessories are listed in
-`../kicad_r7/assembly-accessories.json`. Four 0.8 mm deep, 3.5 mm diameter
+`reference/`; the mounting hardware is listed in
+[the r7 board README](../kicad_r7/README.md#oled-and-mounting-hardware). Four 0.8 mm deep, 3.5 mm diameter
 blind pockets beneath the stacked USB shield tabs accommodate the drawing's
 4.3 mm worst-case tail length below the seating plane. The 3 mm floor retains
 2.2 mm beneath those pockets; the board and display height are unchanged.

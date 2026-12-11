@@ -1,28 +1,39 @@
 #!/usr/bin/env python3
-"""Compare the compiled REV7 pin map with the hardware source of truth."""
+"""Compare the compiled REV7 pin map with the r7 KiCad schematic."""
 # SPDX-License-Identifier: EPL-2.0
-import json
 import os
 import re
+import shutil
 import subprocess
 import sys
+import tempfile
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(root / 'kicad_r7/scripts'))
-from sexpr import parse, children, get
+cli = os.environ.get('KICAD_CLI') or shutil.which('kicad-cli') or \
+    '/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli'
+if not Path(cli).exists() and not shutil.which(cli):
+    print('kicad-cli not found (set KICAD_CLI); r7 pin check SKIPPED')
+    sys.exit(0)
+with tempfile.TemporaryDirectory() as tmp:
+    out = Path(tmp) / 'r7.xml'
+    subprocess.run([cli, 'sch', 'export', 'netlist', '--format', 'kicadxml', '-o', str(out),
+                    str(root / 'kicad_r7/amigahid.kicad_sch')], check=True, capture_output=True)
+    netlist = ET.parse(out).getroot()
 
-parts = {c['ref']: c for c in json.loads((root / 'kicad_r7/circuit.json').read_text())['parts']}
-symbols = children(parse((root / 'kicad_r7/amigahid.kicad_sym').read_text()), 'symbol')
-chip = next(s for s in symbols if s[1] == parts['U1']['symbol'])
+# Nets labelled on the root sheet carry KiCad's leading '/'.
+nets = {(n.get('ref'), n.get('pin')): net.get('name').lstrip('/')
+        for net in netlist.iter('net') for n in net.iter('node')}
+u1 = next(c for c in netlist.iter('comp') if c.get('ref') == 'U1').find('libsource')
+libpart = next(p for p in netlist.iter('libpart')
+               if p.get('lib') == u1.get('lib') and p.get('part') == u1.get('part'))
 pins = {}
-for unit in children(chip, 'symbol'):
-    for pin in children(unit, 'pin'):
-        match = re.match(r'GPIO(\d+)', get(pin, 'name')[1])
-        if match:
-            net = parts['U1']['nets'].get(get(pin, 'number')[1])
-            # Nets labelled on the root sheet carry KiCad's leading '/'.
-            pins[int(match[1])] = net.lstrip('/') if net else net
+for pin in libpart.iter('pin'):
+    match = re.match(r'GPIO(\d+)', pin.get('name'))
+    if match:
+        net = nets.get(('U1', pin.get('num')))
+        pins[int(match[1])] = None if not net or net.startswith('unconnected-') else net
 # Read the actual SDK board header as well as the application's pin map.
 text = subprocess.check_output([
     os.environ.get('CC', 'cc'), '-E', '-dM', '-x', 'c', '-DPICO_RP2350=1',
@@ -51,10 +62,10 @@ for macro, net in expected.items():
 assert pins[int(macros['KBD_AMIGA_RST'])] is None
 for pin, macro in [('1', 'MENU_LEVER_PIN_LEFT'), ('2', 'MENU_LEVER_PIN_RIGHT'),
                    ('T', 'MENU_LEVER_PIN_PUSH')]:
-    assert parts['SW2']['nets'][pin].lstrip('/') == expected[macro]
+    assert nets[('SW2', pin)] == expected[macro]
 assert macros['PICO_DEFAULT_I2C'] == '1'
 assert macros['PICO_DEFAULT_I2C_SDA_PIN'] == macros['I2C_PIN_SDA']
 assert macros['PICO_DEFAULT_I2C_SCL_PIN'] == macros['I2C_PIN_SCL']
 for unused in ['PICO_VSYS_PIN', 'PICO_DEFAULT_SPI', 'CYW43_WL_GPIO_SMPS_PIN', 'CYW43_WL_GPIO_VBUS_PIN']:
     assert unused not in macros, unused
-print('r7 firmware pin map matches circuit.json and the MCU symbol: PASS')
+print('r7 firmware pin map matches the KiCad schematic: PASS')

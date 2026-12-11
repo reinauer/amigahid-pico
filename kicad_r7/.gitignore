@@ -1,4 +1,4 @@
-# Local KiCad state and reproducible generated review/export files.
+# Local KiCad state, backups and Fabrication Toolkit output.
 .DS_Store
 .history/
 *.kicad_prl
@@ -6,10 +6,5 @@
 *.bak
 *-backups/
 fp-info-cache
-__pycache__/
-/.history/
-/review/
 /production/
-/fabrication-prototype/
-/addons/
 /.easyeda_cache/

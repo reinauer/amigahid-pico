@@ -16,7 +16,8 @@ handover, display loss, Bluetooth confirmation and the Amiga preferences
 link. Both Bluetooth and USB-only menu configurations run on the host.
 
 The pin check compares the application and SDK board-header definitions
-against `kicad_r7/circuit.json` and the MCU symbol's physical pin mapping.
+with the RP2350 pin nets in the r7 KiCad schematic. It needs `kicad-cli`
+(set `KICAD_CLI` if it is not on `PATH`) and is skipped without it.
 
 The firmware tests run the real keyboard serial service with simulated GPIO,
 time and queues. They check the nonblocking startup handshake, queued key
