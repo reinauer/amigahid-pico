@@ -15,7 +15,8 @@ review; not released for manufacture.** The r6 project is unchanged.
 - USB-C and a side-actuated RECOVERY switch at the bottom right.
 - H1–H4 are shared OLED/base/main-PCB mounts. H5/H6, the A500 header, extra power
   header and selector jumper are removed. UART/SWD use bare pads.
-- Five-sheet schematic: interfaces, controller, power, USB, and control.
+- Hierarchical schematic: a block-diagram root page plus five functional sheets
+  (Amiga I/O, Controller, Power, USB, Reset & Recovery).
 
 Open [the KiCad project](amigahid-pico.kicad_pro). The normal editable design is
 [the schematic](amigahid-pico.kicad_sch) and [the PCB](amigahid-pico.kicad_pcb).
@@ -351,8 +352,10 @@ minor resistor/capacitor savings.
 
 ## Rebuilding and validation boundaries
 
-`circuit.json` is the source for `scripts/build_schematic.py`, which regenerates
-the schematic and BOM. `scripts/build_board.py` creates a **fresh placement and
+The hand-drawn KiCad schematic is the source of truth for connectivity.
+`circuit.json` remains the parts database for the board scripts and BOM;
+`scripts/check_schematic.py` fails if it disagrees with the schematic and, with
+`--bom`, rewrites `BOM.csv` / `SOURCING.csv`. `scripts/build_board.py` creates a **fresh placement and
 overwrites routing**. `scripts/prepare_routing.py` adds reviewed local routing
 once to that fresh board. Do not rerun these board builders on hand-edited
 routing without retaining a backup. `scripts/configure_rules.py` sets the board

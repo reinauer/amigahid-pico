@@ -144,7 +144,7 @@ reference=R/'reference/RP2350A-minimal.kicad_pcb'
 if reference.exists():
     source=p.LoadBoard(str(reference))
     mapping={'+3V3':'+3V3','+1V1':'+1V1','GND':'GND','/VREG_LX':'VREG_LX','/VREG_AVDD':'VREG_AVDD','/XIN':'XIN','/XOUT':'XOUT',
-             'Net-(X1-3)':'XTAL_OUT','Net-(U1-USB_DM)':'USB_DM_MCU','Net-(U1-USB_DP)':'USB_DP_MCU'}
+             'Net-(X1-3)':'XTAL_OUT','Net-(U1-USB_DM)':'/USB_DM_MCU','Net-(U1-USB_DP)':'/USB_DP_MCU'}
     for t in source.GetTracks():
         target=mapping.get(t.GetNetname())
         if not target or target in ['XIN','XOUT','XTAL_OUT']:continue

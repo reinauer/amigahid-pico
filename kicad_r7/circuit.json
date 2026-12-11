@@ -13,28 +13,24 @@
         "20": "+3V3",
         "10": "GND",
         "19": "AMIGA_ISOLATE",
-        "2": "L_KCLK",
+        "2": "/L_KCLK",
         "18": "KCLK",
-        "3": "L_KDAT",
+        "3": "/L_KDAT",
         "17": "KDAT",
-        "4": "L_P1_RIGHT",
+        "4": "/L_P1_RIGHT",
         "16": "P1_RIGHT",
-        "5": "L_P1_LEFT",
+        "5": "/L_P1_LEFT",
         "15": "P1_LEFT",
-        "6": "L_P1_DOWN",
+        "6": "/L_P1_DOWN",
         "14": "P1_DOWN",
-        "7": "L_P1_UP",
+        "7": "/L_P1_UP",
         "13": "P1_UP",
-        "8": "L_P1_FIRE",
+        "8": "/L_P1_FIRE",
         "12": "P1_FIRE",
-        "9": "L_P1_B2",
+        "9": "/L_P1_B2",
         "11": "P1_B2"
       },
-      "sheet": "interfaces",
-      "sch": [
-        180.34,
-        63.5
-      ],
+      "sheet": "amiga_io",
       "source_note": "3V3 bus switch with Ioff; disabled when Amiga keyboard power is absent or ROM recovery is selected. GPIO drives LOW or releases."
     },
     {
@@ -50,28 +46,24 @@
         "20": "+3V3",
         "10": "GND",
         "19": "AMIGA_ISOLATE",
-        "2": "L_P1_B3",
+        "2": "/L_P1_B3",
         "18": "P1_B3",
-        "3": "L_P2_UP",
+        "3": "/L_P2_UP",
         "17": "P2_UP",
-        "4": "L_P2_DOWN",
+        "4": "/L_P2_DOWN",
         "16": "P2_DOWN",
-        "5": "L_P2_LEFT",
+        "5": "/L_P2_LEFT",
         "15": "P2_LEFT",
-        "6": "L_P2_RIGHT",
+        "6": "/L_P2_RIGHT",
         "14": "P2_RIGHT",
-        "7": "L_P2_FIRE",
+        "7": "/L_P2_FIRE",
         "13": "P2_FIRE",
-        "8": "L_P2_B2",
+        "8": "/L_P2_B2",
         "12": "P2_B2",
-        "9": "L_P2_B3",
+        "9": "/L_P2_B3",
         "11": "P2_B3"
       },
-      "sheet": "interfaces",
-      "sch": [
-        180.34,
-        124.46
-      ],
+      "sheet": "amiga_io",
       "source_note": "3V3 bus switch with Ioff; disabled when Amiga keyboard power is absent or ROM recovery is selected. GPIO drives LOW or releases."
     },
     {
@@ -93,11 +85,7 @@
         "6": "AMIGA_5V",
         "5": "AMIGA_5V"
       },
-      "sheet": "interfaces",
-      "sch": [
-        30.48,
-        205.74
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -119,11 +107,7 @@
         "6": "AMIGA_5V",
         "5": "AMIGA_5V"
       },
-      "sheet": "interfaces",
-      "sch": [
-        68.58,
-        205.74
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -145,11 +129,7 @@
         "6": "AMIGA_5V",
         "5": "AMIGA_5V"
       },
-      "sheet": "interfaces",
-      "sch": [
-        106.68,
-        205.74
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -171,11 +151,7 @@
         "6": "AMIGA_5V",
         "5": "AMIGA_5V"
       },
-      "sheet": "interfaces",
-      "sch": [
-        144.78,
-        205.74
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -188,20 +164,16 @@
       "manufacturer": "PANASONIC",
       "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/45e874bd934a49da039ce7e7afe0034c.pdf?productCode=C192513",
       "nets": {
-        "1": "L_KCLK",
-        "2": "L_KDAT",
-        "3": "L_P1_RIGHT",
-        "4": "L_P1_LEFT",
+        "1": "/L_KCLK",
+        "2": "/L_KDAT",
+        "3": "/L_P1_RIGHT",
+        "4": "/L_P1_LEFT",
         "8": "+3V3",
         "7": "+3V3",
         "6": "+3V3",
         "5": "+3V3"
       },
-      "sheet": "interfaces",
-      "sch": [
-        30.48,
-        246.38
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -214,20 +186,16 @@
       "manufacturer": "PANASONIC",
       "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/45e874bd934a49da039ce7e7afe0034c.pdf?productCode=C192513",
       "nets": {
-        "1": "L_P1_DOWN",
-        "2": "L_P1_UP",
-        "3": "L_P1_FIRE",
-        "4": "L_P1_B2",
+        "1": "/L_P1_DOWN",
+        "2": "/L_P1_UP",
+        "3": "/L_P1_FIRE",
+        "4": "/L_P1_B2",
         "8": "+3V3",
         "7": "+3V3",
         "6": "+3V3",
         "5": "+3V3"
       },
-      "sheet": "interfaces",
-      "sch": [
-        68.58,
-        246.38
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -240,20 +208,16 @@
       "manufacturer": "PANASONIC",
       "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/45e874bd934a49da039ce7e7afe0034c.pdf?productCode=C192513",
       "nets": {
-        "1": "L_P1_B3",
-        "2": "L_P2_UP",
-        "3": "L_P2_DOWN",
-        "4": "L_P2_LEFT",
+        "1": "/L_P1_B3",
+        "2": "/L_P2_UP",
+        "3": "/L_P2_DOWN",
+        "4": "/L_P2_LEFT",
         "8": "+3V3",
         "7": "+3V3",
         "6": "+3V3",
         "5": "+3V3"
       },
-      "sheet": "interfaces",
-      "sch": [
-        106.68,
-        246.38
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -266,20 +230,16 @@
       "manufacturer": "PANASONIC",
       "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/45e874bd934a49da039ce7e7afe0034c.pdf?productCode=C192513",
       "nets": {
-        "1": "L_P2_RIGHT",
-        "2": "L_P2_FIRE",
-        "3": "L_P2_B2",
-        "4": "L_P2_B3",
+        "1": "/L_P2_RIGHT",
+        "2": "/L_P2_FIRE",
+        "3": "/L_P2_B2",
+        "4": "/L_P2_B3",
         "8": "+3V3",
         "7": "+3V3",
         "6": "+3V3",
         "5": "+3V3"
       },
-      "sheet": "interfaces",
-      "sch": [
-        144.78,
-        246.38
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -299,11 +259,7 @@
         "1": "GND",
         "5": "GND"
       },
-      "sheet": "interfaces",
-      "sch": [
-        271.78,
-        88.9
-      ],
+      "sheet": "controller",
       "source_note": "Bare top-side test pads, not an assembled component.",
       "procure": false
     },
@@ -322,11 +278,7 @@
         "4": "SDA",
         "2": "GND"
       },
-      "sheet": "interfaces",
-      "sch": [
-        271.78,
-        119.38
-      ],
+      "sheet": "controller",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -349,11 +301,7 @@
         "8": "GND",
         "9": "GND"
       },
-      "sheet": "interfaces",
-      "sch": [
-        350.52,
-        53.34
-      ],
+      "sheet": "usb",
       "source_note": "Both USB-A ports share the Amiga-only 500mA PTC branch. See stock-check.json for dated availability. Confirm the through-hole soldering profile before assembly."
     },
     {
@@ -376,11 +324,7 @@
         "8": "GND",
         "SH": "GND"
       },
-      "sheet": "interfaces",
-      "sch": [
-        353.06,
-        104.14
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -403,11 +347,7 @@
         "8": "GND",
         "SH": "GND"
       },
-      "sheet": "interfaces",
-      "sch": [
-        353.06,
-        152.4
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -426,11 +366,7 @@
         "0": "GND",
         "3": "GND"
       },
-      "sheet": "interfaces",
-      "sch": [
-        271.78,
-        152.4
-      ],
+      "sheet": "amiga_io",
       "source_note": "C77848 replaces unavailable r6 HOOYA C7428703. Supplier drawing sets 13.70mm shield pitch, 2.30mm shield holes and 4.78mm central-tab setback. Standard mini-DIN numbering retained; front face unchanged."
     },
     {
@@ -446,11 +382,7 @@
         "1": "HOST_POWER_RAW",
         "2": "USB_5V"
       },
-      "sheet": "interfaces",
-      "sch": [
-        350.52,
-        246.38
-      ],
+      "sheet": "usb",
       "source_note": "Shared 500mA hold PTC for both USB-A ports; fed from selected source through U11. This does not increase the keyboard-port current rating."
     },
     {
@@ -466,11 +398,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "interfaces",
-      "sch": [
-        238.76,
-        223.52
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -486,11 +414,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "interfaces",
-      "sch": [
-        261.62,
-        223.52
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -506,11 +430,7 @@
         "1": "AMIGA_5V",
         "2": "GND"
       },
-      "sheet": "interfaces",
-      "sch": [
-        284.48,
-        223.52
-      ],
+      "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -526,11 +446,7 @@
         "1": "USB_5V",
         "2": "GND"
       },
-      "sheet": "interfaces",
-      "sch": [
-        307.34,
-        223.52
-      ],
+      "sheet": "usb",
       "source_note": "Shared USB-A bulk reservoir, 35mohm ESR at 100kHz. 176uF minimum at -20% initial tolerance. Amiga-only USB_5V branch; excluded from USB-C recovery load. Verify hot-plug droop and Amiga startup inrush."
     },
     {
@@ -546,11 +462,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "interfaces",
-      "sch": [
-        238.76,
-        251.46
-      ],
+      "sheet": "recovery",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -566,11 +478,7 @@
         "1": "+3V3",
         "2": "SDA"
       },
-      "sheet": "interfaces",
-      "sch": [
-        271.78,
-        251.46
-      ],
+      "sheet": "controller",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -586,11 +494,7 @@
         "1": "+3V3",
         "2": "SCL"
       },
-      "sheet": "interfaces",
-      "sch": [
-        297.18,
-        251.46
-      ],
+      "sheet": "controller",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
     },
     {
@@ -603,11 +507,7 @@
       "manufacturer": "",
       "datasheet": "",
       "nets": {},
-      "sheet": "interfaces",
-      "sch": [
-        30.48,
-        287.02
-      ],
+      "sheet": "controller",
       "source_note": "Shared PCB/base/OLED mount. M3 nylon spacers; non-purchased mechanical hole."
     },
     {
@@ -620,11 +520,7 @@
       "manufacturer": "",
       "datasheet": "",
       "nets": {},
-      "sheet": "interfaces",
-      "sch": [
-        83.82,
-        287.02
-      ],
+      "sheet": "controller",
       "source_note": "Shared PCB/base/OLED mount. M3 nylon spacers; non-purchased mechanical hole."
     },
     {
@@ -637,11 +533,7 @@
       "manufacturer": "",
       "datasheet": "",
       "nets": {},
-      "sheet": "interfaces",
-      "sch": [
-        137.16,
-        287.02
-      ],
+      "sheet": "controller",
       "source_note": "Shared PCB/base/OLED mount. M3 nylon spacers; non-purchased mechanical hole."
     },
     {
@@ -654,11 +546,7 @@
       "manufacturer": "",
       "datasheet": "",
       "nets": {},
-      "sheet": "interfaces",
-      "sch": [
-        190.5,
-        287.02
-      ],
+      "sheet": "controller",
       "source_note": "Shared PCB/base/OLED mount. M3 nylon spacers; non-purchased mechanical hole."
     },
     {
@@ -675,22 +563,22 @@
         "3": "UART_RX",
         "4": "SDA",
         "5": "SCL",
-        "8": "L_KDAT",
-        "9": "L_KCLK",
-        "10": "L_P1_RIGHT",
-        "12": "L_P1_LEFT",
-        "13": "L_P1_DOWN",
-        "14": "L_P1_UP",
-        "15": "L_P1_FIRE",
-        "16": "L_P1_B2",
-        "17": "L_P1_B3",
-        "29": "L_P2_B3",
-        "31": "L_P2_B2",
-        "32": "L_P2_FIRE",
-        "33": "L_P2_RIGHT",
-        "34": "L_P2_LEFT",
-        "40": "L_P2_DOWN",
-        "41": "L_P2_UP",
+        "8": "/L_KDAT",
+        "9": "/L_KCLK",
+        "10": "/L_P1_RIGHT",
+        "12": "/L_P1_LEFT",
+        "13": "/L_P1_DOWN",
+        "14": "/L_P1_UP",
+        "15": "/L_P1_FIRE",
+        "16": "/L_P1_B2",
+        "17": "/L_P1_B3",
+        "29": "/L_P2_B3",
+        "31": "/L_P2_B2",
+        "32": "/L_P2_FIRE",
+        "33": "/L_P2_RIGHT",
+        "34": "/L_P2_LEFT",
+        "40": "/L_P2_DOWN",
+        "41": "/L_P2_UP",
         "1": "+3V3",
         "11": "+3V3",
         "20": "+3V3",
@@ -709,7 +597,7 @@
         "22": "XOUT",
         "24": "SWCLK",
         "25": "SWDIO",
-        "26": "RUN",
+        "26": "/RUN",
         "35": "WL_ON",
         "36": "WL_DATA",
         "37": "WL_CS",
@@ -717,25 +605,21 @@
         "46": "VREG_AVDD",
         "47": "GND",
         "48": "VREG_LX",
-        "51": "USB_DM_MCU",
-        "52": "USB_DP_MCU",
+        "51": "/USB_DM_MCU",
+        "52": "/USB_DP_MCU",
         "55": "QSPI_SD3",
         "56": "QSPI_CLK",
         "57": "QSPI_SD0",
         "58": "QSPI_SD2",
         "59": "QSPI_SD1",
-        "60": "QSPI_CS",
+        "60": "/QSPI_CS",
         "61": "GND",
-        "42": "USB_HOST_SELECT",
+        "42": "/USB_HOST_SELECT",
         "18": "MENU_LEFT_N",
         "19": "MENU_RIGHT_N",
         "27": "MENU_PUSH_N"
       },
       "sheet": "controller",
-      "sch": [
-        76.2,
-        45.72
-      ],
       "source_note": "RP2350A QFN-60 plus exposed GND pad 61; GPIO map preserved from r6."
     },
     {
@@ -766,10 +650,6 @@
         "21": "GND"
       },
       "sheet": "controller",
-      "sch": [
-        284.48,
-        48.26
-      ],
       "source_note": "RM2 datasheet DS-6 Table 2: shared GP24 data/IRQ via 470R and 10k; GP23 enable, GP25 CS, GP29 CLK."
     },
     {
@@ -782,7 +662,7 @@
       "manufacturer": "Winbond(\u534e\u90a6)",
       "datasheet": "https://www.lcsc.com/datasheet/C5355146.pdf",
       "nets": {
-        "1": "QSPI_CS",
+        "1": "/QSPI_CS",
         "2": "QSPI_SD1",
         "3": "QSPI_SD2",
         "4": "GND",
@@ -792,10 +672,6 @@
         "8": "+3V3"
       },
       "sheet": "controller",
-      "sch": [
-        180.34,
-        48.26
-      ],
       "source_note": ""
     },
     {
@@ -816,10 +692,6 @@
         "6": "BUCK_BST"
       },
       "sheet": "power",
-      "sch": [
-        76.2,
-        48.26
-      ],
       "source_note": "3V3 buck from diode-OR SYS_5V. Normal: Amiga power. Recovery: USB-C power. Verify minimum input after diode drop, inrush and USB recovery current."
     },
     {
@@ -835,11 +707,7 @@
         "1": "+1V1",
         "2": "VREG_LX"
       },
-      "sheet": "power",
-      "sch": [
-        180.34,
-        48.26
-      ],
+      "sheet": "controller",
       "source_note": "Use marked Abracon part. Pad 1 (dot) goes to output, pad 2 to LX; follow Raspberry Pi R4-S1 regulator placement."
     },
     {
@@ -856,10 +724,6 @@
         "2": "+3V3"
       },
       "sheet": "power",
-      "sch": [
-        111.76,
-        48.26
-      ],
       "source_note": ""
     },
     {
@@ -878,10 +742,6 @@
         "4": "GND"
       },
       "sheet": "controller",
-      "sch": [
-        182.88,
-        101.6
-      ],
       "source_note": "",
       "function": "RP2350 12MHz clock"
     },
@@ -900,11 +760,7 @@
         "3": "GND",
         "4": "GND"
       },
-      "sheet": "controller",
-      "sch": [
-        231.14,
-        157.48
-      ],
+      "sheet": "recovery",
       "source_note": "Side-actuated switch beside USB-C, accessible through case pinhole. USB connected: press/release enters ROM recovery. USB absent: normal reset."
     },
     {
@@ -921,10 +777,6 @@
         "2": "LED_A"
       },
       "sheet": "controller",
-      "sch": [
-        353.06,
-        76.2
-      ],
       "source_note": ""
     },
     {
@@ -940,11 +792,7 @@
         "1": "+3V3",
         "2": "VREG_AVDD"
       },
-      "sheet": "power",
-      "sch": [
-        233.68,
-        48.26
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -961,10 +809,6 @@
         "2": "XTAL_OUT"
       },
       "sheet": "controller",
-      "sch": [
-        152.4,
-        101.6
-      ],
       "source_note": ""
     },
     {
@@ -978,13 +822,9 @@
       "datasheet": "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html",
       "nets": {
         "1": "+3V3",
-        "2": "QSPI_CS"
+        "2": "/QSPI_CS"
       },
       "sheet": "controller",
-      "sch": [
-        157.48,
-        73.66
-      ],
       "source_note": ""
     },
     {
@@ -997,14 +837,10 @@
       "manufacturer": "UNI-ROYAL(\u539a\u58f0)",
       "datasheet": "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_1KR-1001-1_C11702.html",
       "nets": {
-        "1": "QSPI_CS",
+        "1": "/QSPI_CS",
         "2": "BOOTSEL"
       },
-      "sheet": "controller",
-      "sch": [
-        154.94,
-        157.48
-      ],
+      "sheet": "recovery",
       "source_note": ""
     },
     {
@@ -1017,14 +853,10 @@
       "manufacturer": "UNI-ROYAL(\u539a\u58f0)",
       "datasheet": "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_27R-27R0-1_C25100.html",
       "nets": {
-        "1": "USB_DM_MCU",
+        "1": "/USB_DM_MCU",
         "2": "USB_D-"
       },
-      "sheet": "controller",
-      "sch": [
-        157.48,
-        210.82
-      ],
+      "sheet": "usb",
       "source_note": ""
     },
     {
@@ -1037,14 +869,10 @@
       "manufacturer": "UNI-ROYAL(\u539a\u58f0)",
       "datasheet": "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_27R-27R0-1_C25100.html",
       "nets": {
-        "1": "USB_DP_MCU",
+        "1": "/USB_DP_MCU",
         "2": "USB_D+"
       },
-      "sheet": "controller",
-      "sch": [
-        205.74,
-        210.82
-      ],
+      "sheet": "usb",
       "source_note": ""
     },
     {
@@ -1061,10 +889,6 @@
         "2": "WL_DATA"
       },
       "sheet": "controller",
-      "sch": [
-        246.38,
-        104.14
-      ],
       "source_note": "Correct 470-ohm value for RM2 DOUT series combining resistor; C25118 was 47 ohms."
     },
     {
@@ -1081,10 +905,6 @@
         "2": "WL_DATA"
       },
       "sheet": "controller",
-      "sch": [
-        292.1,
-        104.14
-      ],
       "source_note": ""
     },
     {
@@ -1101,10 +921,6 @@
         "2": "LED_A"
       },
       "sheet": "controller",
-      "sch": [
-        353.06,
-        48.26
-      ],
       "source_note": ""
     },
     {
@@ -1118,13 +934,9 @@
       "datasheet": "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html",
       "nets": {
         "1": "+3V3",
-        "2": "RUN"
+        "2": "/RUN"
       },
-      "sheet": "controller",
-      "sch": [
-        231.14,
-        182.88
-      ],
+      "sheet": "recovery",
       "source_note": ""
     },
     {
@@ -1141,10 +953,6 @@
         "2": "GND"
       },
       "sheet": "controller",
-      "sch": [
-        246.38,
-        129.54
-      ],
       "source_note": ""
     },
     {
@@ -1160,11 +968,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        180.34,
-        73.66
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1180,11 +984,7 @@
         "1": "+1V1",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        205.74,
-        73.66
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1200,11 +1000,7 @@
         "1": "VREG_AVDD",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        233.68,
-        73.66
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1221,10 +1017,6 @@
         "2": "GND"
       },
       "sheet": "power",
-      "sch": [
-        53.34,
-        81.28
-      ],
       "source_note": ""
     },
     {
@@ -1241,10 +1033,6 @@
         "2": "GND"
       },
       "sheet": "power",
-      "sch": [
-        83.82,
-        81.28
-      ],
       "source_note": "0805 selected for DC-bias margin: pair approximately 29.8uF typical at 3.3V, versus 19.5uF for former 0603 pair. Verify regulator transients on hardware."
     },
     {
@@ -1261,10 +1049,6 @@
         "2": "GND"
       },
       "sheet": "power",
-      "sch": [
-        111.76,
-        81.28
-      ],
       "source_note": "0805 selected for DC-bias margin: pair approximately 29.8uF typical at 3.3V, versus 19.5uF for former 0603 pair. Verify regulator transients on hardware."
     },
     {
@@ -1281,10 +1065,6 @@
         "2": "BUCK_SW"
       },
       "sheet": "power",
-      "sch": [
-        137.16,
-        48.26
-      ],
       "source_note": ""
     },
     {
@@ -1300,11 +1080,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        30.48,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1320,11 +1096,7 @@
         "1": "+1V1",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        55.88,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1340,11 +1112,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        81.28,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1360,11 +1128,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        106.68,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1380,11 +1144,7 @@
         "1": "+1V1",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        132.08,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1400,11 +1160,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        157.48,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1420,11 +1176,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        182.88,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1440,11 +1192,7 @@
         "1": "+1V1",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        208.28,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1460,11 +1208,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        233.68,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1480,11 +1224,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        259.08,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1500,11 +1240,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        284.48,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1520,11 +1256,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        309.88,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1540,11 +1272,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        335.28,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1561,10 +1289,6 @@
         "2": "GND"
       },
       "sheet": "power",
-      "sch": [
-        335.28,
-        81.28
-      ],
       "source_note": ""
     },
     {
@@ -1580,11 +1304,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sheet": "power",
-      "sch": [
-        360.68,
-        152.4
-      ],
+      "sheet": "controller",
       "source_note": ""
     },
     {
@@ -1601,10 +1321,6 @@
         "2": "GND"
       },
       "sheet": "controller",
-      "sch": [
-        175.26,
-        127.0
-      ],
       "source_note": ""
     },
     {
@@ -1621,10 +1337,6 @@
         "2": "GND"
       },
       "sheet": "controller",
-      "sch": [
-        203.2,
-        127.0
-      ],
       "source_note": ""
     },
     {
@@ -1640,10 +1352,6 @@
         "1": "AMIGA_5V"
       },
       "sheet": "power",
-      "sch": [
-        30.48,
-        228.6
-      ],
       "source_note": "External input or converter output supply declaration."
     },
     {
@@ -1659,10 +1367,6 @@
         "1": "GND"
       },
       "sheet": "power",
-      "sch": [
-        71.12,
-        228.6
-      ],
       "source_note": "External input or converter output supply declaration."
     },
     {
@@ -1677,11 +1381,7 @@
       "nets": {
         "1": "USB_5V"
       },
-      "sheet": "power",
-      "sch": [
-        152.4,
-        228.6
-      ],
+      "sheet": "usb",
       "source_note": "External input or converter output supply declaration."
     },
     {
@@ -1697,10 +1397,6 @@
         "1": "+3V3"
       },
       "sheet": "power",
-      "sch": [
-        193.04,
-        228.6
-      ],
       "source_note": "External input or converter output supply declaration."
     },
     {
@@ -1715,11 +1411,7 @@
       "nets": {
         "1": "+1V1"
       },
-      "sheet": "power",
-      "sch": [
-        233.68,
-        228.6
-      ],
+      "sheet": "controller",
       "source_note": "External input or converter output supply declaration."
     },
     {
@@ -1735,10 +1427,6 @@
         "1": "USB_C_VBUS"
       },
       "sheet": "usb",
-      "sch": [
-        124.46,
-        180.34
-      ],
       "source_note": "External PC USB VBUS input."
     },
     {
@@ -1767,10 +1455,6 @@
         "4": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        76.2,
-        60.96
-      ],
       "source_note": "VBUS powers SYS_5V through D2 only; isolated from Amiga power and USB-A VBUS."
     },
     {
@@ -1789,16 +1473,12 @@
         "4": "USB_HOST_D-",
         "8": "USB_D+",
         "7": "USB_D-",
-        "9": "USB_HOST_SELECT",
+        "9": "/USB_HOST_SELECT",
         "10": "+3V3",
         "5": "GND",
         "6": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        233.68,
-        60.96
-      ],
       "source_note": ""
     },
     {
@@ -1815,11 +1495,7 @@
         "2": "GND",
         "3": "AMIGA_ISOLATE"
       },
-      "sheet": "control",
-      "sch": [
-        325.12,
-        60.96
-      ],
+      "sheet": "amiga_io",
       "source_note": "Enables the bus switches only with keyboard-port power present; Q3 overrides in recovery.",
       "function": "Amiga interface enable"
     },
@@ -1837,10 +1513,6 @@
         "2": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        43.18,
-        116.84
-      ],
       "source_note": "",
       "function": "USB-C CC1 pull-down"
     },
@@ -1858,10 +1530,6 @@
         "2": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        91.44,
-        116.84
-      ],
       "source_note": "",
       "function": "USB-C CC2 pull-down"
     },
@@ -1878,11 +1546,7 @@
         "1": "+3V3",
         "2": "AMIGA_ISOLATE"
       },
-      "sheet": "control",
-      "sch": [
-        365.76,
-        60.96
-      ],
+      "sheet": "amiga_io",
       "source_note": ""
     },
     {
@@ -1898,11 +1562,7 @@
         "1": "USB_C_VBUS",
         "2": "GND"
       },
-      "sheet": "control",
-      "sch": [
-        30.48,
-        195.58
-      ],
+      "sheet": "usb",
       "source_note": ""
     },
     {
@@ -1918,11 +1578,7 @@
         "1": "USB_PRESENT",
         "2": "RECOVERY_CLR"
       },
-      "sheet": "control",
-      "sch": [
-        99.06,
-        200.66
-      ],
+      "sheet": "recovery",
       "source_note": ""
     },
     {
@@ -1939,10 +1595,6 @@
         "2": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        304.8,
-        60.96
-      ],
       "source_note": ""
     },
     {
@@ -1959,10 +1611,6 @@
         "2": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        91.44,
-        180.34
-      ],
       "source_note": ""
     },
     {
@@ -1975,15 +1623,11 @@
       "manufacturer": "Alpha & Omega Semiconductor",
       "datasheet": "https://www.lcsc.com/product-detail/C20917.html",
       "nets": {
-        "1": "RECOVERY_Q",
+        "1": "/RECOVERY_Q",
         "2": "GND",
         "3": "BOOTSEL"
       },
-      "sheet": "controller",
-      "sch": [
-        180.34,
-        157.48
-      ],
+      "sheet": "recovery",
       "source_note": "3.3V-driven MOSFET has specified RDS(on) at 2.5V; latches QSPI CS low through R6 for hardware ROM entry.",
       "function": "BOOTSEL"
     },
@@ -1997,14 +1641,10 @@
       "manufacturer": "JSCJ",
       "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/5cc14f52f3174540b8df7dfbd09f2c79.pdf?productCode=C131469",
       "nets": {
-        "1": "RUN",
+        "1": "/RUN",
         "2": "USB_HOST_ENABLE"
       },
-      "sheet": "control",
-      "sch": [
-        228.6,
-        111.76
-      ],
+      "sheet": "usb",
       "source_note": "Anode USB_HOST_ENABLE, cathode RUN. VF <= 0.24V at 0.1mA and 25C; ON VIL max 0.5V. R20 limits clamp current below 35uA. Verify cold-temperature margin on prototype."
     },
     {
@@ -2030,10 +1670,6 @@
         "17": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        294.64,
-        152.4
-      ],
       "source_note": "CH334P 4-port hub; downstream ports 3/4 unused. External 3V3 feeds V5 and VDD33 per WCH application guide; reset and PGANG left open."
     },
     {
@@ -2052,10 +1688,6 @@
         "4": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        350.52,
-        152.4
-      ],
       "source_note": "External crystal, hub internal load capacitors. Check effective crystal load against WCH oscillator specification.",
       "function": "USB hub 12MHz clock"
     },
@@ -2073,10 +1705,6 @@
         "2": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        281.94,
-        205.74
-      ],
       "source_note": "",
       "function": "USB hub decoupling"
     },
@@ -2094,10 +1722,6 @@
         "2": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        330.2,
-        205.74
-      ],
       "source_note": "",
       "function": "USB hub bulk decoupling"
     },
@@ -2113,11 +1737,7 @@
       "nets": {
         "1": "VREG_AVDD"
       },
-      "sheet": "power",
-      "sch": [
-        274.32,
-        228.6
-      ],
+      "sheet": "controller",
       "source_note": "Isolated power OR rail driven through D1/D2."
     },
     {
@@ -2135,10 +1755,6 @@
         "3": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        45.72,
-        180.34
-      ],
       "source_note": "Ground-referenced 0.7pF USB ESD array; no supply clamp or unpowered-rail backfeed. Pin 1 D+, 2 D-, 3 GND verified against TI Rev G."
     },
     {
@@ -2156,10 +1772,6 @@
         "3": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        93.98,
-        180.34
-      ],
       "source_note": "Ground-referenced 0.7pF USB ESD array; no supply clamp or unpowered-rail backfeed. Pin 1 D+, 2 D-, 3 GND verified against TI Rev G."
     },
     {
@@ -2177,10 +1789,6 @@
         "3": "GND"
       },
       "sheet": "usb",
-      "sch": [
-        358.14,
-        60.96
-      ],
       "source_note": "Ground-referenced 0.7pF USB ESD array; no supply clamp or unpowered-rail backfeed. Pin 1 D+, 2 D-, 3 GND verified against TI Rev G."
     },
     {
@@ -2193,15 +1801,11 @@
       "datasheet": "https://www.lcsc.com/product-detail/C20917.html",
       "value": "AO3400A",
       "nets": {
-        "1": "RECOVERY_Q",
+        "1": "/RECOVERY_Q",
         "2": "GND",
         "3": "AMIGA_ENABLE_GATE"
       },
-      "sch": [
-        325.12,
-        104.14
-      ],
-      "sheet": "control",
+      "sheet": "amiga_io",
       "source_note": "",
       "function": "Recovery isolation"
     },
@@ -2215,14 +1819,10 @@
       "datasheet": "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_100KR-1003-1_C25741.html",
       "value": "100k",
       "nets": {
-        "1": "USB_HOST_SELECT",
+        "1": "/USB_HOST_SELECT",
         "2": "USB_HOST_ENABLE"
       },
-      "sch": [
-        190.5,
-        111.76
-      ],
-      "sheet": "control",
+      "sheet": "usb",
       "source_note": "100k limits reset-clamp current below 35uA; TPS22918 ON input leakage leaves ample enable voltage."
     },
     {
@@ -2238,11 +1838,7 @@
         "1": "AMIGA_5V",
         "2": "AMIGA_ENABLE_GATE"
       },
-      "sch": [
-        287.02,
-        60.96
-      ],
-      "sheet": "control",
+      "sheet": "amiga_io",
       "source_note": ""
     },
     {
@@ -2258,11 +1854,7 @@
         "1": "AMIGA_ENABLE_GATE",
         "2": "GND"
       },
-      "sch": [
-        287.02,
-        104.14
-      ],
-      "sheet": "control",
+      "sheet": "amiga_io",
       "source_note": ""
     },
     {
@@ -2278,11 +1870,7 @@
         "1": "USB_C_VBUS",
         "2": "POWER_PRIORITY"
       },
-      "sch": [
-        30.48,
-        60.96
-      ],
-      "sheet": "control",
+      "sheet": "power",
       "source_note": ""
     },
     {
@@ -2298,11 +1886,7 @@
         "1": "POWER_PRIORITY",
         "2": "GND"
       },
-      "sch": [
-        30.48,
-        96.52
-      ],
-      "sheet": "control",
+      "sheet": "power",
       "source_note": ""
     },
     {
@@ -2319,8 +1903,8 @@
         "2": "GND",
         "3": "GND",
         "4": "RECOVERY_N",
-        "5": "RECOVERY_Q",
-        "6": "USB_HOST_SELECT",
+        "5": "/RECOVERY_Q",
+        "6": "/USB_HOST_SELECT",
         "7": "GND",
         "10": "+3V3",
         "11": "GND",
@@ -2328,11 +1912,7 @@
         "13": "+3V3",
         "14": "+3V3"
       },
-      "sch": [
-        177.8,
-        187.96
-      ],
-      "sheet": "control",
+      "sheet": "recovery",
       "source_note": "USB absent clears latch; only RECOVERY_N presets it. Supervisor RUN output does not request recovery. Both asynchronous inputs may assert while button holds supervisor reset."
     },
     {
@@ -2353,11 +1933,7 @@
         "6": "AMIGA_5V",
         "7": "SYS_5V"
       },
-      "sch": [
-        88.9,
-        60.96
-      ],
-      "sheet": "control",
+      "sheet": "power",
       "source_note": "USB-C priority, keyboard connector fallback; 30k/10k sets nominal 4.0V switching threshold. Reverse-current blocking; no guaranteed 100mA input current limit."
     },
     {
@@ -2376,33 +1952,25 @@
         "4": "HOST_SLEW",
         "6": "HOST_POWER_RAW"
       },
-      "sch": [
-        208.28,
-        60.96
-      ],
-      "sheet": "control",
+      "sheet": "usb",
       "source_note": "CT=10nF gives about 26.6ms typical rise; host bulk and peripherals disconnected during recovery. QOD open. Shared 500mA PTC remains downstream."
     },
     {
       "ref": "U12",
-      "lcsc": "C7836",
+      "lcsc": "C6076",
       "symbol": "SN74LVC1G17DBVR",
       "footprint": "lcsc:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
-      "mpn": "SN74LVC1G17DBVR",
-      "manufacturer": "Texas Instruments",
-      "datasheet": "https://www.lcsc.com/product-detail/C7836.html",
-      "value": "SN74LVC1G17DBVR / VBUS sense",
+      "mpn": "74LVC1G17GV,125",
+      "manufacturer": "Nexperia",
+      "datasheet": "https://assets.nexperia.com/documents/data-sheet/74LVC1G17.pdf",
+      "value": "74LVC1G17GV / VBUS sense",
       "nets": {
         "2": "USB_C_VBUS",
         "3": "GND",
         "4": "USB_PRESENT",
         "5": "+3V3"
       },
-      "sch": [
-        60.96,
-        165.1
-      ],
-      "sheet": "control",
+      "sheet": "recovery",
       "source_note": "5.5V-tolerant Schmitt input and Ioff avoid back-powering 3V3; full-swing output gives reliable recovery clear without diode-threshold assumptions."
     },
     {
@@ -2418,11 +1986,7 @@
         "1": "RECOVERY_CLR",
         "2": "GND"
       },
-      "sch": [
-        132.08,
-        226.06
-      ],
-      "sheet": "control",
+      "sheet": "recovery",
       "source_note": ""
     },
     {
@@ -2438,11 +2002,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sch": [
-        226.06,
-        226.06
-      ],
-      "sheet": "control",
+      "sheet": "recovery",
       "source_note": ""
     },
     {
@@ -2458,11 +2018,7 @@
         "1": "USB_C_VBUS",
         "2": "GND"
       },
-      "sch": [
-        66.04,
-        111.76
-      ],
-      "sheet": "control",
+      "sheet": "power",
       "source_note": ""
     },
     {
@@ -2478,11 +2034,7 @@
         "1": "AMIGA_5V",
         "2": "GND"
       },
-      "sch": [
-        109.22,
-        111.76
-      ],
-      "sheet": "control",
+      "sheet": "power",
       "source_note": ""
     },
     {
@@ -2498,11 +2050,7 @@
         "1": "HOST_SLEW",
         "2": "GND"
       },
-      "sch": [
-        248.92,
-        60.96
-      ],
-      "sheet": "control",
+      "sheet": "usb",
       "source_note": ""
     },
     {
@@ -2518,11 +2066,7 @@
         "1": "SYS_5V",
         "2": "GND"
       },
-      "sch": [
-        165.1,
-        60.96
-      ],
-      "sheet": "control",
+      "sheet": "usb",
       "source_note": ""
     },
     {
@@ -2538,34 +2082,26 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sch": [
-        60.96,
-        226.06
-      ],
-      "sheet": "control",
+      "sheet": "recovery",
       "source_note": ""
     },
     {
       "ref": "U13",
-      "value": "TPS3808G33DBVR",
-      "lcsc": "C43698",
+      "value": "TPS3808G33DBVT",
+      "lcsc": "C702174",
       "symbol": "TPS3808G33DBVR",
       "footprint": "r7:SOT-23-6",
-      "mpn": "TPS3808G33DBVR",
+      "mpn": "TPS3808G33DBVT",
       "manufacturer": "Texas Instruments",
       "datasheet": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
       "nets": {
-        "1": "RUN",
+        "1": "/RUN",
         "2": "GND",
         "3": "RECOVERY_N",
         "5": "+3V3",
         "6": "+3V3"
       },
-      "sheet": "controller",
-      "sch": [
-        292.1,
-        190.5
-      ],
+      "sheet": "recovery",
       "source_note": "3.07V supervisor; CT intentionally open for 20ms typical delayed release. RESET open drain; R12 pulls RUN high. MR is independent of RUN/recovery latch preset.",
       "function": "Flash power-on reset"
     },
@@ -2582,11 +2118,7 @@
         "1": "+3V3",
         "2": "RECOVERY_N"
       },
-      "sheet": "controller",
-      "sch": [
-        231.14,
-        208.28
-      ],
+      "sheet": "recovery",
       "source_note": "",
       "function": "Recovery button pull-up"
     },
@@ -2603,11 +2135,7 @@
         "1": "+3V3",
         "2": "GND"
       },
-      "sch": [
-        350.52,
-        190.5
-      ],
-      "sheet": "controller",
+      "sheet": "recovery",
       "source_note": "",
       "function": "Supervisor bypass"
     },
@@ -2631,10 +2159,6 @@
         "7": "GND"
       },
       "sheet": "controller",
-      "sch": [
-        76.2,
-        195.58
-      ],
       "source_note": "C is common; 1=CCW, 2=CW, T=push. External 10k pull-ups; firmware debounce required. Ground mechanical anchors. Imported footprint corrected to 1x1.6mm contact lands and unplated locator holes.",
       "function": "OLED menu navigation"
     },
@@ -2652,10 +2176,6 @@
         "2": "MENU_LEFT_N"
       },
       "sheet": "controller",
-      "sch": [
-        30.48,
-        154.94
-      ],
       "source_note": "",
       "function": "Menu contact pull-up"
     },
@@ -2673,10 +2193,6 @@
         "2": "MENU_RIGHT_N"
       },
       "sheet": "controller",
-      "sch": [
-        71.12,
-        154.94
-      ],
       "source_note": "",
       "function": "Menu contact pull-up"
     },
@@ -2694,10 +2210,6 @@
         "2": "MENU_PUSH_N"
       },
       "sheet": "controller",
-      "sch": [
-        111.76,
-        154.94
-      ],
       "source_note": "",
       "function": "Menu contact pull-up"
     }

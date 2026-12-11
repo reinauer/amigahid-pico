@@ -10,8 +10,8 @@ import pcbnew
 root = Path(__file__).resolve().parents[1]
 parts = {p['ref']: p for p in json.loads((root / 'circuit.json').read_text())['parts']}
 expected = {
-    'U13': {'1': 'RUN', '2': 'GND', '3': 'RECOVERY_N', '5': '+3V3', '6': '+3V3'},
-    'R12': {'1': '+3V3', '2': 'RUN'},
+    'U13': {'1': '/RUN', '2': 'GND', '3': 'RECOVERY_N', '5': '+3V3', '6': '+3V3'},
+    'R12': {'1': '+3V3', '2': '/RUN'},
     'R26': {'1': '+3V3', '2': 'RECOVERY_N'},
     'C41': {'1': '+3V3', '2': 'GND'},
 }
@@ -35,7 +35,7 @@ assert not any(t.GetNetCode() == ct.GetNetCode() for t in board.GetTracks())
 for ref, pin in [('SW1', '1'), ('U9', '4')]:
     assert parts[ref]['nets'][pin] == 'RECOVERY_N'
     assert next(p for p in fps[ref].Pads() if p.GetNumber() == pin).GetNetname() == 'RECOVERY_N'
-assert parts['U1']['nets']['26'] == 'RUN'
-assert parts['D2']['nets']['1'] == 'RUN'
-assert not any(p.GetNetname() == 'RUN' for p in fps['U9'].Pads())
+assert parts['U1']['nets']['26'] == '/RUN'
+assert parts['D2']['nets']['1'] == '/RUN'
+assert not any(p.GetNetname() == '/RUN' for p in fps['U9'].Pads())
 print('PASS: supervisor pinout, open CT, RUN pull-up and independent recovery request')

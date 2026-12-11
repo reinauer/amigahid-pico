@@ -2,7 +2,7 @@
 """One-time migration of the preserved r6 circuit into the r7 design manifest.
 
 Run only when deliberately starting the r7 migration again. Subsequent edits
-belong in circuit.json; build_schematic.py does not depend on the r6 directory.
+belong in circuit.json; the schematic does not depend on the r6 directory.
 """
 import copy
 import csv
