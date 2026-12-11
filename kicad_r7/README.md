@@ -28,7 +28,13 @@ Mini-DIN pin 4 remains a 5 V power input. The TPS2116 automatically gives
 USB-C priority and falls back to the keyboard supply when USB-C is removed.
 It has reverse-current blocking, so the two supplies are not directly joined.
 See the [TPS2116 datasheet](https://www.ti.com/lit/ds/symlink/tps2116.pdf).
-The DE9 5 V pins remain unconnected. No power-selection jumper is needed.
+DE9 pin 7 (+5 V) on each joystick port also feeds `AMIGA_5V` through a B5819W
+Schottky (D7/D8), so a setup with only joystick cables still powers the board and
+enables the Amiga signal switches. The diodes block back-feed into the DE9 pins;
+with the keyboard cable connected, mini-DIN pin 4 remains the direct source.
+Joystick-only `AMIGA_5V` sits one Schottky drop lower (about 4.6 V). The same
+current caution applies: measure before relying on any Amiga port for the radio
+or USB peripherals. No power-selection jumper is needed.
 
 The [A4000 user guide, appendix B-8](https://device.report/m/e9fdb1a480863f0ee437f3aaf1a4cf073445989ed93d380fc9f8956629044f95.pdf#page=85)
 rates keyboard power at **100 mA**. The user's current revision operates from

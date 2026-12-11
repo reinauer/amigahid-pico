@@ -33,7 +33,7 @@
 		)
 		(uuid "1d2506ae-1933-59ea-a611-08682f232bd9")
 	)
-	(text "Mini-DIN: A4000 keyboard protocol; DE9 pin 7 is NC on both ports."
+	(text "Mini-DIN: A4000 keyboard protocol. DE9 pin 7 also feeds AMIGA_5V (Schottky D7 / D8)."
 		(exclude_from_sim no)
 		(at 25.4 240.05 0)
 		(effects

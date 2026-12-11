@@ -379,6 +379,15 @@
         "SW2"
       ],
       "note": "Actuator points toward KiCad +Y at board rotation 180 deg. Verify factory preview and actual tape orientation before ordering."
+    },
+    "C8598": {
+      "offset_deg": 0,
+      "footprint": "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1",
+      "refs": [
+        "D7",
+        "D8"
+      ],
+      "note": "Same LCSC/EasyEDA SOD-123 source as D2 (pad 1 = cathode, AMIGA_5V). Offset 0 assumed; not yet checked against the JLC placement preview."
     }
   }
 }

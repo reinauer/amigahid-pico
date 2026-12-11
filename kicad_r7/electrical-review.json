@@ -2,7 +2,7 @@
   "date": "2026-10-14",
   "scope": "Datasheet, connectivity, layout and nominal mechanical review for a first prototype. No physical board measurements or USB/RF certification.",
   "power": {
-    "keyboard": "Mini-DIN pin 4 remains an input. TPS2116 selects it when USB-C is absent. DE9 pin 7 supplies are not connected together or used as inputs.",
+    "keyboard": "Mini-DIN pin 4 remains an input. TPS2116 selects it when USB-C is absent. DE9 pin 7 on each port feeds AMIGA_5V through a B5819W Schottky (D7/D8), so joystick-only setups also power the board; the diodes block back-feed into the DE9 pins. With the keyboard connected, pin 4 is the direct, no-drop source; joystick-only AMIGA_5V is about one Schottky drop (~0.3-0.45V) lower.",
     "usb_priority": "USB-C is VIN1; keyboard is VIN2. MODE follows VIN1. 30k/10k PR1 divider gives nominal 4.0V priority threshold, approximately 3.63-4.39V with datasheet reference and resistor tolerances. Reverse-current blocking separates sources.",
     "takeover_limit": "Source takeover is automatic, but arbitrary supply droop and cable impedance can still reset the board. Do not promise interruption-free operation until measured.",
     "usb_power_policy": "No PD negotiation or Type-C current-advertisement detection. Use an adequately rated 5V supply for normal operation; >=1A is the prototype test recommendation. Hold RECOVERY before connecting a PC to avoid starting the normal host/peripheral load on an unconfigured USB port.",
@@ -10,7 +10,7 @@
     "host_branch": "TPS22918 disconnects host load and 220uF reservoir during recovery. CT=10nF gives approximately 26.55ms 10-90% rise at 5V and 33mA typical capacitor charging current, excluding peripherals and tolerances. The shared 500mA-hold PTC is not a precise electronic current limit.",
     "host_voltage_margin": "MF-NSMF050-2 specifies 0.70 ohm maximum post-trip resistance at its stated test conditions: 0.35V loss at 0.5A before switches, copper and connectors. Two ports are not each guaranteed 500mA. Verify USB-A voltage at intended load, source minimum, cable resistance and temperature; reduce allowed load if necessary.",
     "direct_usb_capacitance": "4.7uF plus 100nF directly on VBUS. Other bulk capacitance is behind power switches. Soft-start is not proof of USB inrush compliance.",
-    "isolation": "Q1 enables U2/U3 only when keyboard power is present. Q3 overrides this in recovery. Bus-switch Ioff behavior prevents signal back-powering when 3V3 is absent. Confirm connector leakage on hardware."
+    "isolation": "Q1 enables U2/U3 only when AMIGA_5V is present (keyboard pin 4 or either DE9 pin 7). Q3 overrides this in recovery. Bus-switch Ioff behavior prevents signal back-powering when 3V3 is absent. Confirm connector leakage on hardware."
   },
   "recovery": {
     "cold_entry": "Hold the external RECOVERY button while connecting USB-C, wait >=0.1s, then release. Works without Amiga power or valid application firmware, with normal RP2350 OTP configuration.",
@@ -31,7 +31,7 @@
     "Inspect assembly orientation and resistance to ground before power. Use current-limited bench supply first; measure SYS_5V, 3V3, 1V1 and regulator startup without USB peripherals.",
     "With Amiga disconnected and application flash erased/invalid, hold RECOVERY, attach PC USB-C, release after 0.1s. Confirm ROM drive, successful flash and repeatability across slow/fast ramps and button bounce.",
     "Scope RUN, RECOVERY_CLR, BOOTSEL, USB_HOST_ENABLE and host VBUS during cold and warm recovery. Confirm host power is held off and startup current stays within the service-port budget.",
-    "Test keyboard-only, USB-only and both supplies; connect/remove either source and measure reverse current into the inactive connector and signal leakage with Amiga off. Record resets during takeover.",
+    "Test keyboard-only, joystick-only (each DE9 port), USB-only and combined supplies; measure AMIGA_5V and diode drop at load in joystick-only mode; connect/remove either source and measure reverse current into the inactive connector and signal leakage with Amiga off. Record resets during takeover.",
     "Measure idle, radio peak and display current. Establish a permitted keyboard-only peripheral budget from the actual Amiga and cable before enabling radio or two devices.",
     "At intended USB-A loads, measure VBUS droop and hot-plug behavior, including 220uF charging, PTC voltage loss and temperature. Do not infer 500mA per port from the shared fuse.",
     "Build r7 firmware with the new GPIO map, RM2 control and USB hub support. Implement/test SH1106 addressing if still absent. Verify two USB HID devices, both DE9 ports and mini-DIN keyboard.",

@@ -1325,7 +1325,7 @@
 		)
 		(uuid "bcc0d797-fd72-5537-9b75-b8ee330da6be")
 	)
-	(text "Mini-DIN pin 4 (AMIGA_5V) is the fallback input; reverse current is blocked."
+	(text "AMIGA_5V (mini-DIN pin 4, or DE9 pin 7 via D7 / D8) is the fallback input; reverse current is blocked."
 		(exclude_from_sim no)
 		(at 30.48 116.84 0)
 		(effects

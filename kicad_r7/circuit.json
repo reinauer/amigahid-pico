@@ -322,7 +322,8 @@
         "4": "P1_RIGHT",
         "1": "P1_UP",
         "8": "GND",
-        "SH": "GND"
+        "SH": "GND",
+        "7": "JOY1_5V"
       },
       "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
@@ -345,7 +346,8 @@
         "4": "P2_RIGHT",
         "1": "P2_UP",
         "8": "GND",
-        "SH": "GND"
+        "SH": "GND",
+        "7": "JOY2_5V"
       },
       "sheet": "amiga_io",
       "source_note": "Retained r6 electrical function; LCSC package reviewed for r7."
@@ -2212,6 +2214,38 @@
       "sheet": "controller",
       "source_note": "",
       "function": "Menu contact pull-up"
+    },
+    {
+      "ref": "D7",
+      "value": "B5819W / DE9 5 V",
+      "lcsc": "C8598",
+      "symbol": "B5819W_C8598",
+      "footprint": "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1",
+      "mpn": "B5819W SL",
+      "manufacturer": "CJ(\u6c5f\u82cf\u957f\u7535/\u957f\u6676)",
+      "datasheet": "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html",
+      "nets": {
+        "1": "AMIGA_5V",
+        "2": "JOY1_5V"
+      },
+      "sheet": "amiga_io",
+      "source_note": "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source."
+    },
+    {
+      "ref": "D8",
+      "value": "B5819W / DE9 5 V",
+      "lcsc": "C8598",
+      "symbol": "B5819W_C8598",
+      "footprint": "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1",
+      "mpn": "B5819W SL",
+      "manufacturer": "CJ(\u6c5f\u82cf\u957f\u7535/\u957f\u6676)",
+      "datasheet": "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html",
+      "nets": {
+        "1": "AMIGA_5V",
+        "2": "JOY2_5V"
+      },
+      "sheet": "amiga_io",
+      "source_note": "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source."
     }
   ],
   "catalog": {

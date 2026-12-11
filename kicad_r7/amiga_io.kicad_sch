@@ -11,6 +11,7 @@
 		(company "AmigaHID")
 	)
 	(lib_symbols
+		(symbol "r7:B5819W_C8598" (in_bom yes) (on_board yes) (property "Reference" "D" (id 0) (at 0 5.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "B5819W_C8598" (id 1) (at 0 -5.08 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1" (id 2) (at 0 -7.62 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (id 3) (at 0 -10.16 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "CJ(江苏长电/长晶)" (id 4) (at 0 -12.70 0) (effects (font (size 1.27 1.27)) hide)) (property "MPN" "B5819W SL" (id 5) (at 0 -15.24 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC Part" "C8598" (id 6) (at 0 -17.78 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "Schottky Barrier Diodes (SBD)" (id 8) (at 0 -20.32 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "B5819W SL" (id 9) (at 0 -22.86 0) (effects (font (size 1.27 1.27)) hide)) (symbol "B5819W_C8598_0_1" (polyline (pts (xy 1.27 1.52) (xy -1.27 -0.00) (xy 1.27 -1.52) (xy 1.27 1.52)) (stroke (width 0) (type default)) (fill (type background))) (polyline (pts (xy -0.51 -1.78) (xy -0.51 -2.29) (xy -1.27 -2.29) (xy -1.27 1.02) (xy -1.27 1.78) (xy -2.03 1.78) (xy -2.03 1.27)) (stroke (width 0) (type default)) (fill (type none))) (pin passive line (at -5.08 -0.00 0) (length 3.81) (name "-" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 5.08 -0.00 180) (length 3.81) (name "+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))))
 		(symbol "r7:AO3400A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2181,7 +2182,7 @@
 		)
 		(uuid "196e049c-aa1a-5b9b-aac8-ea52acda4163")
 	)
-	(text "DE9 pin 7 (+5 V) is not connected on either port; mini-DIN pin 4 is the keyboard 5 V input."
+	(text "DE9 pin 7 (+5 V) feeds AMIGA_5V through Schottky D7 / D8; mini-DIN pin 4 feeds it directly."
 		(exclude_from_sim no)
 		(at 200.66 228.6 0)
 		(effects
@@ -2272,7 +2273,7 @@
 		)
 		(uuid "78de09db-14f1-58b6-9cfa-dab44e05328a")
 	)
-	(text "Keyboard 5 V bulk"
+	(text "AMIGA_5V bulk"
 		(exclude_from_sim no)
 		(at 337.82 194.31 0)
 		(effects
@@ -2531,20 +2532,12 @@
 		(uuid "5cc32055-7138-5dd0-9cc8-f02f89477e6e")
 	)
 	(no_connect
-		(at 299.72 165.1)
-		(uuid "6dad8c7c-9dc9-54d8-ab14-0013671f8fbc")
-	)
-	(no_connect
 		(at 299.72 78.74)
 		(uuid "bbcb8e9e-63bf-58b6-a19d-41834cd2fdd3")
 	)
 	(no_connect
 		(at 299.72 68.58)
 		(uuid "ca30defb-bfc3-59f3-a944-8cb6ec54fba0")
-	)
-	(no_connect
-		(at 299.72 116.84)
-		(uuid "eeaedc9c-258c-5ec9-86d0-32e689dcfa47")
 	)
 	(no_connect
 		(at 142.24 137.16)
@@ -11463,4 +11456,22 @@
 			)
 		)
 	)
+	(wire (pts (xy 299.72 116.84) (xy 297.18 116.84)) (stroke (width 0) (type default)) (uuid "31172ef3-494d-5346-9424-12e4a558117f"))
+	(global_label "JOY1_5V" (shape passive) (at 297.18 116.84 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f29c08f5-4e43-5a93-a270-d19f3d014781") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 297.18 116.84 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 299.72 165.1) (xy 297.18 165.1)) (stroke (width 0) (type default)) (uuid "ba3acc6f-a3fd-5c2b-8140-ff2737071d48"))
+	(global_label "JOY2_5V" (shape passive) (at 297.18 165.1 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "09ff129d-4e82-5aba-916b-59b393fe1459") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 297.18 165.1 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(text "Amiga 5 V sources" (exclude_from_sim no) (at 200.66 172.72 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left bottom)) (uuid "c7c0c60d-89a6-54cc-987c-3d81ed9d35bb"))
+	(global_label "JOY1_5V" (shape passive) (at 210.82 182.88 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f8203007-5cf7-5dd4-bbfc-713500e13721") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 210.82 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 210.82 182.88) (xy 215.9 182.88)) (stroke (width 0) (type default)) (uuid "4152cc84-b944-52fb-bf07-168ee5d2e037"))
+	(symbol (lib_id "r7:B5819W_C8598") (at 220.98 182.88 180) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "dfa54067-a6a9-56c4-947c-b759bfbcd627") (property "Reference" "D7" (at 220.98 179.58 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "B5819W / DE9 5 V" (at 220.98 186.18 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "LCSC Part #" "C8598" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "MPN" "B5819W SL" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Manufacturer" "CJ(江苏长电/长晶)" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Source" "https://www.lcsc.com/product-detail/C8598.html" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Sourcing note" "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source." (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Function" "" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "0" (at 220.98 182.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "fa586052-09e6-5b57-bda0-49f517f6b7e7")) (pin "2" (uuid "3db0ddc2-2c06-5cc0-a805-2b08140a5645")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "D7") (unit 1)))))
+	(global_label "JOY2_5V" (shape passive) (at 210.82 193.04 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "905ad804-f5f5-5b47-b2cb-b39a8e5cead9") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 210.82 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 210.82 193.04) (xy 215.9 193.04)) (stroke (width 0) (type default)) (uuid "38a288c0-678a-56ea-88a4-900d50d9f935"))
+	(symbol (lib_id "r7:B5819W_C8598") (at 220.98 193.04 180) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9014ea34-16c4-560e-b469-9994d1d80a67") (property "Reference" "D8" (at 220.98 189.74 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "B5819W / DE9 5 V" (at 220.98 196.34 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "lcsc:SOD-123_L2.7-W1.6-LS3.7-RD-1" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_B5819W-SL_C8598.html" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "LCSC Part #" "C8598" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "MPN" "B5819W SL" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Manufacturer" "CJ(江苏长电/长晶)" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Source" "https://www.lcsc.com/product-detail/C8598.html" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Sourcing note" "Joystick-port 5 V into AMIGA_5V. Anode JOYn_5V (DE9 pin 7), cathode AMIGA_5V. Blocks back-feed into the DE9 pin; keyboard pin 4 stays the direct (no-drop) source." (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Function" "" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "FT Rotation Offset" "0" (at 220.98 193.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "63101d90-7cfb-5422-a8c1-becbcca50556")) (pin "2" (uuid "338ed160-d446-5be9-966b-0b36170e37d3")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "D8") (unit 1)))))
+	(wire (pts (xy 226.06 182.88) (xy 236.22 182.88)) (stroke (width 0) (type default)) (uuid "3196374c-6cdf-5c29-9263-10ea826cc706"))
+	(wire (pts (xy 226.06 193.04) (xy 236.22 193.04)) (stroke (width 0) (type default)) (uuid "b761a5f3-864b-52d7-afdf-0c7d539f1ec8"))
+	(wire (pts (xy 236.22 193.04) (xy 236.22 177.8)) (stroke (width 0) (type default)) (uuid "8a02ff2c-da4e-5c4a-83e0-b82a561ae70f"))
+	(junction (at 236.22 182.88) (diameter 0) (color 0 0 0 0) (uuid "7f89463a-fd68-5480-8da3-6bbc1326a3dd"))
+	(symbol (lib_id "r7:PWR_RAIL") (at 236.22 177.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "67f5311b-3b0c-50f4-ba0f-7524cdc5c114") (property "Reference" "#PWR130" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Value" "AMIGA_5V" (at 236.22 173.99 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(property "Description" "" (at 236.22 177.8 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))(pin "1" (uuid "3a1ec914-59d5-59c0-a0a0-ec1fbad2bf1c")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/2aea3dab-5b50-5a48-8c3c-af45ea3ac90d" (reference "#PWR130") (unit 1)))))
+	(text "Keyboard pin 4 feeds AMIGA_5V directly; D7 / D8 add DE9 pin 7, so joystick-only" (exclude_from_sim no) (at 200.66 203.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0c586125-838f-56ba-8321-53700b02e786"))
+	(text "setups power the board and enable the bus switches (Q1). Joystick-only: about 4.6 V." (exclude_from_sim no) (at 200.66 208.28 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1cc07c18-d687-5c1c-b9ae-49b978cdd4b2"))
 )
