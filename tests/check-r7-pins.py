@@ -13,7 +13,7 @@ sys.path.insert(0, str(root / 'kicad_r7/scripts'))
 from sexpr import parse, children, get
 
 parts = {c['ref']: c for c in json.loads((root / 'kicad_r7/circuit.json').read_text())['parts']}
-symbols = children(parse((root / 'kicad_r7/r7.kicad_sym').read_text()), 'symbol')
+symbols = children(parse((root / 'kicad_r7/amigahid.kicad_sym').read_text()), 'symbol')
 chip = next(s for s in symbols if s[1] == parts['U1']['symbol'])
 pins = {}
 for unit in children(chip, 'symbol'):

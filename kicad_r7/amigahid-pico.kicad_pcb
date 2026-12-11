@@ -3256,7 +3256,7 @@
 			)
 		)
 	)
-	(footprint "r7:MountingHole_3.2mm_M3"
+	(footprint "amigahid:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
 		(uuid "114045a2-9917-4ba7-900d-31f0f08239cb")
 		(at 50.25 45.9)
@@ -5357,7 +5357,7 @@
 			)
 		)
 	)
-	(footprint "r7:MountingHole_3.2mm_M3"
+	(footprint "amigahid:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
 		(uuid "235d4bb8-089c-46ba-8a1c-1cf9486f3bd0")
 		(at 19.75 17.3)
@@ -6776,7 +6776,7 @@
 			)
 		)
 	)
-	(footprint "r7:UART_SWD_TestPads"
+	(footprint "amigahid:UART_SWD_TestPads"
 		(layer "F.Cu")
 		(uuid "2b2a9f7a-aae9-4d24-9515-497dc394b06f")
 		(at 4.5 22 90)
@@ -7272,7 +7272,7 @@
 			)
 		)
 	)
-	(footprint "r7:MountingHole_3.2mm_M3"
+	(footprint "amigahid:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
 		(uuid "2d5498e5-bb07-4946-80d6-0ff372cce399")
 		(at 50.25 17.3)
@@ -8787,7 +8787,7 @@
 			)
 		)
 	)
-	(footprint "r7:SOT-23-6"
+	(footprint "amigahid:SOT-23-6"
 		(layer "F.Cu")
 		(uuid "35d1a206-ceda-4e14-a537-03bb328bed3c")
 		(at 20 54)
@@ -20280,7 +20280,7 @@
 			)
 		)
 	)
-	(footprint "r7:MountingHole_3.2mm_M3"
+	(footprint "amigahid:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
 		(uuid "8c058279-7875-409d-b914-1584dd3f1198")
 		(at 19.75 45.9)
@@ -27247,7 +27247,7 @@
 			)
 		)
 	)
-	(footprint "r7:SLLB510100"
+	(footprint "amigahid:SLLB510100"
 		(layer "F.Cu")
 		(uuid "b1ea1a3f-2995-41b5-994c-22b9816239c2")
 		(at 35 55.4976 180)

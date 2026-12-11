@@ -11,8 +11,8 @@
 		(company "AmigaHID")
 	)
 	(lib_symbols
-		(symbol "r7:AP63200WU-7" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 5.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "AP63200WU-7" (at 0 2.54 0) (effects (font (size 1.27 1.27)))) (symbol "AP63200WU-7_0_1" (rectangle (start -10.16 2.54) (end 10.16 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "AP63200WU-7_1_1" (pin power_in line (at -15.24 0.0 0) (length 5.08) (name "VIN" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1))))) (pin input line (at -15.24 -2.54 0) (length 5.08) (name "EN" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1))))) (pin power_in line (at -15.24 -5.08 0) (length 5.08) (name "GND" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1))))) (pin passive line (at 15.24 0.0 180) (length 5.08) (name "BST" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1))))) (pin power_out line (at 15.24 -2.54 180) (length 5.08) (name "SW" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1))))) (pin input line (at 15.24 -5.08 180) (length 5.08) (name "FB" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))))
-		(symbol "r7:C"
+		(symbol "amigahid:AP63200WU-7" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 5.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "AP63200WU-7" (at 0 2.54 0) (effects (font (size 1.27 1.27)))) (symbol "AP63200WU-7_0_1" (rectangle (start -10.16 2.54) (end 10.16 -7.62) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "AP63200WU-7_1_1" (pin power_in line (at -15.24 0.0 0) (length 5.08) (name "VIN" (effects (font (size 1 1)))) (number "3" (effects (font (size 1 1))))) (pin input line (at -15.24 -2.54 0) (length 5.08) (name "EN" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1))))) (pin power_in line (at -15.24 -5.08 0) (length 5.08) (name "GND" (effects (font (size 1 1)))) (number "4" (effects (font (size 1 1))))) (pin passive line (at 15.24 0.0 180) (length 5.08) (name "BST" (effects (font (size 1 1)))) (number "6" (effects (font (size 1 1))))) (pin power_out line (at 15.24 -2.54 180) (length 5.08) (name "SW" (effects (font (size 1 1)))) (number "5" (effects (font (size 1 1))))) (pin input line (at 15.24 -5.08 180) (length 5.08) (name "FB" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))))
+		(symbol "amigahid:C"
 			(pin_numbers
 				(hide yes)
 			)
@@ -167,7 +167,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:GND"
+		(symbol "amigahid:GND"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -271,7 +271,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:PWR_FLAG"
+		(symbol "amigahid:PWR_FLAG"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -386,7 +386,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:PWR_RAIL"
+		(symbol "amigahid:PWR_RAIL"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -502,7 +502,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:R"
+		(symbol "amigahid:R"
 			(pin_numbers
 				(hide yes)
 			)
@@ -642,7 +642,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:SRN4018-4R7M"
+		(symbol "amigahid:SRN4018-4R7M"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -837,7 +837,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:TPS2116DRLR"
+		(symbol "amigahid:TPS2116DRLR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1887,7 +1887,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 63.5 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -1963,7 +1963,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 127 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -2039,7 +2039,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 76.2 100.33 0)
 		(unit 1)
 		(body_style 1)
@@ -2196,7 +2196,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 322.58 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -2353,7 +2353,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 76.2 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -2429,7 +2429,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 226.06 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -2505,7 +2505,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 55.88 157.48 0)
 		(unit 1)
 		(body_style 1)
@@ -2581,7 +2581,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 76.2 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -2657,7 +2657,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_FLAG")
+		(lib_id "amigahid:PWR_FLAG")
 		(at 45.72 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -2799,7 +2799,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 63.5 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -2875,7 +2875,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_FLAG")
+		(lib_id "amigahid:PWR_FLAG")
 		(at 121.92 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -3017,7 +3017,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 104.14 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -3093,7 +3093,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:SRN4018-4R7M")
+		(lib_id "amigahid:SRN4018-4R7M")
 		(at 284.48 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -3248,7 +3248,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 274.32 58.42 90)
 		(unit 1)
 		(body_style 1)
@@ -3403,7 +3403,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 157.48 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -3479,7 +3479,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 297.18 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -3555,7 +3555,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:R")
+		(lib_id "amigahid:R")
 		(at 96.52 71.12 90)
 		(unit 1)
 		(body_style 1)
@@ -3710,7 +3710,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:AP63200WU-7")
+		(lib_id "amigahid:AP63200WU-7")
 		(at 243.84 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -3877,7 +3877,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 76.2 69.85 0)
 		(unit 1)
 		(body_style 1)
@@ -4034,7 +4034,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 340.36 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -4110,7 +4110,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 83.82 157.48 0)
 		(unit 1)
 		(body_style 1)
@@ -4186,7 +4186,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:R")
+		(lib_id "amigahid:R")
 		(at 104.14 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -4343,7 +4343,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 322.58 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -4419,7 +4419,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_FLAG")
+		(lib_id "amigahid:PWR_FLAG")
 		(at 83.82 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -4561,7 +4561,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 210.82 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -4718,7 +4718,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 340.36 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -4875,7 +4875,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 304.8 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -4951,7 +4951,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 304.8 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -5108,7 +5108,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 195.58 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -5184,7 +5184,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:TPS2116DRLR")
+		(lib_id "amigahid:TPS2116DRLR")
 		(at 125.73 69.85 0)
 		(unit 1)
 		(body_style 1)
@@ -5357,7 +5357,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 210.82 76.2 0)
 		(unit 1)
 		(body_style 1)
@@ -5433,7 +5433,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 132.08 157.48 0)
 		(unit 1)
 		(body_style 1)
@@ -5508,10 +5508,10 @@
 			)
 		)
 	)
-	(symbol (lib_id "r7:R") (at 279.4 96.52 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "0e4052df-75f4-5dbd-a3bd-132242fe14ba") (property "Reference" "R30" (at 279.4 90.81 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "75k" (at 279.4 93.35 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "lcsc:R0402" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/product-detail/C25798.html" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "LCSC Part #" "C25798" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "0402WGF7502TCE" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "UNI-ROYAL(厚声)" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Source" "https://www.lcsc.com/product-detail/C25798.html" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Sourcing note" "Top AP63200 feedback divider. Vout = 0.8 V x (1 + R30 / R31) = 3.30 V. 1% basic/preferred parts instead of the datasheet 196k / 62k (extended)." (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Function" "" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "FT Rotation Offset" "0" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "52076374-b38d-5840-afa7-a67eee1517df")) (pin "2" (uuid "5469aced-7e87-5c98-b21b-0254e562b1ab")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "R30") (unit 1)))))
-	(symbol (lib_id "r7:R") (at 261.62 101.6 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "3e38d8c5-b868-5476-983f-1beb1f284be2") (property "Reference" "R31" (at 264.16 100.33 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "24k" (at 264.16 102.87 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "lcsc:R0402" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/product-detail/C25769.html" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "LCSC Part #" "C25769" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "0402WGF2402TCE" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "UNI-ROYAL(厚声)" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Source" "https://www.lcsc.com/product-detail/C25769.html" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Sourcing note" "Bottom AP63200 feedback divider. Vout = 0.8 V x (1 + R30 / R31) = 3.30 V. 1% basic/preferred parts instead of the datasheet 196k / 62k (extended)." (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Function" "" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "FT Rotation Offset" "0" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "003bdd21-28d3-51d3-b63f-2c411a5458f2")) (pin "2" (uuid "30b637ac-c1aa-55b4-992c-a79cfa489844")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "R31") (unit 1)))))
-	(symbol (lib_id "r7:C") (at 279.4 104.14 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "e97e4dec-641d-5709-944e-20e39ce28c71") (property "Reference" "C42" (at 279.4 108.58 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "100p / 50V" (at 279.4 110.49 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "lcsc:C0402" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/product-detail/C1546.html" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "LCSC Part #" "C1546" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "0402CG101J500NT" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "FH(风华)" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Source" "https://www.lcsc.com/product-detail/C1546.html" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Sourcing note" "Optional feed-forward capacitor across R30 (datasheet 10-220 pF, 100 pF typical). C0G." (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Function" "" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "FT Rotation Offset" "0" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "0d52aa31-0a5d-5b39-8a28-a398024ce412")) (pin "2" (uuid "f7c4ea03-91cb-5bc3-a34d-c1fe265db604")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "C42") (unit 1)))))
-	(symbol (lib_id "r7:GND") (at 261.62 105.41 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "e9a3027a-6db4-5905-bc6b-e6c6e3ea3db3") (property "Reference" "#PWR131" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 261.62 109.22 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "e85ad794-043b-57ef-8489-b68bbf2c1fdf")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR131") (unit 1)))))
+	(symbol (lib_id "amigahid:R") (at 279.4 96.52 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "0e4052df-75f4-5dbd-a3bd-132242fe14ba") (property "Reference" "R30" (at 279.4 90.81 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "75k" (at 279.4 93.35 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "lcsc:R0402" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/product-detail/C25798.html" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "LCSC Part #" "C25798" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "0402WGF7502TCE" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "UNI-ROYAL(厚声)" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Source" "https://www.lcsc.com/product-detail/C25798.html" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Sourcing note" "Top AP63200 feedback divider. Vout = 0.8 V x (1 + R30 / R31) = 3.30 V. 1% basic/preferred parts instead of the datasheet 196k / 62k (extended)." (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Function" "" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "FT Rotation Offset" "0" (at 279.4 96.52 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "52076374-b38d-5840-afa7-a67eee1517df")) (pin "2" (uuid "5469aced-7e87-5c98-b21b-0254e562b1ab")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "R30") (unit 1)))))
+	(symbol (lib_id "amigahid:R") (at 261.62 101.6 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "3e38d8c5-b868-5476-983f-1beb1f284be2") (property "Reference" "R31" (at 264.16 100.33 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "24k" (at 264.16 102.87 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "lcsc:R0402" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/product-detail/C25769.html" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "LCSC Part #" "C25769" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "0402WGF2402TCE" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "UNI-ROYAL(厚声)" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Source" "https://www.lcsc.com/product-detail/C25769.html" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Sourcing note" "Bottom AP63200 feedback divider. Vout = 0.8 V x (1 + R30 / R31) = 3.30 V. 1% basic/preferred parts instead of the datasheet 196k / 62k (extended)." (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Function" "" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "FT Rotation Offset" "0" (at 261.62 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "003bdd21-28d3-51d3-b63f-2c411a5458f2")) (pin "2" (uuid "30b637ac-c1aa-55b4-992c-a79cfa489844")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "R31") (unit 1)))))
+	(symbol (lib_id "amigahid:C") (at 279.4 104.14 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "e97e4dec-641d-5709-944e-20e39ce28c71") (property "Reference" "C42" (at 279.4 108.58 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "100p / 50V" (at 279.4 110.49 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "lcsc:C0402" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://www.lcsc.com/product-detail/C1546.html" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "LCSC Part #" "C1546" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "MPN" "0402CG101J500NT" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "FH(风华)" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Source" "https://www.lcsc.com/product-detail/C1546.html" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Sourcing note" "Optional feed-forward capacitor across R30 (datasheet 10-220 pF, 100 pF typical). C0G." (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Function" "" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "FT Rotation Offset" "0" (at 279.4 104.14 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "0d52aa31-0a5d-5b39-8a28-a398024ce412")) (pin "2" (uuid "f7c4ea03-91cb-5bc3-a34d-c1fe265db604")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "C42") (unit 1)))))
+	(symbol (lib_id "amigahid:GND") (at 261.62 105.41 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "e9a3027a-6db4-5905-bc6b-e6c6e3ea3db3") (property "Reference" "#PWR131" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 261.62 109.22 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "" (at 261.62 105.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "e85ad794-043b-57ef-8489-b68bbf2c1fdf")) (instances (project "amigahid-pico" (path "/ff2744a6-52b1-58c8-86a8-fcabde260809/21f82cae-1bb7-532e-8931-8f5f8682699c" (reference "#PWR131") (unit 1)))))
 	(wire (pts (xy 261.62 96.52) (xy 271.78 96.52)) (stroke (width 0) (type default)) (uuid "432d54b2-2ae9-5386-8538-01fb06627399"))
 	(wire (pts (xy 271.78 96.52) (xy 275.59 96.52)) (stroke (width 0) (type default)) (uuid "19f9782d-ee44-5783-977b-7dd13da4cff2"))
 	(wire (pts (xy 283.21 96.52) (xy 287.02 96.52)) (stroke (width 0) (type default)) (uuid "f3f90910-4c64-5ca1-98ac-b8e176be2f7e"))

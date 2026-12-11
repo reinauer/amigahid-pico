@@ -86,7 +86,7 @@ sources += [board, R / 'amigahid-pico.kicad_pro', R / 'fp-lib-table', R / 'sym-l
 sources += [R / n for n in ['BOM.csv', 'SOURCING.csv', 'circuit.json', 'README.md',
                            'assembly-accessories.json', 'manufacturing-requirements.json',
                            'electrical-review.json', 'assembly-stock-check.json', 'stock-check.json']]
-sources += list((R / 'lcsc.pretty').glob('*.kicad_mod')) + list((R / 'r7.pretty').glob('*.kicad_mod'))
+sources += list((R / 'lcsc.pretty').glob('*.kicad_mod')) + list((R / 'amigahid.pretty').glob('*.kicad_mod'))
 sources += [R / v['file'] for v in audit['models']]
 sources += [R / 'models/manifest.json', R / 'review/board-audit.json', drc_file, erc_file]
 sources += [R/n for n in ['assembly-orientation.json', 'assembly-markers.json',

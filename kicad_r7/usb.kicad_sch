@@ -11,7 +11,7 @@
 		(company "AmigaHID")
 	)
 	(lib_symbols
-		(symbol "r7:ABM8-272-T3_C20625731"
+		(symbol "amigahid:ABM8-272-T3_C20625731"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -271,7 +271,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:BAT54W_C131469"
+		(symbol "amigahid:BAT54W_C131469"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -438,7 +438,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:C"
+		(symbol "amigahid:C"
 			(pin_numbers
 				(hide yes)
 			)
@@ -593,7 +593,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:CH334P"
+		(symbol "amigahid:CH334P"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1017,7 +1017,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:C_Polarized"
+		(symbol "amigahid:C_Polarized"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1194,7 +1194,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:GND"
+		(symbol "amigahid:GND"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1298,7 +1298,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:PWR_FLAG"
+		(symbol "amigahid:PWR_FLAG"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1413,7 +1413,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:PWR_RAIL"
+		(symbol "amigahid:PWR_RAIL"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -1529,7 +1529,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:Polyfuse"
+		(symbol "amigahid:Polyfuse"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1694,7 +1694,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:R"
+		(symbol "amigahid:R"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1834,7 +1834,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:TPD2EUSB30DRTR"
+		(symbol "amigahid:TPD2EUSB30DRTR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2346,7 +2346,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:TPS22918DBVR"
+		(symbol "amigahid:TPS22918DBVR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2572,7 +2572,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:USB_A_Dual"
+		(symbol "amigahid:USB_A_Dual"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2852,7 +2852,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:USB_C_Service"
+		(symbol "amigahid:USB_C_Service"
 			(pin_names
 				(offset 0.5)
 			)
@@ -3219,7 +3219,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "r7:USB_Mux"
+		(symbol "amigahid:USB_Mux"
 			(pin_names
 				(offset 0.5)
 			)
@@ -5799,7 +5799,7 @@
 		(uuid "f159762f-fe37-54f6-aa32-340e89b2123b")
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 297.18 200.66 0)
 		(unit 1)
 		(body_style 1)
@@ -5875,7 +5875,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:USB_C_Service")
+		(lib_id "amigahid:USB_C_Service")
 		(at 81.28 76.2 0)
 		(unit 1)
 		(body_style 1)
@@ -6072,7 +6072,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 241.3 176.53 0)
 		(unit 1)
 		(body_style 1)
@@ -6148,7 +6148,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:TPD2EUSB30DRTR")
+		(lib_id "amigahid:TPD2EUSB30DRTR")
 		(at 297.18 189.23 0)
 		(unit 1)
 		(body_style 1)
@@ -6306,7 +6306,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:ABM8-272-T3_C20625731")
+		(lib_id "amigahid:ABM8-272-T3_C20625731")
 		(at 208.28 167.64 180)
 		(unit 1)
 		(body_style 1)
@@ -6467,7 +6467,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:R")
+		(lib_id "amigahid:R")
 		(at 78.74 180.34 90)
 		(unit 1)
 		(body_style 1)
@@ -6622,7 +6622,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 165.1 172.72 0)
 		(unit 1)
 		(body_style 1)
@@ -6698,7 +6698,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 200.66 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -6774,7 +6774,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 114.3 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -6850,7 +6850,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 314.96 167.64 0)
 		(unit 1)
 		(body_style 1)
@@ -6926,7 +6926,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 238.76 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -7002,7 +7002,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 320.04 175.26 0)
 		(unit 1)
 		(body_style 1)
@@ -7078,7 +7078,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 25.4 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -7154,7 +7154,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:R")
+		(lib_id "amigahid:R")
 		(at 124.46 107.95 0)
 		(unit 1)
 		(body_style 1)
@@ -7311,7 +7311,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 30.48 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -7387,7 +7387,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:TPD2EUSB30DRTR")
+		(lib_id "amigahid:TPD2EUSB30DRTR")
 		(at 172.72 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -7545,7 +7545,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 195.58 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -7702,7 +7702,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:R")
+		(lib_id "amigahid:R")
 		(at 254 88.9 270)
 		(unit 1)
 		(body_style 1)
@@ -7857,7 +7857,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 335.28 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -7933,7 +7933,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 124.46 111.76 0)
 		(unit 1)
 		(body_style 1)
@@ -8009,7 +8009,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 320.04 157.48 0)
 		(unit 1)
 		(body_style 1)
@@ -8085,7 +8085,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:R")
+		(lib_id "amigahid:R")
 		(at 50.8 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -8242,7 +8242,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 50.8 165.1 0)
 		(unit 1)
 		(body_style 1)
@@ -8318,7 +8318,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 172.72 120.65 0)
 		(unit 1)
 		(body_style 1)
@@ -8394,7 +8394,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:USB_A_Dual")
+		(lib_id "amigahid:USB_A_Dual")
 		(at 335.28 157.48 0)
 		(unit 1)
 		(body_style 1)
@@ -8572,7 +8572,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:R")
+		(lib_id "amigahid:R")
 		(at 254 76.2 270)
 		(unit 1)
 		(body_style 1)
@@ -8727,7 +8727,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_FLAG")
+		(lib_id "amigahid:PWR_FLAG")
 		(at 172.72 165.1 0)
 		(unit 1)
 		(body_style 1)
@@ -8869,7 +8869,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 320.04 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -8945,7 +8945,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 200.66 129.54 0)
 		(unit 1)
 		(body_style 1)
@@ -9021,7 +9021,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 30.48 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -9178,7 +9178,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 218.44 99.06 0)
 		(unit 1)
 		(body_style 1)
@@ -9254,7 +9254,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 218.44 170.18 0)
 		(unit 1)
 		(body_style 1)
@@ -9330,7 +9330,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 228.6 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -9487,7 +9487,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 218.44 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -9563,7 +9563,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 208.28 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -9720,7 +9720,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 111.76 177.8 0)
 		(unit 1)
 		(body_style 1)
@@ -9796,7 +9796,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:BAT54W_C131469")
+		(lib_id "amigahid:BAT54W_C131469")
 		(at 78.74 190.5 0)
 		(unit 1)
 		(body_style 1)
@@ -9951,7 +9951,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 134.62 173.99 0)
 		(unit 1)
 		(body_style 1)
@@ -10108,7 +10108,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 134.62 177.8 0)
 		(unit 1)
 		(body_style 1)
@@ -10184,7 +10184,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:TPD2EUSB30DRTR")
+		(lib_id "amigahid:TPD2EUSB30DRTR")
 		(at 297.18 135.89 180)
 		(unit 1)
 		(body_style 1)
@@ -10344,7 +10344,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 50.8 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -10420,7 +10420,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:CH334P")
+		(lib_id "amigahid:CH334P")
 		(at 241.3 160.02 0)
 		(unit 1)
 		(body_style 1)
@@ -10622,7 +10622,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:TPS22918DBVR")
+		(lib_id "amigahid:TPS22918DBVR")
 		(at 111.76 167.64 0)
 		(unit 1)
 		(body_style 1)
@@ -10789,7 +10789,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C_Polarized")
+		(lib_id "amigahid:C_Polarized")
 		(at 165.1 168.91 0)
 		(unit 1)
 		(body_style 1)
@@ -10946,7 +10946,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 58.42 93.98 0)
 		(unit 1)
 		(body_style 1)
@@ -11022,7 +11022,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 60.96 172.72 0)
 		(unit 1)
 		(body_style 1)
@@ -11098,7 +11098,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_FLAG")
+		(lib_id "amigahid:PWR_FLAG")
 		(at 38.1 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -11240,7 +11240,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:PWR_RAIL")
+		(lib_id "amigahid:PWR_RAIL")
 		(at 182.88 165.1 0)
 		(unit 1)
 		(body_style 1)
@@ -11316,7 +11316,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 200.66 165.1 0)
 		(unit 1)
 		(body_style 1)
@@ -11392,7 +11392,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:Polyfuse")
+		(lib_id "amigahid:Polyfuse")
 		(at 152.4 165.1 90)
 		(unit 1)
 		(body_style 1)
@@ -11547,7 +11547,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:USB_Mux")
+		(lib_id "amigahid:USB_Mux")
 		(at 218.44 76.2 0)
 		(unit 1)
 		(body_style 1)
@@ -11728,7 +11728,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 195.58 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -11804,7 +11804,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:R")
+		(lib_id "amigahid:R")
 		(at 114.3 107.95 0)
 		(unit 1)
 		(body_style 1)
@@ -11961,7 +11961,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:GND")
+		(lib_id "amigahid:GND")
 		(at 302.26 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -12037,7 +12037,7 @@
 		)
 	)
 	(symbol
-		(lib_id "r7:C")
+		(lib_id "amigahid:C")
 		(at 60.96 168.91 0)
 		(unit 1)
 		(body_style 1)

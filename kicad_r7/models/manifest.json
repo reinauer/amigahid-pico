@@ -271,23 +271,6 @@
     "sha256": "134d58dd68899b29f9e19def208de6690d06010e01c304866fbd4d81c8640aa6",
     "note": "Raw STEP origin aligned to supplier EasyEDA placement; copper footprint corrections are separate."
   },
-  "C25118": {
-    "file": "vendor-models/C25118/model.3dshapes/R0402_L1.0-W0.5-H0.4.step",
-    "offset": [
-      0.0,
-      -0.0,
-      -0.0
-    ],
-    "rotate": [
-      0.0,
-      0.0,
-      0.0
-    ],
-    "source": "https://www.lcsc.com/product-detail/C25118.html",
-    "kind": "LCSC/EasyEDA supplier model",
-    "sha256": "134d58dd68899b29f9e19def208de6690d06010e01c304866fbd4d81c8640aa6",
-    "note": "Raw STEP origin aligned to supplier EasyEDA placement; copper footprint corrections are separate."
-  },
   "C25741": {
     "file": "vendor-models/C25741/model.3dshapes/R0402_L1.0-W0.5-H0.4.step",
     "offset": [
@@ -441,23 +424,6 @@
     "sha256": "cbd84bd983b093cf9803fad2250c3162fa2ead5ad6a559c154f81fb9493487a8",
     "note": "Raw STEP origin aligned to supplier EasyEDA placement; copper footprint corrections are separate."
   },
-  "C7428703": {
-    "file": "vendor-models/C7428703/model.3dshapes/CONN-TH_DIN-603.step",
-    "offset": [
-      -0.01,
-      -1.68,
-      13.3
-    ],
-    "rotate": [
-      0.0,
-      0.0,
-      0.0
-    ],
-    "source": "https://www.lcsc.com/product-detail/C7428703.html",
-    "kind": "LCSC/EasyEDA supplier model",
-    "sha256": "77167a96fb066eb97f936aac8f4753fb3e5811a93923ba632a87265791e43b4d",
-    "note": "Raw STEP origin aligned to supplier EasyEDA placement; copper footprint corrections are separate."
-  },
   "C7509546": {
     "file": "vendor-models/C7509546/model.3dshapes/HDR-TH_4P-P2.54-V-F.step",
     "offset": [
@@ -507,40 +473,6 @@
     "source": "https://www.lcsc.com/product-detail/C780206.html",
     "kind": "LCSC/EasyEDA supplier model",
     "sha256": "4ef052e91448bee7b7181f1ecf54a9534b3171940303cb45934f75d29bdcb966",
-    "note": "Raw STEP origin aligned to supplier EasyEDA placement; copper footprint corrections are separate."
-  },
-  "C780769": {
-    "file": "vendor-models/C780769/model.3dshapes/TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL.step",
-    "offset": [
-      0.0,
-      0.0,
-      0.62
-    ],
-    "rotate": [
-      0.0,
-      0.0,
-      0.0
-    ],
-    "source": "https://www.lcsc.com/product-detail/C780769.html",
-    "kind": "LCSC/EasyEDA supplier model",
-    "sha256": "a8ffb0afc940ec9e0ce869d16f41faa486004f5cc5013e7ecec23d16ffa680ed",
-    "note": "Raw STEP origin aligned to supplier EasyEDA placement; copper footprint corrections are separate."
-  },
-  "C8545": {
-    "file": "vendor-models/C8545/model.3dshapes/SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95.step",
-    "offset": [
-      0.0,
-      -0.0,
-      -0.05
-    ],
-    "rotate": [
-      0.0,
-      0.0,
-      180.0
-    ],
-    "source": "https://www.lcsc.com/product-detail/C8545.html",
-    "kind": "LCSC/EasyEDA supplier model",
-    "sha256": "77ba908a82212855f2a6d38b120604e403137808eaba47113ce858f1831017e5",
     "note": "Raw STEP origin aligned to supplier EasyEDA placement; copper footprint corrections are separate."
   },
   "C8598": {
@@ -745,23 +677,6 @@
     "sha256": "77ba908a82212855f2a6d38b120604e403137808eaba47113ce858f1831017e5",
     "note": "Supplier footprint/model; pin numbers checked against manufacturer datasheet."
   },
-  "C7836": {
-    "file": "vendor-models/C7836/model.3dshapes/SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95.step",
-    "offset": [
-      0.0,
-      0.0,
-      0.0
-    ],
-    "rotate": [
-      0.0,
-      0.0,
-      180.0
-    ],
-    "source": "https://www.lcsc.com/product-detail/C7836.html",
-    "kind": "LCSC/EasyEDA supplier model",
-    "sha256": "428abdfbc472055993422a992aaa8df42fe862d74021d8cd7cbee9d7277f41b1",
-    "note": "Supplier footprint/model; pin numbers checked against manufacturer datasheet."
-  },
   "C15195": {
     "file": "vendor-models/C15195/model.3dshapes/C0402_L1.0-W0.5-H0.5.step",
     "offset": [
@@ -812,5 +727,124 @@
     "kind": "LCSC/EasyEDA supplier model",
     "sha256": "39d20e9e6c37049f4a9fa09f8be14334ee9f1d78ffccd660706c8ac0d590dcdc",
     "note": "Raw supplier model; corrected courtyard encloses pads."
+  },
+  "C2071868": {
+    "file": "vendor-models/C780769/model.3dshapes/TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL.step",
+    "offset": [
+      0.0,
+      0.0,
+      0.62
+    ],
+    "rotate": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "https://www.lcsc.com/product-detail/C780769.html",
+    "kind": "LCSC/EasyEDA supplier model",
+    "sha256": "a8ffb0afc940ec9e0ce869d16f41faa486004f5cc5013e7ecec23d16ffa680ed",
+    "note": "Same TSOT-26 supplier model as the pin-compatible AP63203 (C780769) it replaced; Raw STEP origin aligned to supplier EasyEDA placement; copper footprint corrections are separate."
+  },
+  "C6076": {
+    "file": "vendor-models/C7836/model.3dshapes/SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95.step",
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotate": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "source": "https://www.lcsc.com/product-detail/C7836.html",
+    "kind": "LCSC/EasyEDA supplier model",
+    "sha256": "428abdfbc472055993422a992aaa8df42fe862d74021d8cd7cbee9d7277f41b1",
+    "note": "Same SOT-23-5 supplier model as the SN74LVC1G17DBVR (C7836) it replaced; Supplier footprint/model; pin numbers checked against manufacturer datasheet."
+  },
+  "C702174": {
+    "file": "models/SOT-23-6.step",
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotate": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "https://gitlab.com/kicad/libraries/kicad-packages3D",
+    "kind": "KiCad library model",
+    "sha256": "c9fe686b4d1b56927a41fa84a9bc1efb61d8a45a123a3db43bcaa05c2891d635",
+    "note": "Generic KiCad SOT-23-6 body for the TPS3808 supervisor; see KICAD-MODEL-LICENSE.md."
+  },
+  "C125039": {
+    "file": "models/SLLB510100.wrl",
+    "offset": [
+      0.0,
+      0.0,
+      -0.2
+    ],
+    "rotate": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "https://www.lcsc.com/product-detail/C125039.html",
+    "kind": "LCSC/EasyEDA supplier model",
+    "sha256": "7f9b021c864eb883761bc9f693a3feee64634706d5f17ed14f74f53acdef23ba",
+    "note": "easyeda2kicad VRML for the ALPS SLLB510100 menu lever; z offset matches the placed PCB model."
+  },
+  "C25798": {
+    "file": "vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step",
+    "offset": [
+      0.0,
+      -0.0,
+      -0.0
+    ],
+    "rotate": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "https://www.lcsc.com/product-detail/C25744.html",
+    "kind": "LCSC/EasyEDA supplier model",
+    "sha256": "134d58dd68899b29f9e19def208de6690d06010e01c304866fbd4d81c8640aa6",
+    "note": "Same 0402 resistor supplier model as C25744; Raw STEP origin aligned to supplier EasyEDA placement; copper footprint corrections are separate."
+  },
+  "C25769": {
+    "file": "vendor-models/C25744/model.3dshapes/R0402_L1.0-W0.5-H0.4.step",
+    "offset": [
+      0.0,
+      -0.0,
+      -0.0
+    ],
+    "rotate": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "https://www.lcsc.com/product-detail/C25744.html",
+    "kind": "LCSC/EasyEDA supplier model",
+    "sha256": "134d58dd68899b29f9e19def208de6690d06010e01c304866fbd4d81c8640aa6",
+    "note": "Same 0402 resistor supplier model as C25744; Raw STEP origin aligned to supplier EasyEDA placement; copper footprint corrections are separate."
+  },
+  "C1546": {
+    "file": "vendor-models/C1525/model.3dshapes/C0402_L1.0-W0.5-H0.5.step",
+    "offset": [
+      0.0,
+      -0.0,
+      0.25
+    ],
+    "rotate": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "https://www.lcsc.com/product-detail/C1525.html",
+    "kind": "LCSC/EasyEDA supplier model",
+    "sha256": "0ca13e031cb175d8dc5c0393959392c0e3213eb099cc9b61fe4118feffcebad8",
+    "note": "Same 0402 capacitor supplier model as C1525; Raw STEP origin aligned to supplier EasyEDA placement; copper footprint corrections are separate."
   }
 }

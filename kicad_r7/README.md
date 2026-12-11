@@ -189,7 +189,7 @@ GND-first module.
 `lcsc.pretty` contains LCSC/EasyEDA imports plus supplier-drawing corrections.
 Original imports are retained in `vendor-originals`. The DE9 footprint was
 reconstructed from its LCSC supplier drawing because no usable imported model
-was available. The local `r7.pretty` library also contains the reset supervisor
+was available. The local `amigahid.pretty` library also contains the reset supervisor
 and ALPS menu-switch footprints.
 
 The library footprints carry these corrections to the supplier imports: RM2 pad geometry

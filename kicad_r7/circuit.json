@@ -246,7 +246,7 @@
       "ref": "J2",
       "value": "UART / SWD test pads",
       "symbol": "Conn_01x06",
-      "footprint": "r7:UART_SWD_TestPads",
+      "footprint": "amigahid:UART_SWD_TestPads",
       "lcsc": "",
       "mpn": "",
       "manufacturer": "",
@@ -503,7 +503,7 @@
       "ref": "H1",
       "value": "OLED / case M3 mount",
       "symbol": "MountingHole",
-      "footprint": "r7:MountingHole_3.2mm_M3",
+      "footprint": "amigahid:MountingHole_3.2mm_M3",
       "lcsc": "",
       "mpn": "",
       "manufacturer": "",
@@ -516,7 +516,7 @@
       "ref": "H2",
       "value": "OLED / case M3 mount",
       "symbol": "MountingHole",
-      "footprint": "r7:MountingHole_3.2mm_M3",
+      "footprint": "amigahid:MountingHole_3.2mm_M3",
       "lcsc": "",
       "mpn": "",
       "manufacturer": "",
@@ -529,7 +529,7 @@
       "ref": "H3",
       "value": "OLED / case M3 mount",
       "symbol": "MountingHole",
-      "footprint": "r7:MountingHole_3.2mm_M3",
+      "footprint": "amigahid:MountingHole_3.2mm_M3",
       "lcsc": "",
       "mpn": "",
       "manufacturer": "",
@@ -542,7 +542,7 @@
       "ref": "H4",
       "value": "OLED / case M3 mount",
       "symbol": "MountingHole",
-      "footprint": "r7:MountingHole_3.2mm_M3",
+      "footprint": "amigahid:MountingHole_3.2mm_M3",
       "lcsc": "",
       "mpn": "",
       "manufacturer": "",
@@ -2092,7 +2092,7 @@
       "value": "TPS3808G33DBVT",
       "lcsc": "C702174",
       "symbol": "TPS3808G33DBVR",
-      "footprint": "r7:SOT-23-6",
+      "footprint": "amigahid:SOT-23-6",
       "mpn": "TPS3808G33DBVT",
       "manufacturer": "Texas Instruments",
       "datasheet": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
@@ -2146,7 +2146,7 @@
       "value": "SLLB510100 / menu",
       "lcsc": "C125039",
       "symbol": "SLLB510100",
-      "footprint": "r7:SLLB510100",
+      "footprint": "amigahid:SLLB510100",
       "mpn": "SLLB510100",
       "manufacturer": "Alps Alpine",
       "datasheet": "https://tech.alpsalpine.com/e/products/detail/SLLB510100/",
@@ -2325,13 +2325,6 @@
       "manufacturer": "ABRACON",
       "datasheet": "https://www.lcsc.com/datasheet/C20625731.pdf"
     },
-    "C44508": {
-      "symbol": "SN74CBTD3861DBQR",
-      "footprint": "lcsc:SSOP-24_L8.6-W3.9-P0.65-LS6.0-BL",
-      "mpn": "SN74CBTD3861DBQR",
-      "manufacturer": "TI(\u5fb7\u5dde\u4eea\u5668)",
-      "datasheet": "https://lcsc.com/product-detail/74-Series_TI_SN74CBTD3861DBQR_SN74CBTD3861DBQR_C44508.html"
-    },
     "C192513": {
       "symbol": "EXB-38V103JV",
       "footprint": "lcsc:RES-ARRAY-SMD_0603-8P-L3.2-W1.6-BL",
@@ -2339,54 +2332,12 @@
       "manufacturer": "PANASONIC(\u677e\u4e0b)",
       "datasheet": "https://lcsc.com/product-detail/Others_PANASONIC_EXB-38V103JV_PANASONIC-EXB-38V103JV_C192513.html"
     },
-    "C706880": {
-      "symbol": "X6511WV-08H-C30D60",
-      "footprint": "lcsc:HDR-TH_8P-P2.54-V-M",
-      "mpn": "X6511WV-08H-C60D30",
-      "manufacturer": "XKB Connection(\u4e2d\u56fd\u661f\u5764)",
-      "datasheet": "https://lcsc.com/product-detail/Pin-Header-Female-Header_XKB-Connectivity-X6511WV-08H-C30D60_C706880.html"
-    },
-    "C706878": {
-      "symbol": "X6511WV-06H-C30D60",
-      "footprint": "lcsc:HDR-TH_6P-P2.54-V-M",
-      "mpn": "X6511WV-06H-C60D30",
-      "manufacturer": "XKB Connection(\u4e2d\u56fd\u661f\u5764)",
-      "datasheet": "https://lcsc.com/product-detail/Pin-Header-Female-Header_XKB-Connectivity-X6511WV-06H-C30D60_C706878.html"
-    },
     "C7509546": {
       "symbol": "DS1023-1X4SF11",
       "footprint": "lcsc:HDR-TH_4P-P2.54-V-F",
       "mpn": "DS1023-1x4SF11",
       "manufacturer": "CONNFLY",
       "datasheet": "https://www.lcsc.com/datasheet/C7509546.pdf"
-    },
-    "C7428703": {
-      "symbol": "DIN-603",
-      "footprint": "lcsc:CONN-TH_DIN-603",
-      "mpn": "DIN-603",
-      "manufacturer": "HOOYA(\u7693\u5b87\u7535\u5b50)",
-      "datasheet": "https://www.lcsc.com/datasheet/C7428703.pdf"
-    },
-    "C706876": {
-      "symbol": "X6511WV-04H-C30D60",
-      "footprint": "lcsc:HDR-TH_4P-P2.54-V-M",
-      "mpn": "X6511WV-04H-C60D30",
-      "manufacturer": "XKB Connection(\u4e2d\u56fd\u661f\u5764)",
-      "datasheet": "https://lcsc.com/product-detail/Pin-Header-Female-Header_XKB-Connectivity-X6511WV-04H-C30D60_C706876.html"
-    },
-    "C706874": {
-      "symbol": "X6511WV-02H-C30D60",
-      "footprint": "lcsc:HDR-TH_2P-P2.54-V-M",
-      "mpn": "X6511WV-02H-C60D30",
-      "manufacturer": "XKB Connection(\u4e2d\u56fd\u661f\u5764)",
-      "datasheet": "https://lcsc.com/product-detail/Pin-Header-Female-Header_XKB-Connectivity-X6511WV-02H-C30D60_C706874.html"
-    },
-    "C55099243": {
-      "symbol": "PZ2.0-1X3PZZ-L8.7",
-      "footprint": "lcsc:HDR-TH_3P-P2.00-V-M_1",
-      "mpn": "PZ2.0-1x3PZZ-L8.7",
-      "manufacturer": "SHOU HAN(\u9996\u97e9)",
-      "datasheet": "https://www.lcsc.com/datasheet/C55099243.pdf"
     },
     "C8598": {
       "symbol": "B5819W_C8598",
@@ -2415,13 +2366,6 @@
       "mpn": "CL21A106KAYNNNE",
       "manufacturer": "SAMSUNG(\u4e09\u661f)",
       "datasheet": "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL21A106KAYNNNE_10uF-106-10-25V_C15850.html"
-    },
-    "C970688": {
-      "symbol": "RVT1A151M0605150UF10V",
-      "footprint": "lcsc:CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD-H5.4",
-      "mpn": "RVT1A151M0605 150UF 10V",
-      "manufacturer": "DMBJ(\u632f\u5b9d\u4f73)",
-      "datasheet": "https://www.lcsc.com/datasheet/C970688.pdf"
     },
     "C23162": {
       "symbol": "0603WAF4701T5E",
@@ -2479,41 +2423,6 @@
       "manufacturer": "UNI-ROYAL(\u539a\u58f0)",
       "datasheet": "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25744.html"
     },
-    "C25118": {
-      "symbol": "0402WGF470JTCE",
-      "footprint": "lcsc:R0402",
-      "mpn": "0402WGF470JTCE",
-      "manufacturer": "UNI-ROYAL(\u539a\u58f0)",
-      "datasheet": "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_47R-47R0-1_C25118.html"
-    },
-    "C25804": {
-      "symbol": "0603WAF1002T5E",
-      "footprint": "lcsc:R0603",
-      "mpn": "0603WAF1002T5E",
-      "manufacturer": "UNI-ROYAL(\u539a\u58f0)",
-      "datasheet": "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C25804.html"
-    },
-    "C59461": {
-      "symbol": "CL10A226MQ8NRNC",
-      "footprint": "lcsc:C0603",
-      "mpn": "CL10A226MQ8NRNC",
-      "manufacturer": "SAMSUNG(\u4e09\u661f)",
-      "datasheet": "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL10A226MQ8NRNC_22uF-226-20-6-3V_C59461.html"
-    },
-    "C720477": {
-      "symbol": "TS-1088-AR02016",
-      "footprint": "lcsc:SW-SMD_L3.9-W3.0-P4.45",
-      "mpn": "TS-1088-AR02016",
-      "manufacturer": "XUNPU(\u8baf\u666e)",
-      "datasheet": "https://lcsc.com/product-detail/Tactile-Switches_XUNPU-TS-1088-AR02016_C720477.html"
-    },
-    "C10418": {
-      "symbol": "microUSBFemale",
-      "footprint": "lcsc:MICRO-USB-SMD_5P-P0.65-H-F_C10418",
-      "mpn": "920-E52A2021S10100",
-      "manufacturer": "\u7cbe\u62d3\u91d1",
-      "datasheet": "https://lcsc.com/product-detail/Micro-USB-Connectors_MICRO-USB-5S-B-Type-horns-High-temperature_C10418.html"
-    },
     "C780206": {
       "symbol": "SRN4018-4R7M",
       "footprint": "lcsc:IND-SMD_L4.0-W4.0_SRN4018TA",
@@ -2562,13 +2471,6 @@
       "mpn": "SN74CB3T3245PWR",
       "manufacturer": "TI(\u5fb7\u5dde\u4eea\u5668)",
       "datasheet": "https://lcsc.com/product-detail/Logic-ICs_TI_SN74CB3T3245PWR_SN74CB3T3245PWR_C15298.html"
-    },
-    "C8545": {
-      "symbol": "2N7002",
-      "footprint": "lcsc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
-      "mpn": "2N7002",
-      "manufacturer": "CJ(\u6c5f\u82cf\u957f\u7535/\u957f\u6676)",
-      "datasheet": "https://lcsc.com/product-detail/MOSFET_2N7002-7002_C8545.html"
     },
     "C50380980": {
       "symbol": "DE9_Female",
@@ -2668,13 +2570,6 @@
       "manufacturer": "Alpha & Omega Semiconductor",
       "datasheet": "https://www.lcsc.com/product-detail/C20917.html"
     },
-    "C7836": {
-      "symbol": "SN74LVC1G17DBVR",
-      "footprint": "lcsc:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
-      "mpn": "SN74LVC1G17DBVR",
-      "manufacturer": "Texas Instruments",
-      "datasheet": "https://www.lcsc.com/product-detail/C7836.html"
-    },
     "C15195": {
       "symbol": "CL05B103KB5NNNC",
       "footprint": "lcsc:C0402",
@@ -2689,16 +2584,9 @@
       "manufacturer": "UNI-ROYAL",
       "datasheet": "https://www.lcsc.com/product-detail/C25776.html"
     },
-    "C43698": {
-      "symbol": "TPS3808G33DBVR",
-      "footprint": "r7:SOT-23-6",
-      "mpn": "TPS3808G33DBVR",
-      "manufacturer": "Texas Instruments",
-      "datasheet": "https://www.ti.com/lit/ds/symlink/tps3808.pdf"
-    },
     "C125039": {
       "symbol": "SLLB510100",
-      "footprint": "r7:SLLB510100",
+      "footprint": "amigahid:SLLB510100",
       "mpn": "SLLB510100",
       "manufacturer": "Alps Alpine",
       "datasheet": "https://tech.alpsalpine.com/e/products/detail/SLLB510100/"
@@ -2730,6 +2618,27 @@
       "mpn": "0402CG101J500NT",
       "manufacturer": "FH(\u98ce\u534e)",
       "datasheet": "https://www.lcsc.com/product-detail/C1546.html"
+    },
+    "C131469": {
+      "symbol": "BAT54W_C131469",
+      "footprint": "lcsc:SOD-123_L2.8-W1.8-LS3.7-RD",
+      "mpn": "BAT54W",
+      "manufacturer": "JSCJ",
+      "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/5cc14f52f3174540b8df7dfbd09f2c79.pdf?productCode=C131469"
+    },
+    "C6076": {
+      "symbol": "SN74LVC1G17DBVR",
+      "footprint": "lcsc:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+      "mpn": "74LVC1G17GV,125",
+      "manufacturer": "Nexperia",
+      "datasheet": "https://assets.nexperia.com/documents/data-sheet/74LVC1G17.pdf"
+    },
+    "C702174": {
+      "symbol": "TPS3808G33DBVR",
+      "footprint": "amigahid:SOT-23-6",
+      "mpn": "TPS3808G33DBVT",
+      "manufacturer": "Texas Instruments",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/tps3808.pdf"
     }
   },
   "notes": [

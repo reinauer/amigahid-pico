@@ -362,12 +362,12 @@
     },
     "C43698": {
       "offset_deg": 0,
-      "footprint": "r7:SOT-23-6",
+      "footprint": "amigahid:SOT-23-6",
       "note": "KiCad standard SOT-23-6; pin 1 bottom-left in footprint coordinates. Confirm JLC placement preview before ordering."
     },
     "C125039": {
       "offset_deg": 0,
-      "footprint": "r7:SLLB510100",
+      "footprint": "amigahid:SLLB510100",
       "refs": [
         "SW2"
       ],
