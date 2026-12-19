@@ -3410,7 +3410,7 @@
 				)
 			)
 		)
-		(property "FT Rotation Offset" "0"
+		(property "FT Rotation Offset" "180"
 			(at 116.84 58.42 0)
 			(hide yes)
 			(show_name no)

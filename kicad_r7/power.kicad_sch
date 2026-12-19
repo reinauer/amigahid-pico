@@ -3838,7 +3838,7 @@
 				)
 			)
 		)
-		(property "FT Rotation Offset" "0"
+		(property "FT Rotation Offset" "270"
 			(at 243.84 68.58 0)
 			(hide yes)
 			(show_name no)

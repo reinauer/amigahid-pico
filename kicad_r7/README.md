@@ -361,17 +361,22 @@ incorrectly. This is the documented [Fabrication Toolkit field mechanism](https:
 
 The audit corrected the exported rotations of U1, U2, U3, U5, U8, U9, U11,
 U12 and Q1-Q3, plus L1's dotted end and D3's cathode. D2 is correct with its
-cathode toward the bottom edge. Only L1 and D3 need a non-zero offset (180°):
-JLC's L1 dot is at +X at zero degrees while the PCB's marked pad 1 is −X, and
-JLC's D3 cathode is −X while the imported footprint's cathode pad 1 is +X.
-U6 (AP63200) and D7/D8 use 0°, not yet checked in a placement preview.
+cathode toward the bottom edge. Four parts need a non-zero offset:
+- L1, 180°: JLC's L1 dot is at +X at zero degrees while the PCB's marked
+  pad 1 is −X.
+- D3, 180°: JLC's D3 cathode is −X while the imported footprint's cathode
+  pad 1 is +X.
+- U13 (TPS3808), 180°: the factory preview put its pin 1 on pad 4.
+- U6 (AP63200), 270°: the factory preview drew its leads 90° from the pads.
+
 The L1 and D3 STEP orientations also match the physical pins. Twenty-five
 footprints have physical pin-1 dots, cathode bars or a positive-terminal mark
 on top silkscreen.
 
-Regenerate manufacturing files from the checked board before ordering.
-Check U6 and U13 pin 1, D7/D8 cathodes and SW2 contact orientation in the
-factory placement preview.
+The factory placement preview of 2026-12-18 confirmed pin 1, cathode or
+positive terminal for every other polarized part, including D7/D8, L2 (pin 1
+on BUCK_SW) and the SW1/SW2 actuators facing the board edge. U4 (RM2) has no
+factory model, so its pin 1 must be checked against the supplier drawing.
 
 For a new upload use `production/gerbers.zip`, `production/bom.csv` and
 `production/positions.csv`, generated together after the checks below.
